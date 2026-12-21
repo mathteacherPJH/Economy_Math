@@ -156,8 +156,13 @@
     if (unit.sidebarHidden && currentPageIndex === -1) {
       document.body.classList.remove('is-scroll-mode');
       stage.innerHTML = `
-        <div class="landing">
-          <p class="program-hub-message">오른쪽 사이드바에 사용할 프로그램을 선택해 주세요</p>
+        <div class="landing landing--hub">
+          <div class="program-hub">
+            <span class="program-hub-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8 7h8M8 11h2M12 11h2M8 15h2M12 15h2M8 18.5h8"/></svg>
+            </span>
+            <p class="program-hub-message">오른쪽 목록에서 사용할 프로그램을 선택해 주세요</p>
+          </div>
         </div>
       `;
       return;
@@ -366,17 +371,91 @@
     videoModalFrame.innerHTML = ''; // iframe을 비워서 재생을 멈춘다
   }
 
+  // 처음 화면: 큰 소개 배너 + 단원 바로가기 카드 + 프로그램/학습지 카드
   function emptyStateHTML() {
+    const units = CURRICULUM.map((u, i) => ({ u, i })).filter((x) => !x.u.sidebarHidden);
+    const programUnit = CURRICULUM.find((u) => u.sidebarHidden);
+    const programs = programUnit ? getPages(programUnit.topics[0]).map((p) => p.title).filter(Boolean) : [];
+    const lessonCount = units.reduce((s, x) => s + x.u.topics.length, 0);
+    const worksheetCount = (typeof WORKSHEETS !== 'undefined' && Array.isArray(WORKSHEETS))
+      ? WORKSHEETS.reduce((s, g) => s + (Array.isArray(g.items) ? g.items.length : 1), 0) : 0;
+
+    const unitCards = units.map(({ u, i }) => {
+      const preview = u.topics.slice(0, 3).map((t) => `<li>${t.title}</li>`).join('');
+      return `
+        <button class="unit-card" type="button" data-go="unit" data-unit="${i}">
+          <span class="unit-card-num">${u.number}</span>
+          <span class="unit-card-title">${u.title}</span>
+          <span class="unit-card-count">${u.topics.length}개 차시</span>
+          <ul class="unit-card-topics">${preview}</ul>
+          <span class="unit-card-go">학습 시작 <span aria-hidden="true">→</span></span>
+        </button>`;
+    }).join('');
+
     return `
       <div class="landing">
-        <div class="landing-content">
-          <p class="landing-eyebrow">VISUAL ECONOMICS COMPASS</p>
-          <h1 class="landing-title">ECONOMIC MATHEMATICS</h1>
-          <p class="landing-subtitle">왼쪽 목차를 클릭하여 학습을 시작하세요.</p>
-        </div>
+        <section class="hero">
+          <div class="hero-text">
+            <span class="hero-badge">2022 개정 교육과정 · 경제수학</span>
+            <h1 class="hero-title">수학으로 읽는<br><em>경제</em>의 흐름</h1>
+            <p class="hero-sub">물가와 환율, 세금과 연금, 수요와 공급까지.<br>경제 현상을 수·함수·행렬로 직접 계산하며 이해합니다.</p>
+            <div class="hero-actions">
+              <button class="hero-btn hero-btn--primary" type="button" data-go="unit" data-unit="${units.length ? units[0].i : 0}">1단원부터 시작하기 <span aria-hidden="true">→</span></button>
+              <button class="hero-btn" type="button" data-go="programs">경제수학 프로그램</button>
+            </div>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>단원</dt><dd>${units.length}</dd></div>
+            <div><dt>차시</dt><dd>${lessonCount}</dd></div>
+            <div><dt>프로그램</dt><dd>${programs.length}</dd></div>
+            <div><dt>학습지</dt><dd>${worksheetCount}</dd></div>
+          </dl>
+        </section>
+
+        <section class="landing-section">
+          <div class="landing-section-head">
+            <h2>단원 바로가기</h2>
+            <p>카드를 누르면 그 단원의 첫 차시가 열립니다.</p>
+          </div>
+          <div class="unit-cards">${unitCards}</div>
+        </section>
+
+        <section class="landing-section">
+          <div class="tool-cards">
+            <button class="tool-card" type="button" data-go="programs">
+              <span class="tool-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18.5h8"/></svg>
+              </span>
+              <span class="tool-card-body">
+                <span class="tool-card-title">경제수학 프로그램</span>
+                <span class="tool-card-desc">${programs.slice(0, 4).join(' · ') || '계산기와 시뮬레이션'}</span>
+              </span>
+              <span class="tool-card-arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="tool-card" type="button" data-go="worksheets">
+              <span class="tool-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+              </span>
+              <span class="tool-card-body">
+                <span class="tool-card-title">경제수학 학습지</span>
+                <span class="tool-card-desc">차시별 학습지와 답안지 PDF 내려받기</span>
+              </span>
+              <span class="tool-card-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+        </section>
       </div>
     `;
   }
+
+  // 처음 화면의 카드·버튼 클릭 처리
+  stage.addEventListener('click', (e) => {
+    const go = e.target.closest('[data-go]');
+    if (!go) return;
+    if (go.dataset.go === 'unit') selectTopic(Number(go.dataset.unit), 0);
+    else if (go.dataset.go === 'programs') assessmentBtn.click();
+    else if (go.dataset.go === 'worksheets') worksheetsBtn.click();
+  });
 
   /* ---------------- 빈칸 클릭 시 정답 표시 ----------------
      data.js에서 <span class="blank-answer">정답</span> 형태로 적어두면
