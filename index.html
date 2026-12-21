@@ -28,6 +28,16 @@
 <body>
 <canvas id="bg-canvas" aria-hidden="true"></canvas>
 
+<!-- 모바일(휴대폰·아이패드) 전용 상단 바 — 컴퓨터 화면에서는 숨겨진다 -->
+<header class="m-topbar" id="mTopbar">
+  <button class="m-menu-btn" id="mMenuBtn" type="button" aria-label="목차 열기" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <button class="m-brand" id="mBrandBtn" type="button" aria-label="처음 화면으로"><span class="brand-mark">경</span></button>
+  <p class="m-title" id="mTitle">경제수학</p>
+</header>
+<div class="m-backdrop" id="mBackdrop"></div>
+
 <div class="app" id="app">
   <aside class="sidebar">
     <div class="sidebar-header">
