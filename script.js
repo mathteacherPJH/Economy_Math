@@ -202,6 +202,12 @@
       heading.className = 'title-slide-heading';
       heading.textContent = page.title;
       inner.appendChild(heading);
+      if (page.sub) {
+        const subEl = document.createElement('p');
+        subEl.className = 'title-slide-sub';
+        subEl.textContent = page.sub;
+        inner.appendChild(subEl);
+      }
     } else {
       // 좌상단 고정 헤더 (학습지 소제목 등)
       if (page.type !== 'pdfpage' && page.section) {
@@ -275,8 +281,88 @@
       }
     }
 
+    // 한 소단원 안에 슬라이드가 여러 장이면 아래쪽에 넘기기 막대를 단다.
+    // (경제수학 프로그램 모음은 우측 목록으로 고르므로 제외)
+    if (pages.length > 1 && !unit.sidebarHidden) {
+      const nav = document.createElement('div');
+      nav.className = 'slide-nav';
+      nav.innerHTML = `
+        <button type="button" class="slide-nav-btn" data-dir="-1" aria-label="이전 슬라이드" ${currentPageIndex === 0 ? 'disabled' : ''}>&#8249;</button>
+        <span class="slide-nav-count"><b>${currentPageIndex + 1}</b> / ${pages.length}</span>
+        <button type="button" class="slide-nav-btn" data-dir="1" aria-label="다음 슬라이드" ${currentPageIndex === pages.length - 1 ? 'disabled' : ''}>&#8250;</button>
+      `;
+      nav.addEventListener('click', (e) => {
+        const b = e.target.closest('.slide-nav-btn');
+        if (b) goPage(currentPageIndex + Number(b.dataset.dir));
+      });
+      card.appendChild(nav);
+    }
+
+    if (revealAllOnRender) {
+      card.querySelectorAll('.blank-answer').forEach((b) => b.classList.add('is-revealed'));
+      revealAllOnRender = false;
+    }
+
     typesetMath(card);
   }
+
+  /* ---------------- 슬라이드 넘기기 ----------------
+     키보드 → / PageDown / 스페이스 (무선 프리젠터 포함): 이 슬라이드에
+     아직 안 열린 빈칸이 있으면 하나씩 열고, 다 열렸으면 다음 슬라이드로.
+     ← / PageUp: 마지막으로 연 빈칸을 다시 닫고, 없으면 이전 슬라이드로
+     (이전 슬라이드는 빈칸이 모두 열린 상태로 보여준다).
+  ------------------------------------------------------------- */
+  let revealAllOnRender = false;
+
+  function currentPages() {
+    if (currentUnitIndex === null) return [];
+    return getPages(CURRICULUM[currentUnitIndex].topics[currentTopicIndex]);
+  }
+
+  function goPage(i, revealAll = false) {
+    const pages = currentPages();
+    if (i < 0 || i >= pages.length || i === currentPageIndex) return;
+    currentPageIndex = i;
+    revealAllOnRender = revealAll;
+    renderStage();
+  }
+
+  function orderedBlanks() {
+    const list = [...stage.querySelectorAll('.blank-answer')];
+    return list
+      .map((el, i) => ({ el, k: Number(el.dataset.order || 0) * 1000 + i }))
+      .sort((a, b) => a.k - b.k)
+      .map((o) => o.el);
+  }
+
+  function step(dir) {
+    const blanks = orderedBlanks();
+    if (dir > 0) {
+      const next = blanks.find((b) => !b.classList.contains('is-revealed'));
+      if (next) { next.classList.add('is-revealed'); return; }
+      goPage(currentPageIndex + 1);
+    } else {
+      const shown = blanks.filter((b) => b.classList.contains('is-revealed'));
+      if (shown.length) { shown[shown.length - 1].classList.remove('is-revealed'); return; }
+      goPage(currentPageIndex - 1, true);
+    }
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (currentUnitIndex === null || CURRICULUM[currentUnitIndex].sidebarHidden) return;
+    if (e.target.closest && e.target.closest('input, textarea, select, [contenteditable="true"]')) return;
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    if (videoModal.classList.contains('is-open')) return;
+    const page = currentPages()[currentPageIndex];
+    if (!page) return;
+    const stepping = page.type === 'text' || page.type === 'title';
+    const fwd = ['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'];
+    const back = ['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'];
+    // 스크롤로 보는 학습지 페이지 등에서는 좌우 화살표만 페이지 넘기기로 쓴다.
+    if (!stepping && !['ArrowRight', 'ArrowLeft'].includes(e.key)) return;
+    if (fwd.includes(e.key)) { e.preventDefault(); stepping ? step(1) : goPage(currentPageIndex + 1); }
+    else if (back.includes(e.key)) { e.preventDefault(); stepping ? step(-1) : goPage(currentPageIndex - 1); }
+  });
 
   // 새로 그려진 슬라이드 안의 수식($...$, $$...$$)을 MathJax로 렌더링한다.
   // MathJax 스크립트가 아직 로딩 중일 수 있으므로 startup.promise를 기다린다.
