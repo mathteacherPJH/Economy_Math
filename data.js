@@ -534,7 +534,7 @@ const CURRICULUM = [
           {
             type: 'text', deck: true,
             body: `
-              <h2 class="dk-h">물가지표</h2>
+              <h2 class="dk-h">국내총생산(GDP)</h2>
               <p class="dk-sub">개념 확인 문제</p>
               <table class="dk-grid dk-grid--gdp">
                 <thead>
