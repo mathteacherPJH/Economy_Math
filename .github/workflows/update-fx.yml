@@ -1,0 +1,27 @@
+name: 환율 데이터 자동 갱신
+
+on:
+  schedule:
+    - cron: '17 16 * * 1-5'   # 평일 매일 한국 시각 새벽 1시 17분 (ECB 고시 후)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node .github/scripts/update-fx.mjs
+      - name: 바뀐 내용이 있으면 커밋
+        run: |
+          if git diff --quiet fx-data.js; then echo "변경 없음"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add fx-data.js
+          git commit -m "환율 데이터 자동 갱신"
+          git push

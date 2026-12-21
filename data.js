@@ -615,84 +615,176 @@ const CURRICULUM = [
             render(container) {
               container.innerHTML = `
                 <h2 class="game-title">원/달러 환율</h2>
-                <p class="game-title-sub" id="fxChartSub">최근 90일 추이 — 불러오는 중...</p>
+                <p class="game-title-sub" id="fxChartSub">불러오는 중...</p>
+                <div class="fx-range" role="group" aria-label="기간 선택">
+                  <button type="button" data-days="30">1개월</button>
+                  <button type="button" data-days="90" class="on">3개월</button>
+                  <button type="button" data-days="180">6개월</button>
+                  <button type="button" data-days="365">1년</button>
+                </div>
                 <div class="fx-chart-wrap">
                   <canvas id="fxChartCanvas"></canvas>
+                  <div class="fx-tip" hidden></div>
                 </div>
+                <div class="fx-conv">
+                  <label>달러 (USD)
+                    <input type="number" id="fxUsd" value="100" min="0" step="1" />
+                  </label>
+                  <span class="fx-conv-eq">⇄</span>
+                  <label>원 (KRW)
+                    <input type="number" id="fxKrw" min="0" step="100" />
+                  </label>
+                </div>
+                <p class="fx-note" id="fxNote"></p>
               `;
 
               const subEl = container.querySelector('#fxChartSub');
+              const noteEl = container.querySelector('#fxNote');
               const canvas = container.querySelector('#fxChartCanvas');
+              const tip = container.querySelector('.fx-tip');
+              const usdIn = container.querySelector('#fxUsd');
+              const krwIn = container.querySelector('#fxKrw');
 
-              // Chart.js는 일반 JS 라이브러리 CDN이라 학교망 등에서
-              // 차단될 일이 거의 없다. 이미 불러온 적 있으면 다시 안 부른다.
-              function loadChartJs(onReady) {
-                if (window.Chart) { onReady(); return; }
-                const script = document.createElement('script');
-                script.src = 'https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.4/chart.umd.min.js';
-                script.onload = onReady;
-                script.onerror = () => { subEl.textContent = '차트 라이브러리를 불러오지 못했습니다.'; };
-                document.body.appendChild(script);
+              // 1) 사이트 안에 저장된 데이터(fx-data.js) — 학교망에서도 항상 열린다.
+              //    GitHub Actions가 평일마다 자동으로 최신 값으로 갱신해 둔다.
+              let rows = (window.FX_DATA && window.FX_DATA.rates) ? window.FX_DATA.rates.slice() : [];
+              let live = false;
+              let days = 90;
+
+              const won = (v) => Math.round(v).toLocaleString('ko-KR');
+              const latest = () => rows[rows.length - 1];
+
+              function updateText() {
+                if (!rows.length) {
+                  subEl.textContent = '환율 데이터를 찾지 못했습니다.';
+                  return;
+                }
+                const [d, v] = latest();
+                subEl.textContent = `${d} 기준 1달러 = ${won(v)}원`;
+                noteEl.textContent = live
+                  ? '자료: 유럽중앙은행(ECB) 공식 고시 환율 · 인터넷에서 방금 받아온 최신 값'
+                  : '자료: 유럽중앙은행(ECB) 공식 고시 환율 · 사이트에 저장된 값(평일마다 자동 갱신)';
               }
 
-              function formatDate(d) {
-                return d.toISOString().slice(0, 10);
+              function convert(from) {
+                if (!rows.length) return;
+                const r = latest()[1];
+                if (from === 'usd') krwIn.value = usdIn.value === '' ? '' : Math.round(usdIn.value * r);
+                else usdIn.value = krwIn.value === '' ? '' : (krwIn.value / r).toFixed(2);
+              }
+              usdIn.addEventListener('input', () => convert('usd'));
+              krwIn.addEventListener('input', () => convert('krw'));
+
+              // 2) 차트 — 외부 라이브러리 없이 canvas로 직접 그린다.
+              let pts = [];
+              function draw(hover) {
+                const wrap = canvas.parentElement;
+                const W = wrap.clientWidth, H = wrap.clientHeight;
+                if (!W || !H) return;
+                const dpr = window.devicePixelRatio || 1;
+                canvas.width = W * dpr; canvas.height = H * dpr;
+                canvas.style.width = W + 'px'; canvas.style.height = H + 'px';
+                const g = canvas.getContext('2d');
+                g.setTransform(dpr, 0, 0, dpr, 0, 0);
+                g.clearRect(0, 0, W, H);
+                if (!rows.length) return;
+
+                const lastDate = new Date(latest()[0]);
+                const from = new Date(lastDate); from.setDate(from.getDate() - days);
+                const view = rows.filter((r) => new Date(r[0]) >= from);
+                const vals = view.map((r) => r[1]);
+                let lo = Math.min(...vals), hi = Math.max(...vals);
+                const pad = Math.max((hi - lo) * 0.12, 5);
+                lo -= pad; hi += pad;
+
+                const L = 58, R = 16, T = 14, B = 30;
+                const x = (i) => L + (view.length < 2 ? 0 : i * (W - L - R) / (view.length - 1));
+                const y = (v) => T + (hi - v) * (H - T - B) / (hi - lo);
+
+                // 눈금
+                g.font = '12px Pretendard, "Malgun Gothic", sans-serif';
+                g.fillStyle = '#6B7A71'; g.strokeStyle = 'rgba(27,67,50,.08)'; g.lineWidth = 1;
+                g.textAlign = 'right'; g.textBaseline = 'middle';
+                const step = [1, 2, 5, 10, 20, 25, 50, 100].find((s) => (hi - lo) / s <= 6) || 200;
+                for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) {
+                  g.beginPath(); g.moveTo(L, y(v)); g.lineTo(W - R, y(v)); g.stroke();
+                  g.fillText(won(v), L - 8, y(v));
+                }
+                g.textAlign = 'center'; g.textBaseline = 'top';
+                const nLab = Math.min(6, view.length);
+                for (let k = 0; k < nLab; k++) {
+                  const i = Math.round(k * (view.length - 1) / Math.max(1, nLab - 1));
+                  g.fillText(view[i][0].slice(5).replace('-', '.'), x(i), H - B + 8);
+                }
+
+                // 선 + 채우기
+                pts = view.map((r, i) => [x(i), y(r[1]), r]);
+                const grad = g.createLinearGradient(0, T, 0, H - B);
+                grad.addColorStop(0, 'rgba(45,106,79,.22)'); grad.addColorStop(1, 'rgba(45,106,79,0)');
+                g.beginPath();
+                pts.forEach(([px, py], i) => (i ? g.lineTo(px, py) : g.moveTo(px, py)));
+                g.lineTo(pts[pts.length - 1][0], H - B); g.lineTo(pts[0][0], H - B); g.closePath();
+                g.fillStyle = grad; g.fill();
+                g.beginPath();
+                pts.forEach(([px, py], i) => (i ? g.lineTo(px, py) : g.moveTo(px, py)));
+                g.strokeStyle = '#1B4332'; g.lineWidth = 2; g.lineJoin = 'round'; g.stroke();
+
+                const mark = hover != null ? pts[hover] : pts[pts.length - 1];
+                if (hover != null) {
+                  g.strokeStyle = 'rgba(27,67,50,.25)'; g.setLineDash([4, 4]);
+                  g.beginPath(); g.moveTo(mark[0], T); g.lineTo(mark[0], H - B); g.stroke(); g.setLineDash([]);
+                }
+                g.beginPath(); g.arc(mark[0], mark[1], 4.5, 0, Math.PI * 2);
+                g.fillStyle = '#fff'; g.fill(); g.lineWidth = 2.5; g.strokeStyle = '#2D6A4F'; g.stroke();
               }
 
-              const end = new Date();
-              const start = new Date();
-              start.setDate(end.getDate() - 90);
+              canvas.addEventListener('mousemove', (e) => {
+                if (!pts.length) return;
+                const bx = e.offsetX;
+                let best = 0;
+                pts.forEach((p, i) => { if (Math.abs(p[0] - bx) < Math.abs(pts[best][0] - bx)) best = i; });
+                draw(best);
+                const [px, py, r] = pts[best];
+                tip.hidden = false;
+                tip.textContent = `${r[0]}  ${won(r[1])}원`;
+                const tw = tip.offsetWidth;
+                tip.style.left = Math.min(Math.max(px - tw / 2, 0), canvas.clientWidth - tw) + 'px';
+                tip.style.top = Math.max(py - 40, 0) + 'px';
+              });
+              canvas.addEventListener('mouseleave', () => { tip.hidden = true; draw(); });
 
-              // Frankfurter — 유럽중앙은행(ECB)이 공식 발표하는 환율을
-              // 그대로 제공하는 무료·오픈소스·키 불필요 API. "거래소"가
-              // 아니라 중앙은행 공식 데이터라 학교망에서 차단될 가능성이
-              // 거의 없다. 평일 기준 하루 한 번(약 16:00 CET) 갱신된다.
-              fetch(`https://api.frankfurter.app/${formatDate(start)}..${formatDate(end)}?from=USD&to=KRW`)
-                .then((res) => res.json())
-                .then((data) => {
-                  const rates = data.rates || {};
-                  const dates = Object.keys(rates).sort();
-                  const values = dates.map((d) => rates[d].KRW);
-
-                  if (dates.length === 0) {
-                    subEl.textContent = '환율 데이터를 가져오지 못했습니다.';
-                    return;
-                  }
-
-                  const latest = values[values.length - 1];
-                  subEl.textContent = `최근 90일 추이 (자료: 유럽중앙은행 ECB) — 현재 1달러 = ${Math.round(latest).toLocaleString('ko-KR')}원`;
-
-                  loadChartJs(() => {
-                    new window.Chart(canvas.getContext('2d'), {
-                      type: 'line',
-                      data: {
-                        labels: dates,
-                        datasets: [{
-                          label: 'USD → KRW',
-                          data: values,
-                          borderColor: '#111111',
-                          backgroundColor: 'rgba(17,17,17,.06)',
-                          borderWidth: 1.5,
-                          pointRadius: 0,
-                          fill: true,
-                          tension: .15
-                        }]
-                      },
-                      options: {
-                        responsive: true,
-                        maintainAspectRatio: false,
-                        plugins: { legend: { display: false } },
-                        scales: {
-                          x: { ticks: { maxTicksLimit: 8 } },
-                          y: { ticks: { callback: (v) => Math.round(v).toLocaleString('ko-KR') } }
-                        }
-                      }
-                    });
-                  });
-                })
-                .catch(() => {
-                  subEl.textContent = '환율 데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.';
+              container.querySelectorAll('.fx-range button').forEach((b) => {
+                b.addEventListener('click', () => {
+                  container.querySelectorAll('.fx-range button').forEach((o) => o.classList.toggle('on', o === b));
+                  days = +b.dataset.days;
+                  draw();
                 });
+              });
+
+              const ro = new ResizeObserver(() => draw());
+              ro.observe(canvas.parentElement);
+
+              updateText(); convert('usd'); draw();
+
+              // 3) 인터넷이 되면 더 최신 값이 있는지 확인만 한다.
+              //    학교망에서 막혀도 위의 저장 데이터로 이미 그려져 있으므로 문제없다.
+              if (rows.length) {
+                const ctrl = new AbortController();
+                const timer = setTimeout(() => ctrl.abort(), 5000);
+                fetch(`https://api.frankfurter.dev/v1/${latest()[0]}..?from=USD&to=KRW`, { signal: ctrl.signal })
+                  .then((res) => res.json())
+                  .then((data) => {
+                    const have = new Set(rows.map((r) => r[0]));
+                    const add = Object.keys(data.rates || {}).sort()
+                      .filter((d) => !have.has(d))
+                      .map((d) => [d, data.rates[d].KRW]);
+                    live = true;
+                    if (add.length) { rows = rows.concat(add); convert('usd'); draw(); }
+                    updateText();
+                  })
+                  .catch(() => {})
+                  .finally(() => clearTimeout(timer));
+              }
             }
           },
 
