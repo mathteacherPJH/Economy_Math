@@ -2040,3 +2040,43 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 
 /* 표지 가운데 가로선 — 길게 */
 .dk-cover-sub::before{ width:calc(var(--u) * 56); max-width:90%; height:calc(var(--u) * .3); }
+
+/* ===== 03차시 덱 추가 요소 ===== */
+/* 증권시장: 하위 항목(- 주식, - 채권) */
+.slide-card--deck .dk-list--sec > li{ font-size:calc(var(--u) * 2.5); line-height:1.6; margin-bottom:calc(var(--u) * 2.4); }
+.slide-card--deck .dk-sublist{ list-style:none; margin:calc(var(--u) * 1.6) 0 0; padding:0; }
+.slide-card--deck .dk-sublist > li{ position:relative; padding-left:calc(var(--u) * 3); margin-bottom:calc(var(--u) * 1.6); font-size:calc(var(--u) * 2.4); line-height:1.6; }
+.slide-card--deck .dk-sublist > li::before{ content:'–'; position:absolute; left:0; top:0; color:var(--green); font-weight:900; }
+/* 코스피/코스닥 생각해 보기 */
+.slide-card--deck .dk-quiz{ display:flex; flex-wrap:wrap; justify-content:center; gap:calc(var(--u) * 3) calc(var(--u) * 2); margin-top:calc(var(--u) * 4); }
+.slide-card--deck .dk-quiz > div{ flex:0 0 calc(var(--u) * 17); display:flex; flex-direction:column; align-items:center; gap:calc(var(--u) * 1.4); padding:calc(var(--u) * 2) calc(var(--u) * 1); background:var(--green-softer); border-radius:calc(var(--u) * 1.6); }
+.slide-card--deck .dk-quiz p{ margin:0; white-space:nowrap; font-size:calc(var(--u) * 2.5); font-weight:800; }
+.slide-card--deck .dk-quiz .blank-answer{ font-size:calc(var(--u) * 2.6); }
+/* 시그마 공식 */
+.slide-card--deck .dk-sum{ display:inline-flex; align-items:center; gap:calc(var(--u) * .8); white-space:nowrap; font-size:calc(var(--u) * 2.4); }
+.slide-card--deck .dk-sigma{ font-size:calc(var(--u) * 6); line-height:1; font-weight:400; color:var(--green-2); margin-right:calc(var(--u) * .4); }
+.slide-card--deck .dk-sum .blank-answer{ text-align:center; line-height:1.35; }
+/* 표 칸 안의 목록 */
+.slide-card--deck .dk-td .dk-list--cell{ margin:0; }
+.slide-card--deck .dk-td:has(.dk-list--cell){ padding-left:calc(var(--u) * 1); padding-right:calc(var(--u) * 1); }
+.slide-card--deck .dk-list--cell > li{ white-space:nowrap; font-size:calc(var(--u) * 2.05); margin-bottom:calc(var(--u) * 3); padding-left:calc(var(--u) * 3); }
+.slide-card--deck .dk-list--cell > li:last-child{ margin-bottom:0; }
+/* GDP 개념 확인 문제 */
+.slide-card--deck .dk-grid--gdp{ margin-top:calc(var(--u) * 3); }
+.slide-card--deck .dk-grid--gdp th, .slide-card--deck .dk-grid--gdp td{ padding:calc(var(--u) * .8) calc(var(--u) * 1); }
+.slide-card--deck .dk-grid--gdp thead tr:first-child > *{ border-bottom-color:rgba(255,255,255,.35); }
+.slide-card--deck .dk-grid--gdp thead th + th{ border-left-color:rgba(255,255,255,.35); }
+.slide-card--deck .dk-qs{ list-style:none; margin:calc(var(--u) * 3) 0 0; padding:0; }
+.slide-card--deck .dk-qs > li{ font-size:calc(var(--u) * 2.5); font-weight:700; margin-bottom:calc(var(--u) * 1.6); }
+@media (max-width:1024px){
+  .slide-card--deck .dk-quiz > div{ flex-basis:calc(var(--u) * 18); }
+  .slide-card--deck .dk-list--cell > li{ white-space:normal; }
+}
+@media (max-width:640px){
+  .slide-card--deck .dk-quiz{ gap:calc(var(--u) * 2); }
+  .slide-card--deck .dk-quiz > div{ flex-basis:calc(50% - var(--u) * 1); }
+  .slide-card--deck .dk-sum{ white-space:normal; }
+  .slide-card--deck .dk-grid--gdp{ font-size:calc(var(--u) * 2.1); }
+}
+.slide-card--deck .slide-body table.dk-grid{ display:table; }
+.slide-card--deck .dk-qs > li{ word-break:keep-all; }
