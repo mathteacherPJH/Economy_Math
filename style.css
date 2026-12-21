@@ -1996,3 +1996,12 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .dk-next::after{ content:' →'; color:#95D5B2; }
 .slide-card--deck .dk-key .blank-answer{ min-width:5.2em; }
 @media (max-width:640px){ .dk-tree .dk-node:not([data-lv="0"])::before{ border-color:var(--green-3); border-radius:0 0 0 6px; } }
+
+/* 정답 칸 — 진한 초록 바탕 + 흰 글씨 (프로젝터에서도 또렷하게) */
+.slide-card--deck .blank-answer.is-revealed{
+  color:#fff; background:linear-gradient(180deg, #2D6A4F, #1B4332);
+  border-color:transparent;
+  box-shadow:0 calc(var(--u) * .25) calc(var(--u) * .9) rgba(27,67,50,.22);
+}
+.slide-card--deck .blank-answer.is-revealed b{ color:#fff; }
+.slide-card--deck .blank-answer.is-revealed em{ color:#FFD8A8; }
