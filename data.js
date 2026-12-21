@@ -150,7 +150,7 @@ const CURRICULUM = [
               <p class="dk-sub">경제지표의 뜻과 예시</p>
               <ul class="dk-list">
                 <li>경제 활동의 분야별 상태 또는 성과를 수나 비율로 나타낸 것</li>
-                <li>( <span class="blank-answer">물가지표</span> ) &nbsp;( <span class="blank-answer">고용지표</span> ) &nbsp;( <span class="blank-answer">GDP</span> ) 등 …</li>
+                <li><span class="blank-answer">물가지표</span> &nbsp;<span class="blank-answer">고용지표</span> &nbsp;<span class="blank-answer">GDP</span> 등 …</li>
               </ul>`
           },
 
@@ -163,11 +163,11 @@ const CURRICULUM = [
               <p class="dk-sub">두 가지 물가지표</p>
               <div class="dk-table dk-table--2">
                 <div class="dk-col">
-                  <p class="dk-th"><span class="blank-answer dk-w6" data-order="1">소비자 물가지수</span> ( <span class="blank-answer dk-w2" data-order="2">CPI</span> )</p>
+                  <p class="dk-th"><span class="blank-answer dk-w6" data-order="1">소비자 물가지수</span> <span class="blank-answer dk-w2" data-order="2">CPI</span></p>
                   <div class="dk-td dk-def"><span><em>소비자</em>가 생활하기 위해<br>구매하는 상품과 서비스의<br>가격 변동을 종합적으로<br>측정하는 지표</span></div>
                 </div>
                 <div class="dk-col">
-                  <p class="dk-th"><span class="blank-answer dk-w6" data-order="4">생산자 물가지수</span> ( <span class="blank-answer dk-w2" data-order="3">PPI</span> )</p>
+                  <p class="dk-th"><span class="blank-answer dk-w6" data-order="4">생산자 물가지수</span> <span class="blank-answer dk-w2" data-order="3">PPI</span></p>
                   <div class="dk-td dk-def"><span><em>생산자</em>가 국내 시장에<br>공급하는 상품과 서비스의<br>가격 변동을 종합적으로<br>측정하는 지표</span></div>
                 </div>
               </div>`
@@ -180,14 +180,14 @@ const CURRICULUM = [
               <p class="dk-sub">두 가지 물가지표</p>
               <div class="dk-table dk-table--2">
                 <div class="dk-col">
-                  <p class="dk-th">소비자 물가지수 &nbsp;( CPI )</p>
+                  <p class="dk-th">소비자 물가지수 <span class="dk-abbr">CPI</span></p>
                   <div class="dk-td"><span class="dk-frac">
                     <span><span class="blank-answer" data-order="2"><em>비교시점</em> <b>소비자 물가</b></span></span>
                     <span><span class="blank-answer" data-order="1"><em>기준시점</em> <b>소비자 물가</b></span></span>
                   </span><span class="dk-x">X 100</span></div>
                 </div>
                 <div class="dk-col">
-                  <p class="dk-th">생산자 물가지수 &nbsp;( PPI )</p>
+                  <p class="dk-th">생산자 물가지수 <span class="dk-abbr">PPI</span></p>
                   <div class="dk-td"><span class="dk-frac">
                     <span><span class="blank-answer" data-order="4"><em>비교시점</em> <b>생산자 물가</b></span></span>
                     <span><span class="blank-answer" data-order="3"><em>기준시점</em> <b>생산자 물가</b></span></span>
@@ -211,10 +211,10 @@ const CURRICULUM = [
               <h2 class="dk-h">물가지표</h2>
               <p class="dk-sub">물가 지표의 활용</p>
               <ul class="dk-list dk-list--uses">
-                <li><span class="dk-key">( <span class="blank-answer dk-w4">기준금리</span> ) 결정 :</span><span>물가지수가 높으면 ( <span class="blank-answer dk-w2">인상</span> )을 고려하고,<br>물가지수가 낮으면 ( <span class="blank-answer dk-w2">인하</span> )을 고려</span></li>
-                <li><span class="dk-key">( <span class="blank-answer dk-w4">실질소득</span> ) 계산 :</span><span>소비자의 실질적인 소득수준을 파악</span></li>
-                <li><span class="dk-key">( <span class="blank-answer dk-w4">임금</span> ) 협상 :</span><span>실질 소득을 바탕으로 노사 간의 협상 진행</span></li>
-                <li><span class="dk-key">( <span class="blank-answer dk-w4">CPI</span> ) 예측 :</span><span>PPI의 변동은 CPI의 변동을 예측하는 선행지표</span></li>
+                <li><span class="dk-key"><span class="blank-answer dk-w4">기준금리</span> 결정 :</span><span>물가지수가 높으면 <span class="blank-answer dk-w2">인상</span>을 고려하고,<br>물가지수가 낮으면 <span class="blank-answer dk-w2">인하</span>을 고려</span></li>
+                <li><span class="dk-key"><span class="blank-answer dk-w4">실질소득</span> 계산 :</span><span>소비자의 실질적인 소득수준을 파악</span></li>
+                <li><span class="dk-key"><span class="blank-answer dk-w4">임금</span> 협상 :</span><span>실질 소득을 바탕으로 노사 간의 협상 진행</span></li>
+                <li><span class="dk-key"><span class="blank-answer dk-w4">CPI</span> 예측 :</span><span>PPI의 변동은 CPI의 변동을 예측하는 선행지표</span></li>
               </ul>`
           },
 
@@ -232,10 +232,10 @@ const CURRICULUM = [
                   <path d="M76 31 C79 31 78 25 81 25" /><path d="M76 31 C79 31 78 37 81 37" />
                 </svg>
                 <div data-lv="0" class="dk-node" style="left:0;width:15%;top:47.5%">총 인구</div>
-                <div data-lv="1" class="dk-node" style="left:22%;width:23%;top:12.5%">( <span class="blank-answer">15세 미만</span> ) 인구</div>
-                <div data-lv="1" class="dk-node" style="left:22%;width:23%;top:57.5%">( <span class="blank-answer">15세 이상</span> ) 인구</div>
-                <div data-lv="2" class="dk-node" style="left:52%;width:24%;top:35%">( <span class="blank-answer dk-w3">비경제</span> ) 활동 인구</div>
-                <div data-lv="2" class="dk-node" style="left:52%;width:24%;top:77.5%">( <span class="blank-answer dk-w3">경제</span> ) 활동 인구</div>
+                <div data-lv="1" class="dk-node" style="left:22%;width:23%;top:12.5%"><span class="blank-answer">15세 미만</span> 인구</div>
+                <div data-lv="1" class="dk-node" style="left:22%;width:23%;top:57.5%"><span class="blank-answer">15세 이상</span> 인구</div>
+                <div data-lv="2" class="dk-node" style="left:52%;width:24%;top:35%"><span class="blank-answer dk-w3">비경제</span> 활동 인구</div>
+                <div data-lv="2" class="dk-node" style="left:52%;width:24%;top:77.5%"><span class="blank-answer dk-w3">경제</span> 활동 인구</div>
                 <div data-lv="3" class="dk-node" style="left:81%;width:13%;top:62.5%">실업자</div>
                 <div data-lv="3" class="dk-node" style="left:81%;width:13%;top:92.5%">취업자</div>
               </div>`
