@@ -167,7 +167,7 @@ const CURRICULUM = [
                   <div class="dk-td dk-def"><span><em>소비자</em>가 생활하기 위해<br>구매하는 상품과 서비스의<br>가격 변동을 종합적으로<br>측정하는 지표</span></div>
                 </div>
                 <div class="dk-col">
-                  <p class="dk-th"><span class="blank-answer dk-w6" data-order="4">생산자 물가지수</span> <span class="blank-answer dk-w2" data-order="3">PPI</span></p>
+                  <p class="dk-th"><span class="blank-answer dk-w6" data-order="3">생산자 물가지수</span> <span class="blank-answer dk-w2" data-order="4">PPI</span></p>
                   <div class="dk-td dk-def"><span><em>생산자</em>가 국내 시장에<br>공급하는 상품과 서비스의<br>가격 변동을 종합적으로<br>측정하는 지표</span></div>
                 </div>
               </div>`
