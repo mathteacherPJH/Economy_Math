@@ -2014,3 +2014,45 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .blank-answer.is-revealed b{ color:#E8590C; }
 .slide-card--deck .blank-answer.is-revealed em,
 .slide-card--deck .dk-def em{ color:#C2255C; }
+
+/* ============================================================
+   PPT형 슬라이드 — 네이비 테마
+   테마(제목·표·라벨)는 네이비, 정답은 초록, 중요한 정답은 빨강.
+   ※ 슬라이드 안에서만 색 변수를 네이비로 바꾼다 (사이트는 초록 그대로).
+   ============================================================ */
+.slide-card--deck{
+  --green:#1E3A5F; --green-2:#2B4C7E; --green-3:#4C6FA5; --green-soft:#E3EAF4; --green-softer:#F2F5FA;
+  background:
+    radial-gradient(60% 55% at 100% 0%, rgba(76,111,165,.12), transparent 70%),
+    radial-gradient(45% 50% at 0% 100%, rgba(30,58,95,.06), transparent 70%),
+    #fff !important;
+}
+.slide-card--deck .slide-body{ color:#1B2433; }
+.dk-h{ color:#14243B; }
+.dk-cover-title{ color:#14243B; }
+.dk-col, .dk-node, .slide-card--deck .dk-grid{ border-color:#DCE3EE; }
+.dk-col{ box-shadow:0 calc(var(--u) * .4) calc(var(--u) * 1.6) rgba(30,58,95,.06); }
+.dk-node{ box-shadow:0 calc(var(--u) * .3) calc(var(--u) * 1.2) rgba(30,58,95,.08); }
+.slide-card--deck .dk-grid th, .slide-card--deck .dk-grid td{ border-color:#E4E9F1; }
+
+/* 열기 전 빈칸: 네이비 점선 칸 */
+.slide-card--deck .blank-answer{ border-color:rgba(43,76,126,.32); background:rgba(227,234,244,.5); }
+.slide-card--deck .blank-answer:not(.is-revealed):hover{ background:#E3EAF4; border-color:#4C6FA5; }
+
+/* 정답: 초록 글씨 / 중요한 정답(em, .imp): 빨강 */
+.slide-card--deck .blank-answer.is-revealed{
+  color:#2F9E44; background:transparent; border-color:transparent; box-shadow:none; font-weight:900;
+}
+.slide-card--deck .blank-answer.is-revealed b{ color:#2F9E44; }
+.slide-card--deck .blank-answer.is-revealed em,
+.slide-card--deck .blank-answer.imp.is-revealed,
+.slide-card--deck .dk-def em{ color:#E03131; }
+
+/* NEXT 화면: 네이비 그라데이션 */
+.slide-card--deck-next{
+  background:
+    radial-gradient(55% 60% at 85% 15%, rgba(116,143,252,.28), transparent 70%),
+    radial-gradient(50% 60% at 10% 95%, rgba(76,111,165,.35), transparent 70%),
+    linear-gradient(135deg, #0F1E33, #1E3A5F 55%, #2B4C7E) !important;
+}
+.dk-next::after{ color:#A5B4FC; }
