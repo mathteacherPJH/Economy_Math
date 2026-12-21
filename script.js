@@ -711,6 +711,47 @@
      둔다. 특정 단원을 자동으로 열지 않는다 — 그래야 매번 접속할 때마다
      이미지가 있는 처음 화면이 먼저 보인다.
   ------------------------------------------------------------- */
+  /* ---------------- 모바일(휴대폰·아이패드) 전용 ----------------
+     가로폭 1024px 이하에서는 사이드바가 왼쪽에서 열리는 서랍 메뉴가
+     되고, 위쪽에 ☰ 버튼과 현재 소단원 이름이 있는 상단 바가 생긴다.
+     컴퓨터 화면에서는 이 부분이 전혀 쓰이지 않는다.
+  ------------------------------------------------------------- */
+  const mobileMQ = window.matchMedia('(max-width: 1024px)');
+  const mMenuBtn = document.getElementById('mMenuBtn');
+  const mBackdrop = document.getElementById('mBackdrop');
+  const mBrandBtn = document.getElementById('mBrandBtn');
+  const mTitle = document.getElementById('mTitle');
+
+  function setMobileNav(open) {
+    document.body.classList.toggle('m-nav-open', open);
+    mMenuBtn.setAttribute('aria-expanded', String(open));
+    mMenuBtn.setAttribute('aria-label', open ? '목차 닫기' : '목차 열기');
+  }
+  mMenuBtn.addEventListener('click', () => {
+    if (mobileMQ.matches) app.classList.remove('is-collapsed');
+    setMobileNav(!document.body.classList.contains('m-nav-open'));
+  });
+  mBackdrop.addEventListener('click', () => setMobileNav(false));
+  mBrandBtn.addEventListener('click', () => brandHomeBtn.click());
+  document.querySelector('.sidebar').addEventListener('click', (e) => {
+    if (mobileMQ.matches && e.target.closest('.slide-list button, .sidebar-btn, .brand-link')) {
+      setMobileNav(false);
+    }
+  });
+  mobileMQ.addEventListener('change', (e) => { if (!e.matches) setMobileNav(false); });
+
+  // 화면이 바뀔 때마다 상단 바 제목을 현재 위치로 바꾸고, 맨 위로 올린다.
+  function updateMobileTitle() {
+    const active = tocEl.querySelector('.slide-list button.is-active') ||
+      document.querySelector('.sidebar-btn.is-active');
+    mTitle.textContent = active ? active.textContent.trim() : '경제수학';
+  }
+  new MutationObserver(() => {
+    updateMobileTitle();
+    if (mobileMQ.matches) window.scrollTo(0, 0);
+  }).observe(stage, { childList: true });
+
   renderTOC();
   renderStage();
+  updateMobileTitle();
 })();

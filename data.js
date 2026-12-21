@@ -247,13 +247,13 @@ const CURRICULUM = [
                   <path d="M47 35 C51 35 50 25 54 25" /><path d="M47 35 C51 35 50 46 54 46" />
                   <path d="M79 46 C82 46 81 38 84 38" /><path d="M79 46 C82 46 81 54 84 54" />
                 </svg>
-                <div class="ls-node ls-node--root" style="left:0;width:15%;top:45%">총 인구</div>
-                <div class="ls-node" style="left:22%;width:25%;top:15%"><span class="blank-answer">15세 미만</span> 인구</div>
-                <div class="ls-node" style="left:22%;width:25%;top:58.3%"><span class="blank-answer">15세 이상</span> 인구</div>
-                <div class="ls-node" style="left:54%;width:25%;top:41.7%"><span class="blank-answer">비경제</span> 활동 인구</div>
-                <div class="ls-node" style="left:54%;width:25%;top:76.7%"><span class="blank-answer">경제</span> 활동 인구</div>
-                <div class="ls-node ls-node--leaf" style="left:84%;width:16%;top:63.3%">실업자</div>
-                <div class="ls-node ls-node--leaf" style="left:84%;width:16%;top:90%">취업자</div>
+                <div data-lv="0" class="ls-node ls-node--root" style="left:0;width:15%;top:45%">총 인구</div>
+                <div data-lv="1" class="ls-node" style="left:22%;width:25%;top:15%"><span class="blank-answer">15세 미만</span> 인구</div>
+                <div data-lv="1" class="ls-node" style="left:22%;width:25%;top:58.3%"><span class="blank-answer">15세 이상</span> 인구</div>
+                <div data-lv="2" class="ls-node" style="left:54%;width:25%;top:41.7%"><span class="blank-answer">비경제</span> 활동 인구</div>
+                <div data-lv="2" class="ls-node" style="left:54%;width:25%;top:76.7%"><span class="blank-answer">경제</span> 활동 인구</div>
+                <div data-lv="3" class="ls-node ls-node--leaf" style="left:84%;width:16%;top:63.3%">실업자</div>
+                <div data-lv="3" class="ls-node ls-node--leaf" style="left:84%;width:16%;top:90%">취업자</div>
               </div>`
           },
 
