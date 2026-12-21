@@ -2005,3 +2005,12 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 }
 .slide-card--deck .blank-answer.is-revealed b{ color:#fff; }
 .slide-card--deck .blank-answer.is-revealed em{ color:#FFD8A8; }
+
+/* 정답 — 초록 테마와 대비되는 주황 글씨 (PPT 정답처럼 튀게) */
+.slide-card--deck .blank-answer.is-revealed{
+  color:#E8590C; background:linear-gradient(transparent 62%, rgba(255,192,120,.38) 62%);
+  border-color:transparent; box-shadow:none; font-weight:900;
+}
+.slide-card--deck .blank-answer.is-revealed b{ color:#E8590C; }
+.slide-card--deck .blank-answer.is-revealed em,
+.slide-card--deck .dk-def em{ color:#C2255C; }
