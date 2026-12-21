@@ -366,9 +366,200 @@ const CURRICULUM = [
       {
         title: '경제지표 - 주가, GDP',
         slides: [
+          // ---- 03차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHSIctIDyw/fJwS--dOW_mfzs4Ngf-ZzA/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">03차시</p>
+                <p class="dk-cover-title">경제지표 - 주가, GDP</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>주가지수</li>
+                <li><span>02</span>국내총생산</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">주가지수</h2>
+              <p class="dk-sub">증권시장</p>
+              <ul class="dk-list dk-list--sec">
+                <li><span class="blank-answer dk-w4">유가증권</span> : 재산상의 권리나 돈으로서의 가치를 표시한 증서
+                  <ul class="dk-sublist">
+                    <li><span class="blank-answer dk-w2">주식</span> : 회사가 자금을 마련하기 위해 발행하는 자본의 단위이자<br>권리와 의무를 나타내는 것</li>
+                    <li><span class="blank-answer dk-w2">채권</span> : 정부, 지자체, 금융 기관, 회사 등이 비교적 오랜 기간 필요한<br>거액의 자금을 조달하기 위해 발행하는 채무 증서</li>
+                  </ul>
+                </li>
+                <li><span class="blank-answer dk-w4">증권시장</span> : 유가증권이 발행되고, 투자자들 사이에서 매매가<br>이루어지는 추상적인 시장</li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">주가지수</h2>
+              <p class="dk-sub">국내 주식시장의 종류</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w4">코스피</span> 지수</p>
+                  <div class="dk-td dk-def"><span>자본금과 매출 규모가 매우 크며<br>실적이 안정적인 대기업들</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w4">코스닥</span> 지수</p>
+                  <div class="dk-td dk-def"><span>미래 성장 가능성이 높은<br>중소, 중견 기술 기업들</span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">주가지수</h2>
+              <p class="dk-sub">국내 주식시장의 종류</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th">코스피 지수</p>
+                  <div class="dk-td"><span class="dk-frac">
+                    <span><span class="blank-answer" data-order="2"><em>비교시점</em> <b>시가총액</b></span></span>
+                    <span><span class="blank-answer" data-order="1"><em>기준시점</em> <b>시가총액</b></span></span>
+                  </span><span class="dk-x">X 100</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th">코스닥 지수</p>
+                  <div class="dk-td"><span class="dk-frac">
+                    <span><span class="blank-answer" data-order="4"><em>비교시점</em> <b>시가총액</b></span></span>
+                    <span><span class="blank-answer" data-order="3"><em>기준시점</em> <b>시가총액</b></span></span>
+                  </span><span class="dk-x">X 1000</span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">주가지수</h2>
+              <p class="dk-sub">개념 확인 문제 (생각해 보기)</p>
+              <div class="dk-quiz">
+                <div><p>카카오(주)</p><span class="blank-answer dk-w3">코스피</span></div>
+                <div><p>카카오뱅크</p><span class="blank-answer dk-w3">코스피</span></div>
+                <div><p>카카오페이</p><span class="blank-answer dk-w3">코스피</span></div>
+                <div><p>카카오게임즈</p><span class="blank-answer dk-w3">코스닥</span></div>
+                <div><p>CJ(주)</p><span class="blank-answer dk-w3">코스피</span></div>
+                <div><p>CJ대한통운</p><span class="blank-answer dk-w3">코스피</span></div>
+                <div><p>CJ ENM</p><span class="blank-answer dk-w3">코스닥</span></div>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">국내총생산(GDP)</h2>
+              <p class="dk-sub">국내총생산(GDP)의 뜻</p>
+              <ul class="dk-list">
+                <li><span class="blank-answer dk-w6">국내총생산</span> : 일정 기간에 한 나라 안에서 생산된<br>최종 생산물의 시장 가치의 합</li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">국내총생산(GDP)</h2>
+              <p class="dk-sub">두 가지 국내총생산</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w3">명목</span> GDP</p>
+                  <div class="dk-td dk-def"><span>최종 생산물의 해당 연도 생산량과<br><em>해당 연도의 단위 가격</em>의 곱을<br>모두 덧셈하여 계산</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w3">실질</span> GDP</p>
+                  <div class="dk-td dk-def"><span>최종 생산물의 해당 연도 생산량과<br><em>기준 연도의 단위 가격</em>의 곱을<br>모두 덧셈하여 계산</span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">국내총생산(GDP)</h2>
+              <p class="dk-sub">두 가지 국내총생산</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th">명목 GDP</p>
+                  <div class="dk-td"><span class="dk-sum"><span class="dk-sigma">∑</span>(생산량) X <span class="blank-answer dk-w4">해당연도<br>단위가격</span></span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th">실질 GDP</p>
+                  <div class="dk-td"><span class="dk-sum"><span class="dk-sigma">∑</span>(생산량) X <span class="blank-answer dk-w4">기준연도<br>단위가격</span></span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">국내총생산(GDP)</h2>
+              <p class="dk-sub">두 가지 국내총생산</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th">명목 GDP</p>
+                  <div class="dk-td"><ul class="dk-list dk-list--cell">
+                    <li>국가 간의 경제 규모를 비교하는 경우</li>
+                    <li><span class="blank-answer dk-w4">물가 수준</span>을 종합적으로 파악</li>
+                  </ul></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th">실질 GDP</p>
+                  <div class="dk-td"><ul class="dk-list dk-list--cell">
+                    <li>실제 <span class="blank-answer dk-w4">생산활동</span>이 얼마나 늘었는지</li>
+                    <li>경기가 좋아졌는지, 나빠졌는지 여부</li>
+                  </ul></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">국내총생산(GDP)</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <table class="dk-grid dk-grid--gdp">
+                <thead>
+                  <tr><th>연도</th><th colspan="2">2023</th><th colspan="2">2024</th></tr>
+                  <tr><th>상품</th><th>사과</th><th>배</th><th>사과</th><th>배</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th>생산량(만 개)</th><td>3</td><td>4</td><td>3</td><td>3</td></tr>
+                  <tr><th>개당 가격(천 원)</th><td>2</td><td>3</td><td>3</td><td>4</td></tr>
+                </tbody>
+              </table>
+              <ol class="dk-qs">
+                <li>(1) 2023년과 2024년의 명목 GDP를 각각 구하시오.</li>
+                <li>(2) 2023년과 2024년의 실질 GDP를 각각 구하시오.</li>
+                <li>(3) 다음 빈칸에 알맞은 단어를 작성하시오.</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           },
 
           {
