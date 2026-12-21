@@ -227,11 +227,11 @@ const CURRICULUM = [
               <p class="dk-sub">경제 활동 인구 용어 정리</p>
               <div class="dk-tree">
                 <svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">
-                  <path d="M15 19 C19 19 18 5 22 5" /><path d="M15 19 C19 19 18 23 22 23" />
+                  <path d="M15 14 C19 14 18 5 22 5" /><path d="M15 14 C19 14 18 23 22 23" />
                   <path d="M45 23 C49 23 48 14 52 14" /><path d="M45 23 C49 23 48 31 52 31" />
                   <path d="M76 31 C79 31 78 25 81 25" /><path d="M76 31 C79 31 78 37 81 37" />
                 </svg>
-                <div data-lv="0" class="dk-node" style="left:0;width:15%;top:47.5%">총 인구</div>
+                <div data-lv="0" class="dk-node" style="left:0;width:15%;top:35%">총 인구</div>
                 <div data-lv="1" class="dk-node" style="left:22%;width:23%;top:12.5%"><span class="blank-answer">15세 미만</span> 인구</div>
                 <div data-lv="1" class="dk-node" style="left:22%;width:23%;top:57.5%"><span class="blank-answer">15세 이상</span> 인구</div>
                 <div data-lv="2" class="dk-node" style="left:52%;width:24%;top:35%"><span class="blank-answer dk-w3">비경제</span> 활동 인구</div>
