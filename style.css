@@ -2037,3 +2037,6 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
   .slide-card--deck-next .slide-body{ --u:8px; min-height:calc(100dvh - 58px - 24px); }
 }
 @media (max-width:640px){ .slide-card--deck-next .slide-body{ --u:6.2px; } }
+
+/* 표지 가운데 가로선 — 길게 */
+.dk-cover-sub::before{ width:calc(var(--u) * 56); max-width:90%; height:calc(var(--u) * .3); }
