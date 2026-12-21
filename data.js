@@ -114,22 +114,26 @@ const CURRICULUM = [
       {
         title: '경제지표 - 물가, 고용',
         slides: [
-          // ---- 02차시: 캔바 대신 사이트 자체 슬라이드 ----
-          // 빈칸(<span class="blank-answer">)은 클릭하거나, 키보드 →/PageDown/
-          // 스페이스(무선 프리젠터) 를 누를 때마다 순서대로 하나씩 열린다.
+          // ---- 02차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
+          // deck: true → PPT처럼 화면 크기에 비례해서 글자가 커지는 슬라이드.
+          // 빈칸(<span class="blank-answer">)은 클릭하거나 키보드 →/PageDown/
+          // 스페이스(무선 프리젠터)를 누를 때마다 순서대로 하나씩 열린다.
           // data-order 숫자가 있으면 그 순서대로 열린다(없으면 위에서부터).
           {
-            type: 'title',
-            eyebrow: '02차시',
-            title: '경제지표 - 물가, 고용',
-            sub: '2022 개정 교육과정 - 경제수학'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">02차시</p>
+                <p class="dk-cover-title">경제지표 - 물가, 고용</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
           },
 
           {
-            type: 'text',
-            section: '목차',
+            type: 'text', deck: true,
             body: `
-              <ol class="ls-toc">
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
                 <li><span>01</span>경제지표</li>
                 <li><span>02</span>물가지표</li>
                 <li><span>03</span>고용지표</li>
@@ -137,191 +141,177 @@ const CURRICULUM = [
               </ol>`
           },
 
-          {
-            type: 'text',
-            section: '경제지표',
-            label: '경제지표의 뜻과 예시',
-            body: `
-              <div class="ls-define">
-                <p class="ls-define-term">경제지표</p>
-                <p class="ls-define-text">경제 활동의 분야별 상태 또는 성과를 <b>수나 비율</b>로 나타낸 것</p>
-              </div>
-              <p class="ls-examples">예)
-                <span class="blank-answer">물가지표</span>
-                <span class="blank-answer">고용지표</span>
-                <span class="blank-answer">GDP</span> 등 …
-              </p>`
-          },
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
 
           {
-            type: 'text',
-            section: '물가지표',
-            label: '두 가지 물가지표',
+            type: 'text', deck: true,
             body: `
-              <div class="ls-cols">
-                <div class="ls-card">
-                  <p class="ls-card-head"><span class="blank-answer">소비자 물가지수</span> <span class="ls-abbr">CPI</span></p>
-                  <p>소비자가 생활하기 위해 구매하는 상품과 서비스의 가격 변동을 종합적으로 측정하는 지표</p>
-                </div>
-                <div class="ls-card">
-                  <p class="ls-card-head"><span class="blank-answer">생산자 물가지수</span> <span class="ls-abbr">PPI</span></p>
-                  <p>생산자가 국내 시장에 공급하는 상품과 서비스의 가격 변동을 종합적으로 측정하는 지표</p>
-                </div>
-              </div>`
-          },
-
-          {
-            type: 'text',
-            section: '물가지표',
-            label: '물가지수의 계산',
-            body: `
-              <div class="ls-cols">
-                <div class="ls-card ls-card--formula">
-                  <p class="ls-card-head">소비자 물가지수 <span class="ls-abbr">CPI</span></p>
-                  <div class="ls-formula">
-                    <span class="ls-frac">
-                      <span><span class="blank-answer" data-order="2"><em>비교시점</em> 소비자 물가</span></span>
-                      <span><span class="blank-answer" data-order="1"><em>기준시점</em> 소비자 물가</span></span>
-                    </span>
-                    <span class="ls-times">× 100</span>
-                  </div>
-                </div>
-                <div class="ls-card ls-card--formula">
-                  <p class="ls-card-head">생산자 물가지수 <span class="ls-abbr">PPI</span></p>
-                  <div class="ls-formula">
-                    <span class="ls-frac">
-                      <span><span class="blank-answer" data-order="4"><em>비교시점</em> 생산자 물가</span></span>
-                      <span><span class="blank-answer" data-order="3"><em>기준시점</em> 생산자 물가</span></span>
-                    </span>
-                    <span class="ls-times">× 100</span>
-                  </div>
-                </div>
-              </div>
-              <p class="ls-hint">기준시점의 물가지수는 항상 100입니다.</p>`
-          },
-
-          {
-            type: 'text',
-            section: '물가지표',
-            label: '개념 확인 문제',
-            body: `
-              <div class="ls-problem">
-                <p>2024년 12월의 소비자 물가지수는 <b>114.91</b>, 2025년 12월의 소비자 물가지수는 <b>117.57</b>이다.
-                이때 전년 동월 대비 상승률을 계산기를 활용하여 소수 둘째 자리에서 반올림한 값을 계산하시오.</p>
-              </div>
-              <div class="ls-solution">
-                <span class="ls-frac ls-frac--sm">
-                  <span><span class="blank-answer">117.57 − 114.91</span></span>
-                  <span><span class="blank-answer">114.91</span></span>
-                </span>
-                <span class="ls-times">× 100 ≈</span>
-                <span class="blank-answer ls-final">2.3 %</span>
-              </div>`
-          },
-
-          {
-            type: 'text',
-            section: '물가지표',
-            label: '물가 지표의 활용',
-            body: `
-              <ul class="ls-uses">
-                <li><span class="ls-use-key"><span class="blank-answer">기준금리</span> 결정</span>
-                  <span>물가지수가 높으면 <span class="blank-answer">인상</span>을 고려하고,<br>물가지수가 낮으면 <span class="blank-answer">인하</span>를 고려</span></li>
-                <li><span class="ls-use-key"><span class="blank-answer">실질소득</span> 계산</span>
-                  <span>소비자의 실질적인 소득수준을 파악</span></li>
-                <li><span class="ls-use-key"><span class="blank-answer">임금</span> 협상</span>
-                  <span>실질 소득을 바탕으로 노사 간의 협상 진행</span></li>
-                <li><span class="ls-use-key"><span class="blank-answer">CPI</span> 예측</span>
-                  <span>PPI의 변동은 CPI의 변동을 예측하는 선행지표</span></li>
+              <h2 class="dk-h">경제지표</h2>
+              <p class="dk-sub">경제지표의 뜻과 예시</p>
+              <ul class="dk-list">
+                <li>경제 활동의 분야별 상태 또는 성과를 수나 비율로 나타낸 것</li>
+                <li>( <span class="blank-answer">물가지표</span> ) &nbsp;( <span class="blank-answer">고용지표</span> ) &nbsp;( <span class="blank-answer">GDP</span> ) 등 …</li>
               </ul>`
           },
 
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
           {
-            type: 'text',
-            section: '고용지표',
-            label: '경제 활동 인구 용어 정리',
+            type: 'text', deck: true,
             body: `
-              <div class="ls-tree">
-                <svg viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true">
-                  <path d="M15 27 C19 27 18 9 22 9" /><path d="M15 27 C19 27 18 35 22 35" />
-                  <path d="M47 35 C51 35 50 25 54 25" /><path d="M47 35 C51 35 50 46 54 46" />
-                  <path d="M79 46 C82 46 81 38 84 38" /><path d="M79 46 C82 46 81 54 84 54" />
+              <h2 class="dk-h">물가지표</h2>
+              <p class="dk-sub">두 가지 물가지표</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w6" data-order="1">소비자 물가지수</span> ( <span class="blank-answer dk-w2" data-order="2">CPI</span> )</p>
+                  <div class="dk-td dk-def"><span><em>소비자</em>가 생활하기 위해<br>구매하는 상품과 서비스의<br>가격 변동을 종합적으로<br>측정하는 지표</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w6" data-order="4">생산자 물가지수</span> ( <span class="blank-answer dk-w2" data-order="3">PPI</span> )</p>
+                  <div class="dk-td dk-def"><span><em>생산자</em>가 국내 시장에<br>공급하는 상품과 서비스의<br>가격 변동을 종합적으로<br>측정하는 지표</span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">물가지표</h2>
+              <p class="dk-sub">두 가지 물가지표</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th">소비자 물가지수 &nbsp;( CPI )</p>
+                  <div class="dk-td"><span class="dk-frac">
+                    <span><span class="blank-answer" data-order="2"><em>비교시점</em> <b>소비자 물가</b></span></span>
+                    <span><span class="blank-answer" data-order="1"><em>기준시점</em> <b>소비자 물가</b></span></span>
+                  </span><span class="dk-x">X 100</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th">생산자 물가지수 &nbsp;( PPI )</p>
+                  <div class="dk-td"><span class="dk-frac">
+                    <span><span class="blank-answer" data-order="4"><em>비교시점</em> <b>생산자 물가</b></span></span>
+                    <span><span class="blank-answer" data-order="3"><em>기준시점</em> <b>생산자 물가</b></span></span>
+                  </span><span class="dk-x">X 100</span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">물가지표</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <p class="dk-para">2024년 12월의 소비자 물가지수는 114.91, 2025년 12월의 소비자 물가지수는 117.57 이다.
+              이때 전년 동월 대비 상승률을 계산기를 활용하여 소수 둘째 자리에서 반올림한 값을 계산하시오.</p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">물가지표</h2>
+              <p class="dk-sub">물가 지표의 활용</p>
+              <ul class="dk-list dk-list--uses">
+                <li><span class="dk-key">( <span class="blank-answer dk-w4">기준금리</span> ) 결정 :</span><span>물가지수가 높으면 ( <span class="blank-answer dk-w2">인상</span> )을 고려하고,<br>물가지수가 낮으면 ( <span class="blank-answer dk-w2">인하</span> )을 고려</span></li>
+                <li><span class="dk-key">( <span class="blank-answer dk-w4">실질소득</span> ) 계산 :</span><span>소비자의 실질적인 소득수준을 파악</span></li>
+                <li><span class="dk-key">( <span class="blank-answer dk-w4">임금</span> ) 협상 :</span><span>실질 소득을 바탕으로 노사 간의 협상 진행</span></li>
+                <li><span class="dk-key">( <span class="blank-answer dk-w4">CPI</span> ) 예측 :</span><span>PPI의 변동은 CPI의 변동을 예측하는 선행지표</span></li>
+              </ul>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">고용지표</h2>
+              <p class="dk-sub">경제 활동 인구 용어 정리</p>
+              <div class="dk-tree">
+                <svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M15 19 C19 19 18 5 22 5" /><path d="M15 19 C19 19 18 23 22 23" />
+                  <path d="M45 23 C49 23 48 14 52 14" /><path d="M45 23 C49 23 48 31 52 31" />
+                  <path d="M76 31 C79 31 78 25 81 25" /><path d="M76 31 C79 31 78 37 81 37" />
                 </svg>
-                <div data-lv="0" class="ls-node ls-node--root" style="left:0;width:15%;top:45%">총 인구</div>
-                <div data-lv="1" class="ls-node" style="left:22%;width:25%;top:15%"><span class="blank-answer">15세 미만</span> 인구</div>
-                <div data-lv="1" class="ls-node" style="left:22%;width:25%;top:58.3%"><span class="blank-answer">15세 이상</span> 인구</div>
-                <div data-lv="2" class="ls-node" style="left:54%;width:25%;top:41.7%"><span class="blank-answer">비경제</span> 활동 인구</div>
-                <div data-lv="2" class="ls-node" style="left:54%;width:25%;top:76.7%"><span class="blank-answer">경제</span> 활동 인구</div>
-                <div data-lv="3" class="ls-node ls-node--leaf" style="left:84%;width:16%;top:63.3%">실업자</div>
-                <div data-lv="3" class="ls-node ls-node--leaf" style="left:84%;width:16%;top:90%">취업자</div>
+                <div data-lv="0" class="dk-node" style="left:0;width:15%;top:47.5%">총 인구</div>
+                <div data-lv="1" class="dk-node" style="left:22%;width:23%;top:12.5%">( <span class="blank-answer">15세 미만</span> ) 인구</div>
+                <div data-lv="1" class="dk-node" style="left:22%;width:23%;top:57.5%">( <span class="blank-answer">15세 이상</span> ) 인구</div>
+                <div data-lv="2" class="dk-node" style="left:52%;width:24%;top:35%">( <span class="blank-answer dk-w3">비경제</span> ) 활동 인구</div>
+                <div data-lv="2" class="dk-node" style="left:52%;width:24%;top:77.5%">( <span class="blank-answer dk-w3">경제</span> ) 활동 인구</div>
+                <div data-lv="3" class="dk-node" style="left:81%;width:13%;top:62.5%">실업자</div>
+                <div data-lv="3" class="dk-node" style="left:81%;width:13%;top:92.5%">취업자</div>
               </div>`
           },
 
           {
-            type: 'text',
-            section: '고용지표',
-            label: '경제 활동 지표의 계산',
+            type: 'text', deck: true,
             body: `
-              <div class="ls-cols ls-cols--3">
-                <div class="ls-card ls-card--formula">
-                  <p class="ls-card-head">경제 활동 참가율</p>
-                  <p class="ls-card-desc">15세 이상 인구 중 경제 활동 인구의 비율</p>
-                  <div class="ls-formula">
-                    <span class="ls-frac">
-                      <span><span class="blank-answer" data-order="2">경제 활동 인구</span></span>
-                      <span><span class="blank-answer" data-order="1">15세 이상 인구</span></span>
-                    </span>
-                    <span class="ls-times">× 100</span>
-                  </div>
-                </div>
-                <div class="ls-card ls-card--formula">
-                  <p class="ls-card-head">실업률</p>
-                  <p class="ls-card-desc">경제 활동 인구 중 실업자의 비율</p>
-                  <div class="ls-formula">
-                    <span class="ls-frac">
-                      <span><span class="blank-answer" data-order="4">실업자</span></span>
-                      <span><span class="blank-answer" data-order="3"><em>경제 활동 인구</em></span></span>
-                    </span>
-                    <span class="ls-times">× 100</span>
-                  </div>
-                </div>
-                <div class="ls-card ls-card--formula">
-                  <p class="ls-card-head">고용률</p>
-                  <p class="ls-card-desc">15세 이상 인구 중 취업자의 비율</p>
-                  <div class="ls-formula">
-                    <span class="ls-frac">
-                      <span><span class="blank-answer" data-order="6">취업자</span></span>
-                      <span><span class="blank-answer" data-order="5">15세 이상 인구</span></span>
-                    </span>
-                    <span class="ls-times">× 100</span>
-                  </div>
-                </div>
-              </div>
-              <p class="ls-hint">실업률만 분모가 <em>경제 활동 인구</em>라는 점에 주의!</p>`
+              <h2 class="dk-h">고용지표</h2>
+              <p class="dk-sub">경제활동 지표의 계산</p>
+              <div class="dk-table dk-table--3">
+                <div class="dk-col"><p class="dk-th">경제 활동 참가율</p><div class="dk-td dk-def"><span>15세 이상의 인구 중<br><em>경제 활동 인구</em>의 비율</span></div></div>
+                <div class="dk-col"><p class="dk-th">실업률</p><div class="dk-td dk-def"><span>경제 활동 인구 중<br><em>실업자</em>의 비율</span></div></div>
+                <div class="dk-col"><p class="dk-th">고용률</p><div class="dk-td dk-def"><span>15세 이상의 인구 중<br><em>취업자</em>의 비율</span></div></div>
+              </div>`
           },
 
           {
-            type: 'text',
-            section: '고용지표',
-            label: '개념 확인 문제 1',
+            type: 'text', deck: true,
             body: `
-              <p class="ls-ask">다음 사람이 <b>경제 활동 인구</b>에 해당하면 O, 아니면 X를 표시하시오.</p>
-              <ul class="ls-ox">
-                <li><span>최근 한 달 동안 여러 기업에 이력서를 냈지만, 합격을 못한 사람</span><span class="blank-answer">O <small>실업자</small></span></li>
-                <li><span>몇 달 전 직장을 그만둔 뒤, 취업이 안 될 것 같아 구직 활동을 안 하는 사람</span><span class="blank-answer is-x">X <small>비경제 활동</small></span></li>
-                <li><span>하루에 2시간씩 동네 편의점에서 아르바이트를 하며 용돈을 버는 사람</span><span class="blank-answer">O <small>취업자</small></span></li>
-                <li><span>직장에서 근무하지만, 아이를 돌보기 위해 육아휴직을 쓰고 휴식하는 사람</span><span class="blank-answer">O <small>취업자</small></span></li>
+              <h2 class="dk-h">고용지표</h2>
+              <p class="dk-sub">경제활동 지표의 계산</p>
+              <div class="dk-table dk-table--3">
+                <div class="dk-col">
+                  <p class="dk-th">경제 활동 참가율</p>
+                  <div class="dk-td"><span class="dk-frac">
+                    <span><span class="blank-answer" data-order="2"><b>경제 활동 인구</b></span></span>
+                    <span><span class="blank-answer" data-order="1"><b>15세 이상 인구</b></span></span>
+                  </span><span class="dk-x">X 100</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th">실업률</p>
+                  <div class="dk-td"><span class="dk-frac">
+                    <span><span class="blank-answer" data-order="4"><b>실업자</b></span></span>
+                    <span><span class="blank-answer" data-order="3"><em>경제 활동 인구</em></span></span>
+                  </span><span class="dk-x">X 100</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th">고용률</p>
+                  <div class="dk-td"><span class="dk-frac">
+                    <span><span class="blank-answer" data-order="6"><b>취업자</b></span></span>
+                    <span><span class="blank-answer" data-order="5"><b>15세 이상 인구</b></span></span>
+                  </span><span class="dk-x">X 100</span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">고용지표</h2>
+              <p class="dk-sub">개념 확인 문제 1</p>
+              <ul class="dk-list dk-list--ox">
+                <li>최근 한 달 동안 여러 기업에 이력서를 냈지만, 합격을 못함 <span class="blank-answer dk-ox">O</span></li>
+                <li>몇 달 전 직장을 그만둔 뒤, 취업이 안 될 것 같아 구직 활동을 안 하는 사람 <span class="blank-answer dk-ox">X</span></li>
+                <li>하루에 2시간씩 동네 편의점에서 아르바이트를 하며 용돈을 버는 사람 <span class="blank-answer dk-ox">O</span></li>
+                <li>직장에서 근무하지만, 아이를 돌보기 위해 육아휴직을 쓰고 휴식하는 사람 <span class="blank-answer dk-ox">O</span></li>
               </ul>`
           },
 
           {
-            type: 'text',
-            section: '고용지표',
-            label: '개념 확인 문제 2',
+            type: 'text', deck: true,
             body: `
-              <div class="ls-split">
-                <table class="ls-table">
-                  <thead><tr><th></th><th>3월</th><th>4월</th></tr></thead>
+              <h2 class="dk-h">고용지표</h2>
+              <p class="dk-sub">개념 확인 문제 2</p>
+              <div class="dk-split">
+                <ul class="dk-list dk-list--tight">
+                  <li>3월 경제 활동 참가율</li>
+                  <li>3월 실업률</li>
+                  <li>3월 고용률</li>
+                  <li class="gap">4월 경제 활동 참가율</li>
+                  <li>4월 실업률</li>
+                  <li>4월 고용률</li>
+                </ul>
+                <table class="dk-grid">
+                  <thead><tr><th class="diag"></th><th>3월</th><th>4월</th></tr></thead>
                   <tbody>
                     <tr><th>15세 이상 인구수</th><td>120</td><td>120</td></tr>
                     <tr><th>경제 활동 인구수</th><td>100</td><td>90</td></tr>
@@ -329,25 +319,16 @@ const CURRICULUM = [
                     <tr><th>취업자 수</th><td>65</td><td>60</td></tr>
                   </tbody>
                 </table>
-                <div class="ls-answers">
-                  <p class="ls-answers-note">소수 둘째 자리에서 반올림</p>
-                  <dl>
-                    <div><dt>3월 경제 활동 참가율</dt><dd><span class="blank-answer">83.3 %</span></dd></div>
-                    <div><dt>3월 실업률</dt><dd><span class="blank-answer">35 %</span></dd></div>
-                    <div><dt>3월 고용률</dt><dd><span class="blank-answer">54.2 %</span></dd></div>
-                    <div class="gap"><dt>4월 경제 활동 참가율</dt><dd><span class="blank-answer">75 %</span></dd></div>
-                    <div><dt>4월 실업률</dt><dd><span class="blank-answer">33.3 %</span></dd></div>
-                    <div><dt>4월 고용률</dt><dd><span class="blank-answer">50 %</span></dd></div>
-                  </dl>
-                </div>
               </div>`
           },
 
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
           {
-            type: 'title',
-            eyebrow: '04 · 실전 문제',
-            title: '학습지를 펼쳐 주세요',
-            sub: '경제수학 학습지 [02차시] 실전 문제'
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           },
 
           {
