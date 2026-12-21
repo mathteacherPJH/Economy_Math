@@ -1499,3 +1499,29 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 @media (min-width:1800px){ .worksheet-grid{ grid-template-columns:repeat(4,minmax(0,1fr)); } }
 .app.is-collapsed .sidebar-header{ flex-direction:column; gap:.6rem; padding:1rem 0 .9rem; }
 .app.is-collapsed .collapse-btn{ margin:0; }
+
+/* ---------- 원/달러 환율 (외부 라이브러리 없이 동작) ---------- */
+.fx-range{ display:flex; gap:.4rem; flex-wrap:wrap; margin:0 0 .9rem; }
+.fx-range button{
+  font:inherit; font-size:.85rem; padding:.35rem .9rem; cursor:pointer;
+  border:1px solid var(--paper-line); background:#fff; color:var(--text-dark); border-radius:999px;
+}
+.fx-range button:hover{ background:var(--green-softer); }
+.fx-range button.on{ background:var(--green); border-color:var(--green); color:#fff; font-weight:700; }
+.fx-chart-wrap{ position:relative; padding:0; height:380px; border-radius:var(--radius, 14px); background:#fff; overflow:hidden; }
+.fx-chart-wrap canvas{ display:block; }
+.fx-tip{
+  position:absolute; pointer-events:none; white-space:nowrap;
+  background:var(--green); color:#fff; font-size:.8rem; font-weight:600;
+  padding:.3rem .6rem; border-radius:8px; box-shadow:0 4px 12px rgba(27,67,50,.2);
+}
+.fx-conv{ display:flex; align-items:flex-end; gap:.8rem; flex-wrap:wrap; margin-top:1.1rem; }
+.fx-conv label{ display:flex; flex-direction:column; gap:.35rem; font-size:.85rem; color:var(--text-muted); flex:1 1 160px; }
+.fx-conv input{
+  font:inherit; font-size:1.05rem; padding:.55rem .75rem; color:var(--text-dark);
+  border:1px solid var(--paper-line); border-radius:10px; background:#fff;
+}
+.fx-conv input:focus{ outline:none; border-color:var(--green-3); box-shadow:0 0 0 3px var(--green-soft); }
+.fx-conv-eq{ font-size:1.3rem; color:var(--green-2); padding-bottom:.55rem; }
+.fx-note{ margin:.8rem 0 0; font-size:.78rem; color:var(--text-muted); }
+@media (max-width:600px){ .fx-chart-wrap{ height:280px; } }
