@@ -2027,3 +2027,13 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .blank-answer.is-revealed em,
 .slide-card--deck .blank-answer.imp.is-revealed,
 .slide-card--deck .dk-def em{ color:#E03131; }
+
+/* NEXT 화면 — 글자를 슬라이드 정가운데에 (화살표 없음) */
+.slide-card--deck-next .slide-inner{ display:flex; align-items:center; justify-content:center; padding:0; }
+.slide-card--deck-next .slide-body{ display:flex; align-items:center; justify-content:center; width:100%; height:100%; aspect-ratio:auto; padding:0; --u:calc(min(100cqw, 177.78cqh) / 100); }
+.slide-card--deck-next .dk-next{ padding:0; margin:0; margin-right:-.12em; }
+.dk-next::after{ content:none; }
+@media (max-width:1024px){
+  .slide-card--deck-next .slide-body{ --u:8px; min-height:calc(100dvh - 58px - 24px); }
+}
+@media (max-width:640px){ .slide-card--deck-next .slide-body{ --u:6.2px; } }
