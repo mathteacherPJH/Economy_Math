@@ -2568,3 +2568,67 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
   .slide-card--deck .dk-unit li{ font-size:calc(var(--u) * 1.9); padding:calc(var(--u) * .15) 0; }
   .slide-card--deck .dk-why-q{ min-height:calc(var(--u) * 70); }
 }
+
+/* ===== 13차시: 생산함수와 비용함수 ===== */
+.slide-card--deck .dk-list--plain{ margin-top:calc(var(--u) * 3.4); }
+.slide-card--deck .dk-list--plain > li{ padding-left:0; font-size:calc(var(--u) * 2.6); margin-bottom:calc(var(--u) * 2.4); }
+.slide-card--deck .dk-list--plain > li::before{ display:none; }
+.slide-card--deck .dk-fn{ display:grid; grid-template-columns:minmax(0, 1fr) calc(var(--u) * 30); gap:calc(var(--u) * 3); align-items:start; }
+.slide-card--deck .dk-fn-h{ font-size:calc(var(--u) * 2.5); font-weight:800; margin-top:calc(var(--u) * 1.4) !important; }
+.slide-card--deck .dk-fn-axes{ list-style:none; padding:0 0 0 calc(var(--u) * 3); margin:calc(var(--u) * 1.6) 0 0; }
+.slide-card--deck .dk-fn-axes li{ font-size:calc(var(--u) * 2.5); font-weight:700; margin-bottom:calc(var(--u) * 2); }
+.slide-card--deck .dk-fn-axes li::before{ content:'•'; margin-right:.5em; color:var(--green); }
+.slide-card--deck .dk-anchor{ position:relative; display:inline-block; }
+.slide-card--deck .blank-answer.dk-anno{ position:absolute; left:55%; bottom:110%; white-space:nowrap; min-width:0; padding:0; margin:0; border:none !important; background:none !important; box-shadow:none !important; font-size:.85em; font-weight:900; color:transparent; pointer-events:auto; }
+.slide-card--deck .blank-answer.dk-anno.is-revealed{ color:#E03131; }
+.slide-card--deck .blank-answer.dk-anno.is-revealed::before{ content:'↙'; position:absolute; right:100%; top:.35em; margin-right:.1em; }
+.slide-card--deck .dk-graph{ position:relative; width:100%; aspect-ratio:1; margin-top:calc(var(--u) * 1); }
+.slide-card--deck .dk-graph > svg, .slide-card--deck .dk-gcurve svg{ position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.slide-card--deck .dk-graph .dk-axis{ fill:none; stroke:#222; stroke-width:1.1; }
+.slide-card--deck .dk-graph .dk-axis-head{ fill:#222; }
+.slide-card--deck .dk-graph .blank-answer{ border:none !important; background:none !important; box-shadow:none !important; padding:0; margin:0; min-width:0; }
+.slide-card--deck .blank-answer.dk-glabel{ position:absolute; font-size:calc(var(--u) * 3); font-weight:900; font-family:'Times New Roman', serif; line-height:1; min-width:1.2em; text-align:center; }
+.slide-card--deck .blank-answer.dk-glabel:not(.is-revealed){ outline:calc(var(--u) * .16) dashed rgba(45,106,79,.35); border-radius:.2em; }
+.slide-card--deck .dk-glabel--x{ right:-4%; top:94%; }
+.slide-card--deck .dk-glabel--y{ left:-9%; top:-3%; }
+.slide-card--deck .blank-answer.dk-gcurve{ position:absolute; inset:0; display:block; color:transparent; }
+.slide-card--deck .dk-gcurve path{ fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; }
+.slide-card--deck .blank-answer.dk-gcurve.is-revealed{ color:#14A44D; animation:none; }
+.slide-card--deck .blank-answer.dk-gcurve.is-revealed path{ stroke-dasharray:200; stroke-dashoffset:200; animation:dk-draw .8s ease forwards; }
+@keyframes dk-draw{ to{ stroke-dashoffset:0; } }
+.slide-card--deck .dk-costs .dk-td{ min-height:0; }
+.slide-card--deck .dk-cost-ex{ display:flex; justify-content:center; flex-wrap:wrap; gap:calc(var(--u) * 1.2); border-top:1px dashed #C9D6CE; }
+.slide-card--deck .dk-sqrt{ white-space:nowrap; }
+.slide-card--deck .dk-sqrt > span{ border-top:calc(var(--u) * .18) solid currentColor; padding:0 .1em; }
+.slide-card--deck .dk-pformula{ text-align:center; font-family:'Times New Roman', serif; font-size:calc(var(--u) * 2.8) !important; }
+.slide-card--deck table.dk-ptable--cost{ width:100%; table-layout:fixed; margin-top:0; font-size:calc(var(--u) * 1.9); }
+.slide-card--deck table.dk-ptable--cost th, .slide-card--deck table.dk-ptable--cost td{ padding:calc(var(--u) * .7) calc(var(--u) * .4); }
+.slide-card--deck .dk-probnote{ font-size:calc(var(--u) * 2.2); font-weight:600; margin-top:calc(var(--u) * 1.6) !important; }
+@media (max-width:1024px){
+  .slide-card--deck .dk-fn{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-graph{ width:calc(var(--u) * 30); margin:calc(var(--u) * 3) auto 0; }
+  .slide-card--deck table.dk-ptable--cost{ display:grid !important; grid-template-columns:1fr auto; grid-template-rows:repeat(7, auto); grid-auto-flow:column; font-size:1em; }
+  .slide-card--deck table.dk-ptable--cost thead, .slide-card--deck table.dk-ptable--cost tbody, .slide-card--deck table.dk-ptable--cost tr{ display:contents; }
+  .slide-card--deck table.dk-ptable--cost th br{ display:none; }
+  .slide-card--deck table.dk-ptable--cost td{ padding:calc(var(--u) * .7) calc(var(--u) * 2.4); }
+}
+.slide-card--deck .dk-nw{ white-space:nowrap; }
+.slide-card--deck .dk-table--3 .dk-def span{ word-break:keep-all; }
+.slide-card--deck .dk-cost-ex{ flex-wrap:nowrap; gap:calc(var(--u) * .8); font-size:calc(var(--u) * 2.3); }
+.slide-card--deck .dk-cost-ex .blank-answer{ white-space:nowrap; }
+.slide-card--deck .blank-answer.dk-anno{ left:-10%; }
+.slide-card--deck .slide-body table.dk-ptable.dk-ptable--cost{ font-size:calc(var(--u) * 1.8) !important; }
+.slide-card--deck .slide-body table.dk-ptable--cost th{ word-break:keep-all; line-height:1.35; }
+@media (max-width:1024px){
+  .slide-card--deck .slide-body table.dk-ptable.dk-ptable--cost{ font-size:calc(var(--u) * 2.2) !important; }
+  .slide-card--deck .dk-cost-ex{ flex-wrap:wrap; }
+}
+.slide-card--deck .dk-table--fac .dk-td{ font-size:calc(var(--u) * 2.2); }
+.slide-card--deck .dk-table--fac .dk-def span{ white-space:nowrap; }
+@media (max-width:640px){ .slide-card--deck .dk-table--fac .dk-def span{ white-space:normal; } }
+@media (max-width:640px){
+  .slide-card--deck .dk-table--fac .dk-col{ display:grid; grid-template-columns:calc(var(--u) * 11) 1fr; }
+  .slide-card--deck .dk-table--fac .dk-th{ display:flex; align-items:center; justify-content:center; }
+  .slide-card--deck .dk-table--fac .dk-td{ min-height:0 !important; padding:calc(var(--u) * 1.6) calc(var(--u) * 1) !important; }
+  .slide-card--deck .dk-graph{ width:calc(var(--u) * 25); }
+}

@@ -2263,10 +2263,174 @@ const CURRICULUM = [
       {
         title: '생산함수와 비용함수',
         slides: [
+          // ---- 13차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHUfMUWI3o/BSUp-yp3m58_MyfCYhm4QA/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">13차시</p>
+                <p class="dk-cover-title">생산함수와 비용함수</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
           },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>생산함수</li>
+                <li><span>02</span>비용함수</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">생산함수</h2>
+              <p class="dk-sub">생산의 3요소</p>
+              <ul class="dk-list dk-list--plain">
+                <li class="dk-term"><span class="dk-term-k">(1) <span class="blank-answer dk-w4">생산요소</span> :</span><span class="dk-term-v">제품의 생산 과정에서 투입되는 경제 자원</span></li>
+              </ul>
+              <div class="dk-table dk-table--3 dk-table--fac">
+                <div class="dk-col"><p class="dk-th"><span class="blank-answer dk-w3">노동</span></p><div class="dk-td dk-def"><span>상품을 만들기 위해<br>투입되는 인간의 노력</span></div></div>
+                <div class="dk-col"><p class="dk-th"><span class="blank-answer dk-w3">자본</span></p><div class="dk-td dk-def"><span>기계, 공장, 건물 같은<br>물적 자산과 자금</span></div></div>
+                <div class="dk-col"><p class="dk-th"><span class="blank-answer dk-w3">토지</span></p><div class="dk-td dk-def"><span>토지, 지하자원, 산림 등<br>자연에서 얻어지는 자원</span></div></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">생산함수</h2>
+              <p class="dk-sub">생산함수</p>
+              <div class="dk-fn">
+                <div class="dk-fn-l">
+                  <ul class="dk-list dk-list--plain">
+                    <li class="dk-term"><span class="dk-term-k">(2) <span class="dk-anchor"><span class="blank-answer dk-w4" data-order="1">생산함수</span><span class="blank-answer dk-anno dk-anno--up" data-order="2">‘노동’만 생각함</span></span> :</span><span class="dk-term-v"><b class="dk-red">생산요소</b>와 생산량의 관계를 나타내는 함수</span></li>
+                  </ul>
+                  <p class="dk-fn-h">● 생산함수의 그래프</p>
+                  <ul class="dk-fn-axes">
+                    <li>가로축 : <span class="blank-answer dk-w4" data-order="3">노동량(<i>L</i>)</span></li>
+                    <li>세로축 : <span class="blank-answer dk-w4" data-order="4">생산량(<i>Q</i>)</span></li>
+                  </ul>
+                </div>
+                <div class="dk-graph" aria-hidden="true">
+                  <svg viewBox="0 0 100 100"><path class="dk-axis" d="M8 92 H96 M8 92 V4"/><path class="dk-axis-head" d="M93 89.5 L97 92 L93 94.5 Z M5.5 7 L8 3 L10.5 7 Z"/></svg>
+                  <span class="blank-answer dk-glabel dk-glabel--x" data-order="5"><i>L</i></span>
+                  <span class="blank-answer dk-glabel dk-glabel--y" data-order="6"><i>Q</i></span>
+                  <span class="blank-answer dk-gcurve" data-order="7"><svg viewBox="0 0 100 100"><path d="M10 88 C12 40 40 12 96 10"/></svg></span>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">생산함수</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 어느 반도체 기업의 일주일 동안 웨이퍼 생산량 <i>Q</i>(장)은 투입 노동량 <i>L</i>에 대하여 <span class="dk-nw"><i>Q</i> = 2<i>L</i> + 6</span>인 관계에 있다고 한다. 일주일 동안 투입된 노동량이 4일 때, 일주일 동안 웨이퍼 생산량을 구하시오.</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">생산함수</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 어느 방위 산업체가 생산하는 장갑차의 한 달 생산량 <i>Q</i>(대)는 투입 노동량 <i>L</i>(일)에 대하여 <span class="dk-nw"><i>Q</i> = 3<span class="dk-sqrt">√<span>2<i>L</i></span></span></span>인 관계에 있다고 한다. 장갑차 12대를 생산하려면 며칠(일)이 걸리는지 구하시오.</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">비용함수</h2>
+              <p class="dk-sub">비용 요소</p>
+              <ul class="dk-list dk-list--plain">
+                <li class="dk-term"><span class="dk-term-k">(1) <span class="blank-answer dk-w4" data-order="1">비용요소</span> :</span><span class="dk-term-v">생산의 과정에서 드는 비용</span></li>
+              </ul>
+              <div class="dk-table dk-table--2 dk-costs">
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w3" data-order="2">고정</span> 비용</p>
+                  <div class="dk-td dk-def"><span><em>생산량에 관계없이</em><br>고정적으로 투입되는 비용</span></div>
+                  <div class="dk-td dk-cost-ex"><span class="blank-answer dk-w3" data-order="4">임대료</span><span class="blank-answer dk-w3" data-order="5">렌탈비</span><span class="blank-answer dk-w4" data-order="6">대출상환</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w3" data-order="3">가변</span> 비용</p>
+                  <div class="dk-td dk-def"><span><em>생산량에 따라</em> 변하는 비용</span></div>
+                  <div class="dk-td dk-cost-ex"><span class="blank-answer dk-w3" data-order="7"><em>인건비</em></span><span class="blank-answer dk-w4" data-order="8">결제 수수료</span><span class="blank-answer dk-w3" data-order="9">로열티</span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">비용함수</h2>
+              <p class="dk-sub">비용함수</p>
+              <div class="dk-fn">
+                <div class="dk-fn-l">
+                  <ul class="dk-list dk-list--plain dk-fn-list">
+                    <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="1">총비용</span> :</span><span class="dk-term-v"><span class="blank-answer dk-w4" data-order="2">고정 비용</span> + <span class="dk-anchor"><span class="blank-answer dk-w4" data-order="3">가변 비용</span><span class="blank-answer dk-anno dk-anno--up" data-order="4">‘인건비’만 생각함</span></span></span></li>
+                    <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="5">비용함수</span> :</span><span class="dk-term-v">생산량과 총비용의 관계 함수</span></li>
+                  </ul>
+                  <p class="dk-fn-h">● 비용함수의 그래프</p>
+                  <ul class="dk-fn-axes">
+                    <li>가로축 : <span class="blank-answer dk-w4" data-order="6">생산량(<i>Q</i>)</span></li>
+                    <li>세로축 : <span class="blank-answer dk-w4" data-order="7">총비용(<i>C</i>)</span></li>
+                  </ul>
+                </div>
+                <div class="dk-graph" aria-hidden="true">
+                  <svg viewBox="0 0 100 100"><path class="dk-axis" d="M8 92 H96 M8 92 V4"/><path class="dk-axis-head" d="M93 89.5 L97 92 L93 94.5 Z M5.5 7 L8 3 L10.5 7 Z"/></svg>
+                  <span class="blank-answer dk-glabel dk-glabel--x" data-order="8"><i>Q</i></span>
+                  <span class="blank-answer dk-glabel dk-glabel--y" data-order="9"><i>C</i></span>
+                  <span class="blank-answer dk-gcurve" data-order="10"><svg viewBox="0 0 100 100"><path d="M14 84 L92 12"/></svg></span>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">비용함수</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 다음은 ○○구에서 프렌차이즈 카페를 운영하고 있는 A씨의 한 달 동안 비용을 정리한 내역이다.</p>
+              </div>
+              <table class="dk-ptable dk-ptable--cost">
+                <thead><tr><th>매장 임대료</th><th>인건비<br>(알바 1명)</th><th>프렌차이즈<br>로열티</th><th>원두·우유 등<br>재료비</th><th>일회용 컵 등<br>소모품비</th><th>카드 결제<br>수수료</th><th>포스기<br>렌탈비</th></tr></thead>
+                <tbody><tr><td>250</td><td>150</td><td>300</td><td>440</td><td>80</td><td>80</td><td>20</td></tr></tbody>
+              </table>
+              <p class="dk-probnote">고정 비용과 가변 비용을 각각 분류하시오. (단, 세금은 고려하지 않는다.)</p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">비용함수</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 카페를 운영하는 Y씨는 아메리카노 생산량 <i>Q</i>(잔)에 대한 비용함수가</p>
+                <p class="dk-pformula"><i>c</i>(<i>Q</i>) = 100 + 600<i>Q</i> (원)</p>
+                <p class="dk-plain">이라고 한다. 이때 다음 물음에 답하시오.</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
+          },
+
 
           {
             type: 'video',
