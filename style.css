@@ -2133,7 +2133,15 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
     padding:0 calc(var(--u) * 6);
   }
   .slide-card--deck .dk-h{ padding-top:calc(var(--u) * 5.5); }
-  .slide-card--deck .dk-cover{ padding-top:calc(var(--u) * 12); }
+  /* 표지(1페이지)와 NEXT는 예전 위치 그대로 */
+  .slide-card--deck .dk-cover{ padding-top:calc(var(--u) * 17); }
+  .slide-card--deck-next .slide-inner{ padding:0; }
+  .slide-card--deck-next .slide-body{ width:100%; height:100%; padding:0; }
+  /* '학습지 참조'처럼 가운데 글자는 카드 정가운데 (아래 쪽수 자리까지 포함한 카드 전체 기준) */
+  .slide-card--deck .dk-center{
+    position:absolute; left:0; right:0; top:0; bottom:-4.8rem; margin:0 !important;
+    display:flex; align-items:center; justify-content:center;
+  }
 }
 /* 표: 사과·배 칸 너비를 똑같이 */
 .slide-card--deck .dk-grid--gdp{ table-layout:fixed; }
