@@ -1860,9 +1860,176 @@ const CURRICULUM = [
       {
         title: '현재가치와 연금',
         slides: [
+          // ---- 11차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHSXTLACcQ/CxEYrAkQOGrXTIeHrrcHUA/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">11차시</p>
+                <p class="dk-cover-title">현재가치와 연금</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>현재가치와 미래가치</li>
+                <li><span>02</span>연금</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">현재가치와 미래가치</h2>
+              <p class="dk-sub">현재가치 vs 미래가치</p>
+              <div class="dk-side">
+                <div class="dk-years">
+                  <p>1990년대 : <span class="blank-answer dk-w6">약 1000원</span></p>
+                  <p>2020년대 : <span class="blank-answer dk-w6">약 7000원</span></p>
+                </div>
+                <div class="dk-pic" aria-hidden="true">🍜</div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">현재가치와 미래가치</h2>
+              <p class="dk-sub">현재가치 vs 미래가치</p>
+              <div class="dk-pics" aria-hidden="true"><span>🔐</span><span>💵</span><span>🏦</span></div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">현재가치와 미래가치</h2>
+              <p class="dk-sub">현재가치 vs 미래가치</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w4">현재가치</span></p>
+                  <div class="dk-td dk-td--pv"><span>미래의 한 시점에 받게 될 금액과<br>동일한 가치를 갖는 현재 시점의 금액</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w4">미래가치</span></p>
+                  <div class="dk-td dk-td--pv"><span>현재에 받는 금액과<br>동일한 가치를 갖는 미래 시점의 금액</span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">현재가치와 미래가치</h2>
+              <p class="dk-sub">현재가치의 계산</p>
+              <ul class="dk-list dk-list--calc">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">할인율</span> :</span><span class="dk-term-v">현재가치를 구할 때 적용되는 이자율</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">현재가치와 미래가치</h2>
+              <p class="dk-sub">현재가치의 계산</p>
+              <ul class="dk-list dk-list--calc">
+                <li><b class="dk-grn">연 할인율이 <i>r</i></b>이고 <b class="dk-grn">1년마다</b> 단리 또는 복리를 적용한다고 할 때, <b class="dk-grn"><i>n</i>년 후</b>의 <b class="dk-grn"><i>A</i>원</b>의 현재가치</li>
+              </ul>
+              <div class="dk-table dk-table--2 dk-table--pv">
+                <div class="dk-col">
+                  <p class="dk-th"><b class="dk-red">단리</b>에 의한 현재가치</p>
+                  <div class="dk-td dk-formula-td"><span class="blank-answer"><span class="dk-mfrac"><span><i>A</i></span><span>1 + <i>rn</i></span></span></span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th"><b class="dk-red">복리</b>에 의한 현재가치</p>
+                  <div class="dk-td dk-formula-td"><span class="blank-answer"><span class="dk-mfrac"><span><i>A</i></span><span>(1 + <i>r</i>)<sup><i>n</i></sup></span></span></span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">현재가치와 미래가치</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 연 할인율이 4%이고 1년마다 복리를 적용할 때, 5년 후 받게 될 1억의 현재가치를 구하시오. (단, (1.04)<sup>−5</sup> = 0.82로 계산한다.)</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">현재가치와 미래가치</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> L씨는 다음과 같은 두 가지 제안을 받았다.</p>
+                <div class="dk-offer"><span>(가) 지금 5,000만 원을 받는다.</span><span>(나) 10년 후 8,000만 원을 받는다.</span></div>
+                <p class="dk-plain">연 할인율이 5%이고 1년마다 복리로 할인한다고 할 때, L씨는 현재 (가)를 선택하는 것이 유리한가, (나)를 선택하는 것이 유리한가? (단, (1.05)<sup>−10</sup> = 0.61으로 계산한다.)</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연금</h2>
+              <p class="dk-sub">연금의 뜻</p>
+              <ul class="dk-list dk-list--calc">
+                <li>정부 또는 회사 등의 단체로부터 약정 기간 동안 주기적으로 받는 금액</li>
+                <li>종류 : 국민연금(노령연금), 공무원연금, 사학연금, 군인연금, 개인연금 등</li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연금</h2>
+              <p class="dk-sub">연금의 뜻</p>
+              <div class="dk-age">
+                <span class="blank-answer">적은 금액으로 시작</span>
+                <i class="dk-ar dk-ar--l"></i>
+                <b class="dk-age-line"><em>65세</em></b>
+                <i class="dk-ar dk-ar--r"></i>
+                <span class="blank-answer">많은 금액으로 시작</span>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연금</h2>
+              <p class="dk-sub">연금의 현재가치 계산</p>
+              <ul class="dk-list dk-list--calc">
+                <li><b class="dk-grn">연 할인율이 <i>r</i></b>이고 <b class="dk-grn">1년마다</b> 복리를 적용한다고 할 때, 현재부터 <b class="dk-grn">1년마다</b> <b class="dk-grn"><i>A</i>원</b>을 <b class="dk-grn"><i>n</i>년</b> 동안 받는 총금액의 현재가치는</li>
+              </ul>
+              <p class="dk-formula"><span class="blank-answer dk-w6"><span class="dk-mfrac"><span><i>A</i>(1 + <i>r</i>){1 − (1 + <i>r</i>)<sup>−<i>n</i></sup>}</span><span><i>r</i></span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연금</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제]</b> P씨는 매월 1일 700만 원씩을 20년간 수령하는 연금복권에 당첨되었다. 오늘은 P씨가 첫 번째 연금을 수령하는 날이다. 앞으로 20년간 수령하게 될 이 연금의 현재가치를 구하시오. (단, 연 할인율 6%로 1개월마다 복리를 적용하고, (1.005)<sup>−240</sup> = 0.3으로 계산한다.)</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },

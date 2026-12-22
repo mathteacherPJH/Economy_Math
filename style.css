@@ -2412,3 +2412,44 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 @media (max-width:640px){
   .slide-card--deck .dk-formula{ font-size:calc(var(--u) * 3.6); }
 }
+
+/* ===== 11차시 덱 추가 요소 ===== */
+.slide-card--deck b.dk-grn{ color:var(--green-2); font-weight:900; }
+/* 1990/2020 + 그림 */
+.slide-card--deck .dk-side{ display:grid; grid-template-columns:1fr auto; align-items:center; gap:calc(var(--u) * 4); margin-top:calc(var(--u) * 2); }
+.slide-card--deck .dk-years p{ font-size:calc(var(--u) * 2.8); font-weight:800; margin-bottom:calc(var(--u) * 5) !important; }
+.slide-card--deck .dk-pic{ font-size:calc(var(--u) * 20); line-height:1; }
+.slide-card--deck .dk-pics{ display:flex; justify-content:space-around; align-items:center; margin-top:calc(var(--u) * 5); font-size:calc(var(--u) * 16); line-height:1; }
+/* 현재가치 공식 표 */
+.slide-card--deck .dk-table--pv .dk-th{ font-size:calc(var(--u) * 2.4); }
+.slide-card--deck .dk-formula-td{ font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3.8); }
+.slide-card--deck .dk-formula-td .blank-answer{ min-width:calc(var(--u) * 18); font-family:inherit; padding:calc(var(--u) * .8) calc(var(--u) * 1.6); }
+.slide-card--deck .dk-formula .blank-answer:has(.dk-mfrac), .slide-card--deck .dk-formula-td .blank-answer{ line-height:1.25; }
+/* (가)/(나) 제안 상자 */
+.slide-card--deck .dk-offer{ display:grid; grid-template-columns:1fr 1fr; border:1px solid #888; margin:0 0 calc(var(--u) * 2.4); }
+.slide-card--deck .dk-offer span{ padding:calc(var(--u) * 1) calc(var(--u) * 1.6); font-size:calc(var(--u) * 2.2); font-weight:600; }
+.slide-card--deck .dk-offer span + span{ border-left:1px solid #888; }
+.slide-card--deck .dk-probset p.dk-plain{ padding-left:0; text-indent:0; }
+/* 65세 그림 */
+.slide-card--deck .dk-age{ display:grid; grid-template-columns:1fr auto auto auto 1fr; align-items:center; column-gap:calc(var(--u) * 2.4); margin-top:calc(var(--u) * 3); }
+.slide-card--deck .dk-age .blank-answer{ font-size:calc(var(--u) * 2.6); text-align:center; }
+.slide-card--deck .dk-age > .blank-answer:first-child{ justify-self:end; }
+.slide-card--deck .dk-age-line{ position:relative; width:calc(var(--u) * .25); height:calc(var(--u) * 26); background:#222; }
+.slide-card--deck .dk-age-line em{ position:absolute; top:100%; left:50%; transform:translateX(-50%); margin-top:calc(var(--u) * 1); font-style:normal; font-size:calc(var(--u) * 2.6); font-weight:900; white-space:nowrap; color:#222; }
+.slide-card--deck .dk-ar{ display:block; width:calc(var(--u) * 14); height:calc(var(--u) * 8); background:#CBD5DF; }
+.slide-card--deck .dk-ar--l{ clip-path:polygon(0 50%, 38% 0, 38% 25%, 100% 25%, 100% 75%, 38% 75%, 38% 100%); }
+.slide-card--deck .dk-ar--r{ clip-path:polygon(100% 50%, 62% 0, 62% 25%, 0 25%, 0 75%, 62% 75%, 62% 100%); }
+@media (max-width:640px){
+  .slide-card--deck .dk-side{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-pic{ font-size:calc(var(--u) * 14); text-align:center; }
+  .slide-card--deck .dk-pics{ font-size:calc(var(--u) * 10); }
+  .slide-card--deck .dk-offer{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-offer span + span{ border-left:none; border-top:1px solid #888; }
+  .slide-card--deck .dk-age{ column-gap:calc(var(--u) * 1); }
+  .slide-card--deck .dk-age .blank-answer{ font-size:calc(var(--u) * 2.2); word-break:keep-all; min-width:0; }
+  .slide-card--deck .dk-ar{ width:calc(var(--u) * 6); height:calc(var(--u) * 4); }
+  .slide-card--deck .dk-age-line{ height:calc(var(--u) * 18); }
+  .slide-card--deck .dk-formula .dk-mfrac{ font-size:.8em; }
+}
+.slide-card--deck .dk-td--pv{ font-size:calc(var(--u) * 2.25); text-align:center; word-break:keep-all; line-height:1.9; }
+@media (min-width:641px){ .slide-card--deck .dk-age .blank-answer{ white-space:nowrap; } }
