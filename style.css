@@ -2150,3 +2150,66 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 @media (min-width:1025px){
   .slide-card--deck .dk-quiz{ max-width:calc(var(--u) * 76); margin-left:auto; margin-right:auto; }
 }
+
+/* 빨간 정답·핵심어도 네이비 정답과 똑같이 굵게 */
+.slide-card--deck .blank-answer.is-revealed em,
+.slide-card--deck .blank-answer.imp.is-revealed,
+.slide-card--deck .dk-def em{ font-weight:900; }
+
+/* ===== 04차시 덱 추가 요소 ===== */
+/* 문장 속 강조(정답 아님): 빨강 굵게 */
+.slide-card--deck .dk-hl{ font-style:normal; color:#E03131; font-weight:900; }
+/* 상황 예시 + 아래 답 줄 */
+.slide-card--deck .dk-list--ex > li{ font-size:calc(var(--u) * 2.5); margin-bottom:calc(var(--u) * 4); }
+.slide-card--deck .dk-ans{ margin:calc(var(--u) * 1.6) 0 0 !important; font-size:calc(var(--u) * 2.5); font-weight:800; }
+.slide-card--deck .dk-ans--pair{ display:flex; justify-content:center; gap:calc(var(--u) * 10); }
+.slide-card--deck .dk-ans--center{ text-align:center; }
+/* %p 식 */
+.slide-card--deck .dk-expr{ font-size:calc(var(--u) * 2.6); font-weight:800; white-space:nowrap; }
+.slide-card--deck .dk-frac--wide{ width:auto; max-width:none; }
+.slide-card--deck .dk-frac--wide > span{ padding-left:calc(var(--u) * 1); padding-right:calc(var(--u) * 1); }
+.slide-card--deck .dk-frac .blank-answer.dk-w3,
+.slide-card--deck .dk-frac .blank-answer.dk-w4,
+.slide-card--deck .dk-frac .blank-answer.dk-w6{ display:inline-block; }
+.slide-card--deck .dk-frac .blank-answer.dk-w3{ min-width:3em; }
+.slide-card--deck .dk-frac .blank-answer.dk-w4{ min-width:4.6em; }
+.slide-card--deck .dk-frac .blank-answer.dk-w6{ min-width:7em; }
+/* 양수/음수 표 칸 */
+.slide-card--deck .dk-list--sign > li{ font-size:calc(var(--u) * 2.15); margin-bottom:calc(var(--u) * 3.4); }
+/* 문제 상자 */
+.slide-card--deck .dk-box{ margin-top:calc(var(--u) * 3.6) !important; padding:calc(var(--u) * 2.6) calc(var(--u) * 3); border:1px solid #DCE5DF; border-left:calc(var(--u) * .6) solid var(--green); border-radius:calc(var(--u) * 1.4); background:#fff; font-weight:600; line-height:1.9; word-break:keep-all; }
+.slide-card--deck .dk-q{ margin-top:calc(var(--u) * 3.6) !important; font-weight:800; word-break:keep-all; }
+/* 계산 방법 줄(분수 포함) */
+.slide-card--deck .dk-list--calc > li{ font-size:calc(var(--u) * 2.5); margin-bottom:calc(var(--u) * 3.4); }
+.slide-card--deck .dk-list--calc > li.dk-calc{ display:flex; align-items:center; gap:calc(var(--u) * 1.6); }
+.slide-card--deck .dk-list--calc > li.dk-calc::before{ top:50%; transform:translateY(-50%); }
+.slide-card--deck .dk-say{ color:var(--green-2); font-weight:900; }
+.slide-card--deck .dk-note{ display:block; margin-top:calc(var(--u) * .6); color:#E03131; font-size:calc(var(--u) * 1.7); font-weight:700; }
+/* 표 위 작은 설명 */
+.slide-card--deck .dk-cap{ margin-top:calc(var(--u) * 2) !important; text-align:right; font-size:calc(var(--u) * 1.8); font-weight:600; color:#4A5A52; }
+.slide-card--deck .dk-cap + .dk-grid{ margin-top:calc(var(--u) * .8); }
+.slide-card--deck .dk-grid--cpi col.c-head{ width:26%; }
+.slide-card--deck .dk-list--tight2{ margin-top:calc(var(--u) * 3.2) !important; }
+.slide-card--deck .dk-list--tight2 > li{ font-size:calc(var(--u) * 2.45); margin-bottom:calc(var(--u) * 2.4); word-break:keep-all; }
+@media (max-width:1024px){
+  .slide-card--deck .dk-list--calc > li.dk-calc{ flex-wrap:wrap; }
+  .slide-card--deck .dk-ans--pair{ gap:calc(var(--u) * 4); flex-wrap:wrap; }
+}
+@media (max-width:640px){
+  .slide-card--deck .dk-expr{ white-space:normal; }
+  .slide-card--deck .dk-frac--wide > span{ white-space:normal; }
+  .slide-card--deck .dk-grid--cpi{ font-size:calc(var(--u) * 1.9); }
+}
+.slide-card--deck .dk-def--sm{ font-size:calc(var(--u) * 2.2); }
+.slide-card--deck .dk-def--sm > span{ word-break:keep-all; }
+@media (min-width:641px){
+  .slide-card--deck .dk-grid--cpi tbody th{ white-space:nowrap; font-size:calc(var(--u) * 2.15); }
+  .slide-card--deck .dk-grid--cpi col.c-head{ width:28%; }
+}
+
+/* 용어 정의 "빈칸 : 설명" — 줄이 바뀌어도 설명의 시작점(콜론 뒤)에 맞춰 정렬,
+   손으로 줄바꿈하지 않고 오른쪽 여백(왼쪽과 같은 폭)까지 채운 뒤 자연스럽게 줄바꿈 */
+.slide-card--deck .dk-term{ display:grid; grid-template-columns:auto 1fr; column-gap:.4em; align-items:baseline; }
+.slide-card--deck .dk-term-k{ white-space:nowrap; }
+.slide-card--deck .dk-term-v{ word-break:keep-all; }
+.slide-card--deck .dk-term > .dk-sublist{ grid-column:1 / -1; }

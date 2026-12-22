@@ -396,13 +396,13 @@ const CURRICULUM = [
               <h2 class="dk-h">주가지수</h2>
               <p class="dk-sub">증권시장</p>
               <ul class="dk-list dk-list--sec">
-                <li><span class="blank-answer dk-w4">유가증권</span> : 재산상의 권리나 돈으로서의 가치를 표시한 증서
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">유가증권</span> :</span><span class="dk-term-v">재산상의 권리나 돈으로서의 가치를 표시한 증서</span>
                   <ul class="dk-sublist">
-                    <li><span class="blank-answer dk-w2">주식</span> : 회사가 자금을 마련하기 위해 발행하는 자본의 단위이자<br>권리와 의무를 나타내는 것</li>
-                    <li><span class="blank-answer dk-w2">채권</span> : 정부, 지자체, 금융 기관, 회사 등이 비교적 오랜 기간 필요한<br>거액의 자금을 조달하기 위해 발행하는 채무 증서</li>
+                    <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w2">주식</span> :</span><span class="dk-term-v">회사가 자금을 마련하기 위해 발행하는 자본의 단위이자 권리와 의무를 나타내는 것</span></li>
+                    <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w2">채권</span> :</span><span class="dk-term-v">정부, 지자체, 금융 기관, 회사 등이 비교적 오랜 기간 필요한 거액의 자금을 조달하기 위해 발행하는 채무 증서</span></li>
                   </ul>
                 </li>
-                <li><span class="blank-answer dk-w4">증권시장</span> : 유가증권이 발행되고, 투자자들 사이에서 매매가<br>이루어지는 추상적인 시장</li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">증권시장</span> :</span><span class="dk-term-v">유가증권이 발행되고, 투자자들 사이에서 매매가 이루어지는 추상적인 시장</span></li>
               </ul>`
           },
 
@@ -470,7 +470,7 @@ const CURRICULUM = [
               <h2 class="dk-h">국내총생산(GDP)</h2>
               <p class="dk-sub">국내총생산(GDP)의 뜻</p>
               <ul class="dk-list">
-                <li><span class="blank-answer dk-w6">국내총생산</span> : 일정 기간에 한 나라 안에서 생산된<br>최종 생산물의 시장 가치의 합</li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w6">국내총생산</span> :</span><span class="dk-term-v">일정 기간에 한 나라 안에서 생산된 최종 생산물의 시장 가치의 합</span></li>
               </ul>`
           },
 
@@ -586,9 +586,205 @@ const CURRICULUM = [
       {
         title: '퍼센트와 퍼센트포인트',
         slides: [
+          // ---- 04차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHSQ0SAUrQ/RIE2HKK5OjTaCjnooqr9qQ/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">04차시</p>
+                <p class="dk-cover-title">퍼센트와 퍼센트포인트</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>퍼센트와 퍼센트포인트</li>
+                <li><span>02</span>소비자 물가상승률</li>
+                <li><span>03</span>경제성장률</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">퍼센트와 퍼센트포인트</h2>
+              <p class="dk-sub">증가/감소를 나타내는 상황</p>
+              <ul class="dk-list dk-list--ex">
+                <li>작년 ○○고등학교 1학년 학생 수는 <em class="dk-hl">100명</em>이었는데, 올해 <em class="dk-hl">150명</em>이 되었다.
+                  <p class="dk-ans"><span class="blank-answer dk-w3">50</span>% 증가했다.</p></li>
+                <li>전년도 12월 물가상승률은 <em class="dk-hl">2%</em>인데, 올해 12월 물가상승률은 <em class="dk-hl">4%</em>이다.
+                  <p class="dk-ans"><span class="blank-answer dk-w3">100</span>% 증가했다.</p></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">퍼센트와 퍼센트포인트</h2>
+              <p class="dk-sub">퍼센트와 퍼센트포인트의 뜻</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w4">퍼센트</span> <span class="blank-answer dk-w2">%</span></p>
+                  <div class="dk-td dk-def dk-def--sm"><span>퍼센트뿐만 아니라 모든 값의 증감률을<br>나타내는 데에 사용</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w6">퍼센트포인트</span> <span class="blank-answer dk-w2">%p</span></p>
+                  <div class="dk-td dk-def dk-def--sm"><span>특별히 <em>퍼센트의 증감</em>을<br>나타낼 때만 사용</span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">퍼센트와 퍼센트포인트</h2>
+              <p class="dk-sub">퍼센트와 퍼센트포인트의 뜻</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th">퍼센트 <span class="dk-abbr">%</span></p>
+                  <div class="dk-td"><span class="dk-frac">
+                    <span><span class="blank-answer dk-w3" data-order="2">이후</span> − <span class="blank-answer dk-w3" data-order="3">이전</span></span>
+                    <span><span class="blank-answer dk-w3" data-order="1">이전</span></span>
+                  </span><span class="dk-x">X 100</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th">퍼센트포인트 <span class="dk-abbr">%p</span></p>
+                  <div class="dk-td"><span class="dk-expr"><span class="blank-answer dk-w3" data-order="4">이후</span> − <span class="blank-answer dk-w3" data-order="5">이전</span></span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">퍼센트와 퍼센트포인트</h2>
+              <p class="dk-sub">퍼센트와 퍼센트포인트의 뜻</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th">퍼센트 <span class="dk-abbr">%</span></p>
+                  <div class="dk-td"><ul class="dk-list dk-list--cell dk-list--sign">
+                    <li><span class="blank-answer dk-w3">양수</span>일 때, (양수)% <span class="blank-answer dk-w3">증가</span>했다.</li>
+                    <li><span class="blank-answer dk-w3">음수</span>일 때, (양수)% <span class="blank-answer dk-w3">감소</span>했다.</li>
+                  </ul></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th">퍼센트포인트 <span class="dk-abbr">%p</span></p>
+                  <div class="dk-td"><ul class="dk-list dk-list--cell dk-list--sign">
+                    <li><span class="blank-answer dk-w3">양수</span>일 때, (양수)%p <span class="blank-answer dk-w3">증가</span>했다.</li>
+                    <li><span class="blank-answer dk-w3">음수</span>일 때, (양수)%p <span class="blank-answer dk-w3">감소</span>했다.</li>
+                  </ul></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">퍼센트와 퍼센트포인트</h2>
+              <p class="dk-sub">개념 확인 문제 1</p>
+              <p class="dk-para dk-box">질병관리청은 2019~2025년 ‘청소년건강패널조사’ 1~7차(초6~고3) 통계 분석 결과, 초등학교 6학년 0.35%에 불과했던 ‘평생 담배 제품 사용 경험률’은 고등학교 3학년 시기 11.93%로 지난 6년간 <span class="blank-answer dk-w4">11.58</span>%p 증가했다고 밝혔다.</p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">퍼센트와 퍼센트포인트</h2>
+              <p class="dk-sub">개념 확인 문제 2</p>
+              <p class="dk-para dk-q">A 국가의 전년도 고용률은 50%였고, 올해 고용률은 60%이다. 이때 빈칸에 들어갈 알맞은 수는?</p>
+              <ol class="dk-qs">
+                <li>(1) A 국가의 전년도 대비 올해 고용률은 <span class="blank-answer dk-w3">20</span>% 증가하였다.</li>
+                <li>(2) A 국가의 전년도 대비 올해 고용률은 <span class="blank-answer dk-w3">10</span>%p 증가하였다.</li>
+                <li>(3) A 국가의 올해 고용률은 전년도 대비 <span class="blank-answer dk-w3">1.2</span>배가 되었다.</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">소비자 물가상승률</h2>
+              <p class="dk-sub">소비자 물가상승률의 뜻과 계산</p>
+              <ul class="dk-list dk-list--calc">
+                <li>소비자 물가상승률 : <span class="blank-answer dk-w6">소비자물가지수</span>의 증감률</li>
+                <li class="dk-calc"><span>계산 방법 :</span><span class="dk-frac dk-frac--wide">
+                  <span><span class="blank-answer dk-w4" data-order="3">금년도 CPI</span> − <span class="blank-answer dk-w4" data-order="4">전년도 CPI</span></span>
+                  <span><span class="blank-answer dk-w4" data-order="2">전년도 CPI</span></span>
+                </span><span class="dk-x">X 100</span></li>
+                <li>표현 방법 : <span class="dk-say">“소비자 물가상승률은 ( +○%, −○% )이다.”</span>
+                  <small class="dk-note">※ 음수여도 부호를 붙여서 쓴다</small></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">소비자 물가상승률</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <p class="dk-cap">(기준 연도: 2020년)</p>
+              <table class="dk-grid dk-grid--gdp dk-grid--cpi">
+                <colgroup><col class="c-head"><col><col><col><col><col></colgroup>
+                <thead><tr><th>연도</th><th>2018</th><th>2019</th><th>2020</th><th>2021</th><th>2022</th></tr></thead>
+                <tbody>
+                  <tr><th>소비자 물가지수</th><td>99.1</td><td>99.5</td><td>100.0</td><td>102.5</td><td>107.7</td></tr>
+                  <tr><th>소비자 물가 상승률(%)</th><td>1.5</td><td>0.4</td><td>0.5</td><td>2.5</td><td><span class="blank-answer dk-w3">5.1%</span></td></tr>
+                </tbody>
+              </table>
+              <ul class="dk-list dk-list--tight2">
+                <li>소비자 물가상승률 2021년 2.5%에서 <span class="blank-answer dk-w3">2.6</span>%p 상승했습니다.</li>
+                <li>소비자 물가상승률 2021년 2.5%에 비해 <span class="blank-answer dk-w3">104</span>% 상승했습니다.</li>
+              </ul>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">경제성장률</h2>
+              <p class="dk-sub">경제성장률의 뜻과 계산</p>
+              <ul class="dk-list dk-list--calc">
+                <li>경제성장률 : <span class="blank-answer dk-w6"><em>실질</em>GDP</span>의 증감률</li>
+                <li class="dk-calc"><span>계산 방법 :</span><span class="dk-frac dk-frac--wide">
+                  <span><span class="blank-answer dk-w6" data-order="3">금년도 실질GDP</span> − <span class="blank-answer dk-w6" data-order="4">전년도 실질GDP</span></span>
+                  <span><span class="blank-answer dk-w6" data-order="2">전년도 실질GDP</span></span>
+                </span><span class="dk-x">X 100</span></li>
+                <li>표현 방법 : <span class="dk-say">“경제성장률은 ( +○%, −○% )이다.”</span>
+                  <small class="dk-note">※ 음수여도 부호를 붙여서 쓴다</small></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">경제성장률</h2>
+              <p class="dk-sub">경제성장률의 뜻과 계산</p>
+              <table class="dk-grid dk-grid--gdp">
+                <colgroup><col class="c-head"><col><col><col></colgroup>
+                <thead><tr><th>연도</th><th>2023</th><th>2024</th><th>2025</th></tr></thead>
+                <tbody><tr><th>실질 GDP (달러)</th><td>9,000</td><td>11,000</td><td>12,000</td></tr></tbody>
+              </table>
+              <ul class="dk-list dk-list--tight2">
+                <li>2024년, 2025년 경제성장률을 각각 구하시오. (소수 둘째 자리에서 반올림)
+                  <p class="dk-ans dk-ans--pair"><span>2024년 : <span class="blank-answer dk-w4">22.2%</span></span><span>2025년 : <span class="blank-answer dk-w4">9.1%</span></span></p></li>
+                <li>A 국가의 2024년 대비 2025년 경제성장률의 증감을 퍼센트포인트로 표현
+                  <p class="dk-ans dk-ans--center"><span class="blank-answer dk-w6">13.1%p 감소하였다.</span></p></li>
+              </ul>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           },
 
           {
