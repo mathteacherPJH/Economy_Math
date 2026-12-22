@@ -108,6 +108,7 @@
   function selectTopic(uIdx, tIdx) {
     currentUnitIndex = uIdx;
     currentTopicIndex = tIdx;
+    cancelNav();
     currentPageIndex = 0;
 
     const unitEl = tocEl.querySelector(`.unit[data-unit-index="${uIdx}"]`);
@@ -326,13 +327,38 @@
     return getPages(CURRICULUM[currentUnitIndex].topics[currentTopicIndex]);
   }
 
+  // 덱 슬라이드끼리 넘길 때는 이전 장을 0.2초 동안 부드럽게 내보낸 뒤 다음 장을 그린다.
+  var pendingNav = null;
+  function cancelNav() {
+    if (pendingNav) { clearTimeout(pendingNav.timer); pendingNav = null; }
+  }
+  function flushNav() {
+    if (!pendingNav) return;
+    const run = pendingNav.run;
+    clearTimeout(pendingNav.timer);
+    pendingNav = null;
+    run();
+  }
+
   function goPage(i, revealAll = false) {
+    flushNav();
     const pages = currentPages();
     if (i < 0 || i >= pages.length || i === currentPageIndex) return;
-    navDir = i > currentPageIndex ? 1 : -1;
-    currentPageIndex = i;
-    revealAllOnRender = revealAll;
-    renderStage();
+    const dir = i > currentPageIndex ? 1 : -1;
+    const run = () => {
+      navDir = dir;
+      currentPageIndex = i;
+      revealAllOnRender = revealAll;
+      renderStage();
+    };
+    const oldCard = stage.querySelector('.slide-card--deck');
+    if (oldCard && pages[i].deck) {
+      oldCard.dataset.leave = dir > 0 ? 'next' : 'prev';
+      if (pages[i].deck === 'next') oldCard.dataset.toNext = '1';
+      pendingNav = { run, timer: setTimeout(flushNav, 200) };
+    } else {
+      run();
+    }
   }
 
   function orderedBlanks() {
@@ -344,6 +370,7 @@
   }
 
   function step(dir) {
+    flushNav();
     const blanks = orderedBlanks();
     if (dir > 0) {
       const next = blanks.find((b) => !b.classList.contains('is-revealed'));
@@ -579,6 +606,7 @@
   brandHomeBtn.addEventListener('click', () => {
     currentUnitIndex = null;
     currentTopicIndex = null;
+    cancelNav();
     currentPageIndex = 0;
     tocEl.querySelectorAll('.unit').forEach((el) => el.classList.remove('is-open', 'is-active'));
     tocEl.querySelectorAll('.slide-list button').forEach((btn) => btn.classList.remove('is-active'));
@@ -620,6 +648,7 @@
   function renderWorksheetsPage() {
     currentUnitIndex = null;
     currentTopicIndex = null;
+    cancelNav();
     currentPageIndex = 0;
 
     document.body.classList.remove('is-landing', 'is-scroll-mode');
