@@ -810,9 +810,188 @@ const CURRICULUM = [
       {
         title: '환율의 계산',
         slides: [
+          // ---- 05차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHSXcszZjw/-0-KElS6_Ong7uvI5ahIEA/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">05차시</p>
+                <p class="dk-cover-title">환율의 계산</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>환율의 계산</li>
+                <li><span>02</span>환전수수료의 할인</li>
+                <li><span>03</span>은행별 환전수수료 조사해 보기</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환율의 계산</h2>
+              <p class="dk-sub">환율의 뜻</p>
+              <ul class="dk-list dk-list--calc">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w3" data-order="1">환율</span> :</span><span class="dk-term-v">두 국가의 통화를 교환할 때 적용하는 비율</span></li>
+                <li class="dk-calc"><span>계산 방법 :</span><span class="dk-frac dk-frac--wide">
+                  <span><span class="blank-answer dk-w4" data-order="3">국내 통화</span></span>
+                  <span><span class="blank-answer dk-w4" data-order="2">외국 통화</span></span>
+                </span></li>
+              </ul>
+              <div class="dk-pairs">
+                <p>① 미국 <span class="blank-answer dk-w3" data-order="5">USD</span> : <span class="blank-answer dk-w6" data-order="6">원/달러 환율</span></p>
+                <p>② 유럽 <span class="blank-answer dk-w3" data-order="7">EUR</span> : <span class="blank-answer dk-w6" data-order="8">원/유로 환율</span></p>
+                <p>③ 중국 <span class="blank-answer dk-w3" data-order="9">CNY</span> : <span class="blank-answer dk-w6" data-order="10">원/위안 환율</span></p>
+                <p>④ 일본 <span class="blank-answer dk-w3" data-order="11">JPY</span> : <span class="blank-answer dk-w6" data-order="12">원/100엔 환율</span></p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환율의 계산</h2>
+              <p class="dk-sub">환전수수료</p>
+              <ul class="dk-list dk-list--calc">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w6">매매기준율</span> :</span><span class="dk-term-v">외화를 사고, 팔 때의 기준이 되는 환율</span></li>
+                <li class="dk-eq-li">살 때 환율 = <span class="blank-answer dk-w6">매매기준율</span> <span class="blank-answer dk-w2">+</span> <span class="blank-answer dk-w6">환전수수료</span>
+                  <small class="dk-note">매매기준율보다 ‘높은’ 환율에 사게 된다.</small></li>
+                <li class="dk-eq-li">팔 때 환율 = <span class="blank-answer dk-w6">매매기준율</span> <span class="blank-answer dk-w2">−</span> <span class="blank-answer dk-w6">환전수수료</span>
+                  <small class="dk-note">매매기준율보다 ‘낮은’ 환율에 팔게 된다.</small></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환율의 계산</h2>
+              <p class="dk-sub">개념 확인 문제 1</p>
+              <div class="dk-tables">
+                <table class="dk-grid dk-grid--gdp">
+                  <thead>
+                    <tr><th colspan="2">국가별 A사 OTT 월정액 요금</th></tr>
+                    <tr><th>국가</th><th>요금</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><th>튀르키예</th><td>100리라</td></tr>
+                    <tr><th>일본</th><td>940엔</td></tr>
+                    <tr><th>미국</th><td>16달러</td></tr>
+                  </tbody>
+                </table>
+                <table class="dk-grid dk-grid--gdp">
+                  <thead>
+                    <tr><th colspan="2">환율</th></tr>
+                    <tr><th>통화 명</th><th>환율(원)</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><th>튀르키예 TRY</th><td>70</td></tr>
+                    <tr><th>일본 JPY100</th><td>900</td></tr>
+                    <tr><th>미국 USD</th><td>1,400</td></tr>
+                  </tbody>
+                </table>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환율의 계산</h2>
+              <p class="dk-sub">개념 확인 문제 2</p>
+              <table class="dk-grid dk-grid--gdp dk-grid--fx">
+                <thead>
+                  <tr><th rowspan="2">날짜</th><th rowspan="2">매매기준율(원)</th><th colspan="2">환율(원)</th></tr>
+                  <tr><th>살 때</th><th>팔 때</th></tr>
+                </thead>
+                <tbody><tr><th>4월 4일</th><td>1,300</td><td>1,326</td><td>1,274</td></tr></tbody>
+              </table>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환전수수료의 할인</h2>
+              <p class="dk-sub">환전 우대율</p>
+              <ul class="dk-list dk-list--calc">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w6">환전 우대율</span> :</span><span class="dk-term-v">환전수수료를 할인해 주는 백분율</span></li>
+                <li class="dk-calc"><span>할인 금액 :</span><span class="blank-answer dk-w6">환전수수료</span><span>X</span><span class="dk-frac dk-frac--wide">
+                  <span><span class="blank-answer dk-w6">환전 우대율</span></span>
+                  <span>100</span>
+                </span></li>
+              </ul>
+              <p class="dk-line"><span class="blank-answer imp">(실제 지불 환전수수료 = 환전수수료 − 할인금액)</span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환전수수료의 할인</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <table class="dk-grid dk-grid--gdp dk-grid--fx">
+                <thead>
+                  <tr><th rowspan="2">통화명</th><th rowspan="2">매매기준율(원)</th><th colspan="2">환율(원)</th></tr>
+                  <tr><th>살 때</th><th>팔 때</th></tr>
+                </thead>
+                <tbody><tr><th>미국 USD</th><td>1,340</td><td>1,364</td><td>1,316</td></tr></tbody>
+              </table>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환전수수료 조사하기</h2>
+              <p class="dk-sub">은행별 원/달러 환율 환전수수료를 조사하여 작성하고, 서로 비교해 보자.</p>
+              <p class="dk-center">직접 은행 사이트에 접속하여<br>매매기준율, 환전수수료를 각각 조사하여 작성해 보자.</p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환전수수료 조사하기</h2>
+              <p class="dk-sub">은행별 원/달러 환율 환전수수료를 조사하여 작성하고, 서로 비교해 보자.</p>
+              <ul class="dk-list dk-list--calc">
+                <li>서울외국환중개와 은행이 고시한 매매기준율은 서로 <span class="blank-answer dk-w4">다르다</span>.</li>
+              </ul>
+              <p class="dk-why">Why?</p>
+              <p class="dk-why-a"><span class="blank-answer">환율은 실시간으로 계속 변동하기 때문</span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환전수수료 조사하기</h2>
+              <p class="dk-sub">은행별 원/달러 환율 환전수수료를 조사하여 작성하고, 서로 비교해 보자.</p>
+              <ul class="dk-list dk-list--calc">
+                <li>은행마다 고시하는 매매기준율, 환전수수료는 서로 <span class="blank-answer dk-w4">다르다</span>.</li>
+              </ul>
+              <p class="dk-why">Why?</p>
+              <p class="dk-why-a"><span class="blank-answer">은행마다 외화 수급 능력, 영업 전략 등이 다르기 때문</span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환전수수료 조사하기</h2>
+              <p class="dk-sub">은행별 원/달러 환율 환전수수료를 조사하여 작성하고, 서로 비교해 보자.</p>
+              <ul class="dk-list dk-list--calc">
+                <li>환전 우대를 받는 여러 가지 방법들을 작성해 보자.</li>
+              </ul>
+              <div class="dk-opts">
+                <span class="blank-answer">인터넷 환전</span>
+                <span class="blank-answer">VIP 고객</span>
+                <span class="blank-answer">제휴 카드</span>
+                <span class="blank-answer">트래블월렛</span>
+              </div>`
           },
 
           {

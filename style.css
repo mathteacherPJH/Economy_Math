@@ -2213,3 +2213,37 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-term-k{ white-space:nowrap; }
 .slide-card--deck .dk-term-v{ word-break:keep-all; }
 .slide-card--deck .dk-term > .dk-sublist{ grid-column:1 / -1; }
+
+/* ===== 05차시 덱 추가 요소 ===== */
+/* 통화 4개: 2칸씩 두 줄 */
+.slide-card--deck .dk-pairs{ display:grid; grid-template-columns:1fr 1fr; gap:calc(var(--u) * 2.4) calc(var(--u) * 4); margin-top:calc(var(--u) * 1.6); padding-left:calc(var(--u) * 1); }
+.slide-card--deck .dk-pairs > p{ font-size:calc(var(--u) * 2.5); font-weight:800; white-space:nowrap; }
+/* 살 때/팔 때 환율 식 */
+.slide-card--deck .dk-eq-li{ font-weight:800; }
+.slide-card--deck .dk-eq-li .dk-note{ margin-top:calc(var(--u) * .8); }
+/* 표 두 개 나란히 */
+.slide-card--deck .dk-tables{ display:grid; grid-template-columns:1fr 1fr; gap:calc(var(--u) * 3); margin-top:calc(var(--u) * 3); align-items:start; }
+.slide-card--deck .dk-tables .dk-grid{ margin-top:0; }
+.slide-card--deck .dk-grid--fx{ table-layout:fixed; }
+/* 아래에 따로 나타나는 빨간 줄 */
+.slide-card--deck .dk-line{ margin-top:calc(var(--u) * 1.4) !important; padding-left:calc(var(--u) * 4); font-size:calc(var(--u) * 2.6); }
+/* Why? + 가운데 답 */
+.slide-card--deck .dk-why{ margin-top:calc(var(--u) * .6) !important; padding-left:calc(var(--u) * 4); font-size:calc(var(--u) * 2.6); font-weight:900; color:var(--green-2); }
+.slide-card--deck .dk-why-a{ margin-top:calc(var(--u) * 6) !important; text-align:center; font-size:calc(var(--u) * 2.9); }
+.slide-card--deck .dk-why-a .blank-answer{ min-width:60%; }
+/* 환전 우대 방법 4칸 */
+.slide-card--deck .dk-opts{ display:grid; grid-template-columns:1fr 1fr; gap:calc(var(--u) * 3) calc(var(--u) * 6); margin:calc(var(--u) * 4) auto 0; max-width:calc(var(--u) * 70); }
+.slide-card--deck .dk-opts .blank-answer{ display:block; text-align:center; font-size:calc(var(--u) * 2.8); padding:calc(var(--u) * 1) 0; }
+@media (max-width:1024px){
+  .slide-card--deck .dk-pairs > p{ white-space:normal; }
+}
+@media (max-width:640px){
+  .slide-card--deck .dk-pairs, .slide-card--deck .dk-tables{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-opts{ gap:calc(var(--u) * 2); }
+  .slide-card--deck .dk-why-a .blank-answer{ min-width:0; }
+}
+.slide-card--deck .dk-grid th[rowspan]{ vertical-align:middle; }
+.slide-card--deck .dk-center{ line-height:1.9; }
+@media (max-width:1024px){
+  .slide-card--deck .dk-list--calc > li.dk-calc::before{ top:.75em; transform:none; }
+}
