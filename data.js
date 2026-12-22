@@ -1168,9 +1168,171 @@ const CURRICULUM = [
       {
         title: '세금의 종류',
         slides: [
+          // ---- 07차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHSXUhRoek/FAoOmRPVdnU77-n4rbIJnA/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">07차시</p>
+                <p class="dk-cover-title">세금의 종류</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>세금</li>
+                <li><span>02</span>세금의 종류</li>
+                <li><span>03</span>자동차를 구매할 때 붙는 세금</li>
+                <li><span>04</span>실전 문제</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">세금</h2>
+              <p class="dk-sub">세금의 뜻</p>
+              <ul class="dk-list dk-list--calc">
+                <li>국가 또는 지방 자치 단체가 국가 유지 및 국민 생활의 발전에 사용하기 위해 국민이나 주민으로부터 법에 명시된 기준에 따라 거두어들이는 돈</li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">세금</h2>
+              <p class="dk-sub">담세자와 납세자</p>
+              <ul class="dk-list dk-list--calc">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">담세자</span> :</span><span class="dk-term-v">세금을 부담하는 사람</span></li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">납세자</span> :</span><span class="dk-term-v">세금을 납부할 의무가 있는 사람</span></li>
+              </ul>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">세금의 종류</h2>
+              <p class="dk-sub">직접세와 간접세</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w4">직접세</span></p>
+                  <div class="dk-td dk-def"><span>담세자와 납세자가 <em>같은</em> 경우</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w4">간접세</span></p>
+                  <div class="dk-td dk-def"><span>담세자와 납세자가 <em class="dk-blue">다른</em> 경우</span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">세금의 종류</h2>
+              <p class="dk-sub">직접세와 간접세</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th">직접세</p>
+                  <div class="dk-td"><div class="dk-taxes dk-taxes--2">
+                    <span class="blank-answer">소득세</span><span class="blank-answer">법인세</span>
+                    <span class="blank-answer">증여세</span><span class="blank-answer">상속세</span>
+                  </div></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th">간접세</p>
+                  <div class="dk-td"><div class="dk-taxes dk-taxes--3">
+                    <span class="blank-answer dk-span2">부가가치세</span><span class="blank-answer dk-span2b">개별소비세</span>
+                    <span class="blank-answer">관세</span><span class="blank-answer">주세</span><span class="blank-answer">인지세</span>
+                  </div></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">세금의 종류</h2>
+              <p class="dk-sub">부가가치세</p>
+              <ul class="dk-list dk-list--calc">
+                <li>상품에 부과되는 간접세로 판매자가 소비자에게 받은 후 국세청에 한 번에 모아서 납부하는 세금</li>
+                <li>부가가치세 : 공급가액의 <span class="blank-answer dk-w3">10%</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">세금의 종류</h2>
+              <p class="dk-sub">개별소비세</p>
+              <ul class="dk-list dk-list--calc">
+                <li>사치품이나 고급 서비스의 소비를 억제하기 위해 특정 물품, 서비스 등에 높은 세율을 적용하는 세금</li>
+                <li>개별소비세 : 물품 및 서비스에 따라 세율이 다름<br>자동차는 과세 표준의 <span class="blank-answer dk-w3">5%</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">세금의 종류</h2>
+              <p class="dk-sub">관세</p>
+              <ul class="dk-list dk-list--calc">
+                <li>국가 간의 무역에 국경을 통과하는 화물에 부과하는 세금</li>
+                <li>관세 : 물품에 따라 세율이 다름<br>관세 계산할 때 유의할 점 : <span class="blank-answer dk-ul">( 공급가액+관세 )</span> <span class="blank-answer">+ 부가가치세</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">세금의 종류</h2>
+              <p class="dk-sub">개념 확인 문제 1</p>
+              <ol class="dk-qs dk-qs--long">
+                <li>(1) 편의점에서 공급가액이 4,500원인 도시락을 구매하려고 한다. 부가가치세가 10%일 때, 소비자가 실제로 지불해야 하는 금액이 얼마인지 계산하시오.</li>
+                <li>(2) 편의점에서 저가 와인을 하나 구매하는 데에 23,100원을 지불하였다. 이때 지불한 부가가치세가 얼마인지 계산하시오.</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">세금의 종류</h2>
+              <p class="dk-sub">개념 확인 문제 2</p>
+              <p class="dk-para dk-prob">과세 표준이 4,000만원인 자동차를 이번 달에 구매하고자 했던 A씨는 뉴스를 보고는 다음 달 개별소비세 30%인하 조처 후 자동차 구매를 미루려고 한다. 구매를 다음 달로 미루었을 때 받게 될 세제 혜택은 얼마인지 계산하시오. (단, 자동차의 개별소비세는 과세 표준의 5%이다.)</p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">세금의 종류</h2>
+              <p class="dk-sub">개념 확인 문제 3</p>
+              <p class="dk-para dk-prob">K씨는 미국 온라인 사이트를 통해 직접 가방을 구매하려고 한다. 미국 온라인 판매가가 250달러이고, 이 가방의 관세율이 8%라고 할 때, K씨가 내야 할 관세와 부가가치세를 각각 구하시오. (단, 미국 온라인 판매가는 관세가 부과되지 않은 가격이며, 부가가치세는 10%, 환율은 1,400원/달러이다. 또한 환전수수료는 생각하지 않는다.)</p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">자동차에 붙는 세금 찾기</h2>
+              <p class="dk-sub">(활동) 내가 타고 싶은 자동차에는 어떤 세금이 붙을까?</p>
+              <p class="dk-center">자신이 구매할 자동차를 선택하고<br>이에 따른 세금을 계산하여 빈칸을 채워보자.</p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           },
 
           {
