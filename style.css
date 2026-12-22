@@ -2361,3 +2361,43 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-pay col.c-k{ width:24%; }
 .slide-card--deck .dk-pay tbody th{ white-space:nowrap; }
 @media (max-width:640px){ .slide-card--deck .dk-pay tbody th{ white-space:normal; } }
+
+/* ===== 09차시 덱 추가 요소 ===== */
+.slide-card--deck .dk-blue{ color:#2563EB; }
+.slide-card--deck b.dk-red{ color:#E03131; font-weight:900; }
+.slide-card--deck .dk-qtag{ color:#0F766E; font-weight:900; }
+/* 이자율 종류 표 */
+.slide-card--deck table.dk-rates{ display:table; width:100%; border-collapse:collapse; table-layout:fixed; margin-top:calc(var(--u) * 3); }
+.slide-card--deck .dk-rates th, .slide-card--deck .dk-rates td{ font-size:calc(var(--u) * 2.7); font-weight:800; text-align:center; padding:calc(var(--u) * 1.8) calc(var(--u) * .6); white-space:nowrap; }
+.slide-card--deck .dk-rates tr > :first-child{ width:12%; }
+.slide-card--deck .dk-rates tr > :not(:first-child){ border-left:calc(var(--u) * .22) solid #222; }
+.slide-card--deck .dk-rates thead th{ border-bottom:calc(var(--u) * .22) solid #222; }
+.slide-card--deck .dk-rates tbody td, .slide-card--deck .dk-rates tbody th{ padding:calc(var(--u) * 3) calc(var(--u) * .6) calc(var(--u) * 4); }
+.slide-card--deck .dk-rates .dk-diag{ background:linear-gradient(to top right, transparent calc(50% - 1px), #222 50%, transparent calc(50% + 1px)); }
+.slide-card--deck .dk-rates .blank-answer{ min-width:80%; }
+/* 문제 한 줄 + 답 3개 */
+.slide-card--deck .dk-prob--top{ margin-top:calc(var(--u) * 3) !important; }
+.slide-card--deck .dk-qrow{ display:grid; grid-template-columns:repeat(3, 1fr); gap:calc(var(--u) * 2); margin-top:calc(var(--u) * 3); }
+.slide-card--deck .dk-qrow p{ font-size:calc(var(--u) * 2.5); font-weight:700; white-space:nowrap; }
+/* 단리/복리 흐름 */
+.slide-card--deck .dk-chain{ display:flex; align-items:center; justify-content:space-between; gap:calc(var(--u) * 1); margin-top:calc(var(--u) * 4); }
+.slide-card--deck .dk-pill{ flex:none; border:calc(var(--u) * .2) solid #333; border-radius:999px; padding:calc(var(--u) * 1.4) calc(var(--u) * 3.4); font-size:calc(var(--u) * 2.4); font-weight:700; background:#fff; white-space:nowrap; }
+.slide-card--deck .dk-arr{ flex:1; position:relative; text-align:center; padding-bottom:calc(var(--u) * 1.4); border-bottom:calc(var(--u) * .2) solid #333; margin-bottom:calc(var(--u) * -.2); }
+.slide-card--deck .dk-arr::after{ content:''; position:absolute; right:-2px; bottom:calc(var(--u) * -.85); border-left:calc(var(--u) * 1.2) solid #333; border-top:calc(var(--u) * .75) solid transparent; border-bottom:calc(var(--u) * .75) solid transparent; }
+.slide-card--deck .dk-arr small{ display:block; font-size:calc(var(--u) * 1.6); color:#2563EB; font-weight:600; line-height:1.5; }
+/* 원리합계 공식 */
+.slide-card--deck .dk-formula{ margin-top:calc(var(--u) * 6) !important; text-align:center; font-size:calc(var(--u) * 4.6); font-family:'Times New Roman', serif; }
+.slide-card--deck .dk-formula .blank-answer{ min-width:calc(var(--u) * 26); font-family:inherit; }
+.slide-card--deck .dk-formula i, .slide-card--deck .dk-list i{ font-family:'Times New Roman', serif; font-style:italic; }
+/* 긴 문제 묶음 */
+.slide-card--deck .dk-probset{ margin-top:calc(var(--u) * 2.4); }
+.slide-card--deck .dk-probset p{ font-size:calc(var(--u) * 2.2); font-weight:600; line-height:1.7; word-break:keep-all; margin-bottom:calc(var(--u) * 2.4) !important; padding-left:2em; text-indent:-2em; }
+.slide-card--deck .dk-probset p:first-child{ padding-left:0; text-indent:0; }
+@media (max-width:640px){
+  .slide-card--deck .dk-rates th, .slide-card--deck .dk-rates td{ white-space:normal; word-break:keep-all; font-size:calc(var(--u) * 2.3); }
+  .slide-card--deck .dk-qrow{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-chain{ flex-direction:column; align-items:stretch; }
+  .slide-card--deck .dk-pill{ text-align:center; }
+  .slide-card--deck .dk-arr{ border-bottom:none; border-left:calc(var(--u) * .2) solid #333; margin:0 auto; padding:calc(var(--u) * 1) 0 calc(var(--u) * 1) calc(var(--u) * 1.6); text-align:left; flex:none; }
+  .slide-card--deck .dk-arr::after{ right:auto; left:calc(var(--u) * -.95); bottom:calc(var(--u) * -.6); border-left:calc(var(--u) * .75) solid transparent; border-right:calc(var(--u) * .75) solid transparent; border-top:calc(var(--u) * 1.2) solid #333; border-bottom:none; }
+}

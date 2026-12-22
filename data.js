@@ -1609,9 +1609,159 @@ const CURRICULUM = [
       {
         title: '예금의 원리합계',
         slides: [
+          // ---- 09차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHSXclP1EE/qmK5iezug_P5y3bgkhWTFw/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">09차시</p>
+                <p class="dk-cover-title">예금의 원리합계</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>이자와 이자율</li>
+                <li><span>02</span>예금의 원리합계</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이자와 이자율</h2>
+              <p class="dk-sub">이자 관련 용어 정리</p>
+              <ul class="dk-list dk-list--calc">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">원금</span> :</span><span class="dk-term-v">돈을 빌려주거나 맡긴 금액</span></li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">이자</span> :</span><span class="dk-term-v">돈을 빌려주거나 맡긴 대가로 지급하는 돈</span></li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">이율</span> :</span><span class="dk-term-v">원금 대비 이자의 비율 (동의어 : <span class="blank-answer dk-w4">이자율</span>)</span></li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">원리합계</span> :</span><span class="dk-term-v">원금과 이자의 합</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이자와 이자율</h2>
+              <p class="dk-sub">이자율의 종류</p>
+              <table class="dk-rates">
+                <thead><tr><th class="dk-diag"></th><th><span class="blank-answer">연이율</span></th><th><span class="blank-answer">반기이율</span></th><th><span class="blank-answer">분기이율</span></th><th><span class="blank-answer">월이율</span></th></tr></thead>
+                <tbody><tr><th>뜻</th><td>1년 단위</td><td>반기 단위</td><td>분기 단위</td><td>1개월 단위</td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이자와 이자율</h2>
+              <p class="dk-sub">이자율의 종류</p>
+              <p class="dk-para dk-prob dk-prob--top"><b class="dk-qtag">[문제]</b> 연이율 4%일 때, 다음을 각각 계산하시오.</p>
+              <div class="dk-qrow">
+                <p>(1) 반기 이율 : <span class="blank-answer dk-w3">2%</span></p>
+                <p>(2) 분기 이율 : <span class="blank-answer dk-w3">1%</span></p>
+                <p>(3) 월 이율 : <span class="blank-answer dk-w4">약 0.3%</span></p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">예금의 원리합계</h2>
+              <p class="dk-sub">단리와 복리</p>
+              <ul class="dk-list dk-list--calc">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">단리</span> :</span><span class="dk-term-v">원금에 대해서만 이자를 주는 방법</span></li>
+              </ul>
+              <div class="dk-chain">
+                <span class="dk-pill">100만 원</span>
+                <span class="dk-arr"><small>원금 100만원에 대한<br>5%이자 5만원</small></span>
+                <span class="dk-pill">105만 원</span>
+                <span class="dk-arr"><small>원금 100만원에 대한<br>5%이자 5만원</small></span>
+                <span class="dk-pill">110만 원</span>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">예금의 원리합계</h2>
+              <p class="dk-sub">단리와 복리</p>
+              <ul class="dk-list dk-list--calc">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">복리</span> :</span><span class="dk-term-v">원금과 이자를 합한 금액에 대해서 이자를 주는 방법</span></li>
+              </ul>
+              <div class="dk-chain">
+                <span class="dk-pill">100만 원</span>
+                <span class="dk-arr"><small>원금 100만원에 대한<br>5%이자 5만원</small></span>
+                <span class="dk-pill">105만 원</span>
+                <span class="dk-arr"><small>원금 105만원에 대한<br>5%이자 5.25만원</small></span>
+                <span class="dk-pill">110.25만 원</span>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">예금의 원리합계</h2>
+              <p class="dk-sub"><b class="dk-blue">단리 예금</b>의 원리합계</p>
+              <ul class="dk-list dk-list--calc">
+                <li><b class="dk-red">원금 <i>A</i></b>를 <b class="dk-red">연이율 <i>r</i></b>인 <b class="dk-red">단리</b>로 계산하는 <b class="dk-red">예금</b> 상품에 <b class="dk-red"><i>n</i>년</b>동안 예치할 때 <i>n</i>년 후의 원리합계</li>
+              </ul>
+              <p class="dk-formula"><i>S</i> = <span class="blank-answer dk-w6"><i>A</i>(1 + <i>rn</i>)</span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">예금의 원리합계</h2>
+              <p class="dk-sub"><b class="dk-blue">복리 예금</b>의 원리합계</p>
+              <ul class="dk-list dk-list--calc">
+                <li><b class="dk-red">원금 <i>A</i></b>를 <b class="dk-red">연이율 <i>r</i></b>인 <b class="dk-red">1년마다 복리</b>로 계산하는 <b class="dk-red">예금</b> 상품에 <b class="dk-red"><i>n</i>년</b>동안 예치할 때 <i>n</i>년 후의 원리합계</li>
+              </ul>
+              <p class="dk-formula"><i>S</i> = <span class="blank-answer dk-w6"><i>A</i>(1 + <i>r</i>)<sup><i>n</i></sup></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">예금의 원리합계</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 연 이자율이 5%일 때 다음 물음에 답하시오.</p>
+                <p>(1) 원금 50만 원을 <u>단리</u>로 계산하는 예금 상품에 3년간 예치할 때, 3년 후 받게 되는 원리합계를 구하시오.</p>
+                <p>(2) 원금 50만 원을 1년마다 <u>복리</u>로 계산하는 예금 상품에 3년간 예치할 때, 3년 후 받게 되는 원리합계를 구하시오. (단, (1.05)<sup>3</sup> = 1.16으로 계산한다.)</p>
+                <p>(3) (1)에서 계산한 값과 (2)에서 계산한 값의 차이를 계산하고, 단리와 복리 중 어느 것이 더 유리한지 작성하시오.</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">예금의 원리합계</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 연 이자율이 5%일 때 다음 물음에 답하시오.</p>
+                <p>(1) 원금 50만 원을 단리로 계산하는 예금 상품에 예치할 때, 원리합계가 100만 원 이상이 되려면 최소 몇 년 예치해야 하는가?</p>
+                <p>(2) 원금 50만 원을 1년마다 복리로 계산하는 예금 상품에 예치할 때, 원리합계가 100만 원 이상이 되려면 최소 몇 년 예치해야 하는가? (단, log1.05 = 0.02, log2 = 0.3으로 계산한다.)</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
