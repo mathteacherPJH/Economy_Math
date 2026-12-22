@@ -2115,7 +2115,7 @@ const CURRICULUM = [
                 <p class="dk-qno">06</p>
                 <p class="dk-stem">X재와 Y재만을 생산하는 A 국가의 2020년, 2021년 X재와 Y재의 생산량과 가격을 나타낸 표이다.</p>
                 <p class="dk-pcap">(기준 연도: 2020년)</p>
-                <table class="dk-ptable dk-ptable--gdp"><thead><tr><th colspan="2">연도</th><th>2020년</th><th>2021년</th></tr></thead><tbody><tr><th rowspan="2">X재</th><th>생산량(개)</th><td>30</td><td>40</td></tr><tr><th>가격(만원/개)</th><td>3</td><td>2</td></tr><tr><th rowspan="2">Y재</th><th>생산량(개)</th><td>20</td><td>40</td></tr><tr><th>가격(만원/개)</th><td>4</td><td>3</td></tr></tbody></table>
+                <table class="dk-ptable dk-ptable--gdp"><colgroup><col class="c1"><col><col><col></colgroup><thead><tr><th colspan="2">연도</th><th>2020년</th><th>2021년</th></tr></thead><tbody><tr><th rowspan="2">X재</th><th>생산량(개)</th><td>30</td><td>40</td></tr><tr><th>가격(만원/개)</th><td>3</td><td>2</td></tr><tr><th rowspan="2">Y재</th><th>생산량(개)</th><td>20</td><td>40</td></tr><tr><th>가격(만원/개)</th><td>4</td><td>3</td></tr></tbody></table>
                 <p class="dk-stem">A국가의 2021년 실질 GDP를 구하면?</p>
                 <ol class="dk-choices dk-choices--3"><li><span>①</span>280만 원</li><li><span>②</span>320만 원</li><li><span>③</span>360만 원</li><li><span>④</span>400만 원</li><li><span>⑤</span>440만 원</li></ol>
               </div>`
@@ -2129,7 +2129,7 @@ const CURRICULUM = [
                 <p class="dk-stem">다음은 어느 시점에 ○○은행의 원/달러 환율에 대한 정보를 나타낸 자료이다.</p>
                 <table class="dk-ptable"><thead><tr><th>통화</th><th>매매기준율</th><th>살 때 환율</th><th>팔 때 환율</th></tr></thead><tbody><tr><td>미국(USD)</td><td>1,320원</td><td>1,350원</td><td>1,290원</td></tr></tbody></table>
                 <p class="dk-stem">Y씨는 미국 여행을 앞두고 ○○은행에서 환전수수료 80%를 우대받아 원화를 900달러로 환전하려고 한다. Y씨가 지불해야 할 원화의 총액으로 가장 적절한 것은?</p>
-                <ol class="dk-choices dk-choices--3"><li><span>①</span>1,148,400원</li><li><span>②</span>1,163,400원</li><li><span>③</span>1,178,400원</li><li><span>④</span>1,193,400원</li><li><span>⑤</span>1,208,400원</li></ol>
+                <ol class="dk-choices dk-choices--3 dk-choices--sm"><li><span>①</span>1,148,400원</li><li><span>②</span>1,163,400원</li><li><span>③</span>1,178,400원</li><li><span>④</span>1,193,400원</li><li><span>⑤</span>1,208,400원</li></ol>
               </div>`
           },
 
@@ -2149,7 +2149,7 @@ const CURRICULUM = [
               <div class="dk-exam">
                 <p class="dk-qno">09</p>
                 <p class="dk-stem">S씨는 연이율 5%인 1년마다 복리로 계산하는 대출 상품을 통해 사업 자금 6,000,000원을 3년간 대출받았다. 원금과 이자를 대출 기간 동안 전혀 상환하지 않다가, 만기일에 원금과 그동안 불어난 이자를 모두 한 번에 상환할 때, 만기일에 상환해야 할 총 금액으로 가장 적절한 것은? (단, 1.05<sup>3</sup> = 1.16으로 계산한다.)</p>
-                <ol class="dk-choices dk-choices--3"><li><span>①</span>6,900,000원</li><li><span>②</span>6,960,000원</li><li><span>③</span>7,020,000원</li><li><span>④</span>7,080,000원</li><li><span>⑤</span>7,140,000원</li></ol>
+                <ol class="dk-choices dk-choices--3 dk-choices--sm"><li><span>①</span>6,900,000원</li><li><span>②</span>6,960,000원</li><li><span>③</span>7,020,000원</li><li><span>④</span>7,080,000원</li><li><span>⑤</span>7,140,000원</li></ol>
               </div>`
           },
 

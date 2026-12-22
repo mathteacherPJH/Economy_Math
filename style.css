@@ -2511,3 +2511,24 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
   .slide-card--deck .dk-exam, .slide-card--deck .dk-exam--mid, .slide-card--deck .dk-exam--long{ font-size:calc(var(--u) * 2.05); }
   .slide-card--deck .dk-choices--3{ grid-template-columns:repeat(3, max-content); gap:calc(var(--u) * .6) calc(var(--u) * 2); }
 }
+/* 단원 마무리: 표는 가로 꽉 채우기, 짧은 선택지는 한 줄 */
+.slide-card--deck table.dk-ptable{ width:100% !important; min-width:0; table-layout:fixed; }
+.slide-card--deck .dk-ptable--gdp col.c1{ width:14%; }
+.slide-card--deck .dk-pcap{ width:auto; min-width:0; text-align:right; }
+.slide-card--deck .dk-choices--3{ display:flex; flex-wrap:wrap; column-gap:calc(var(--u) * 4.5); }
+@media (max-width:640px){
+  .slide-card--deck .dk-choices--3{ column-gap:calc(var(--u) * 2.6); }
+}
+.slide-card--deck .slide-body .dk-choices--3{ flex-wrap:nowrap; justify-content:flex-start; }
+.slide-card--deck .dk-choices--3 li{ flex:none; white-space:nowrap; }
+@media (max-width:1024px){
+  .slide-card--deck .slide-body table.dk-ptable th, .slide-card--deck .slide-body table.dk-ptable td{ font-size:1em !important; padding:calc(var(--u) * .6) calc(var(--u) * .4) !important; }
+}
+@media (max-width:640px){
+  .slide-card--deck .slide-body .dk-choices--3{ flex-wrap:wrap; }
+  .slide-card--deck .dk-ptable--gdp col.c1{ width:18%; }
+}
+.slide-card--deck .slide-body table.dk-ptable{ font-size:inherit !important; }
+.slide-card--deck .slide-body table.dk-ptable th, .slide-card--deck .slide-body table.dk-ptable td{ font-size:1em !important; }
+.slide-card--deck .slide-body .dk-choices--3{ column-gap:calc(var(--u) * 2.6); font-size:.94em; }
+.slide-card--deck .slide-body .dk-choices--sm{ font-size:.86em; column-gap:calc(var(--u) * 2); }
