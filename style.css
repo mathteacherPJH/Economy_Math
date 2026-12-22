@@ -2122,3 +2122,23 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck-next[data-enter]{ animation:dk-card-in .45s ease both; }
 .slide-card--deck-next[data-leave], .slide-card[data-leave][data-to-next]{ animation:dk-card-out .22s ease-in both; }
 .slide-card[data-enter] .slide-body > *, .slide-card[data-leave] .slide-body > *{ will-change:transform, opacity; }
+
+/* ===== 덱 화면 꽉 채우기 (컴퓨터) =====
+   16:9 틀에 가두지 않고 카드 가로를 넓게 쓰고, 위 여백을 줄여 전체를 위로 올림.
+   글자 크기(--u)는 그대로 화면 크기에 비례. 아래쪽은 쪽수 표시 자리로 비워 둠. */
+@media (min-width:1025px){
+  .slide-card--deck .slide-inner{ padding:0 0 4.8rem; }
+  .slide-card--deck .slide-body{
+    width:min(100cqw, 230cqh); aspect-ratio:auto; height:100cqh;
+    padding:0 calc(var(--u) * 6);
+  }
+  .slide-card--deck .dk-h{ padding-top:calc(var(--u) * 5.5); }
+  .slide-card--deck .dk-cover{ padding-top:calc(var(--u) * 12); }
+}
+/* 표: 사과·배 칸 너비를 똑같이 */
+.slide-card--deck .dk-grid--gdp{ table-layout:fixed; }
+.slide-card--deck .dk-grid--gdp col.c-head{ width:28%; }
+/* 생각해 보기 카드: 원본처럼 위 4개, 아래 3개 */
+@media (min-width:1025px){
+  .slide-card--deck .dk-quiz{ max-width:calc(var(--u) * 76); margin-left:auto; margin-right:auto; }
+}
