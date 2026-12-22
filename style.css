@@ -2305,3 +2305,59 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-taxes .blank-answer{ white-space:nowrap; }
 .slide-card--deck .dk-taxes--3 .blank-answer{ min-width:3em; }
 .slide-card--deck .dk-list--calc > li{ word-break:keep-all; }
+
+/* ===== 08차시 덱 추가 요소 ===== */
+/* 소득 목록 + 오른쪽 중괄호 */
+.slide-card--deck .dk-brace{ display:grid; grid-template-columns:auto calc(var(--u) * 2.6) auto; align-items:center; column-gap:calc(var(--u) * 2); justify-content:start; }
+.slide-card--deck .dk-brace > i{ align-self:stretch; position:relative; margin:calc(var(--u) * 1.4) 0 calc(var(--u) * 2.6); }
+.slide-card--deck .dk-brace > i::before,
+.slide-card--deck .dk-brace > i::after{ content:''; position:absolute; left:0; width:50%; height:50%; border-right:calc(var(--u) * .35) solid #222; }
+.slide-card--deck .dk-brace > i::before{ top:0; border-top:calc(var(--u) * .35) solid #222; border-top-right-radius:calc(var(--u) * 1.6); }
+.slide-card--deck .dk-brace > i::after{ bottom:0; border-bottom:calc(var(--u) * .35) solid #222; border-bottom-right-radius:calc(var(--u) * 1.6); }
+.slide-card--deck .dk-brace > i{ background:linear-gradient(#222,#222) right 0 top 50% / 50% calc(var(--u) * .35) no-repeat; }
+.slide-card--deck .dk-brace > p{ font-size:calc(var(--u) * 2.7); text-align:center; line-height:1.4; }
+.slide-card--deck .dk-brace > p .blank-answer{ min-width:calc(var(--u) * 13); }
+.slide-card--deck .dk-brace .dk-list{ margin-top:0; }
+.slide-card--deck .dk-brace .dk-term-k .blank-answer{ min-width:calc(var(--u) * 12); }
+/* 근로소득세 계산 단계 표 */
+.slide-card--deck table.dk-steps{ width:100%; border-collapse:collapse; margin-top:calc(var(--u) * 3); table-layout:fixed; display:table; }
+.slide-card--deck .dk-steps col, .slide-card--deck .dk-steps th:nth-child(1){ width:14%; }
+.slide-card--deck .dk-steps thead th:nth-child(2){ width:24%; }
+.slide-card--deck .dk-steps th, .slide-card--deck .dk-steps td{ font-size:calc(var(--u) * 2.7); font-weight:800; text-align:center; padding:calc(var(--u) * 1.6) calc(var(--u) * 1); white-space:nowrap; }
+.slide-card--deck .dk-steps thead th{ border-bottom:calc(var(--u) * .22) solid #222; }
+.slide-card--deck .dk-steps tbody th, .slide-card--deck .dk-steps tbody td{ padding:calc(var(--u) * 3) calc(var(--u) * 1) calc(var(--u) * 5); }
+.slide-card--deck .dk-steps tr > :not(:first-child){ border-left:calc(var(--u) * .22) solid #222; }
+.slide-card--deck .dk-steps tbody th{ color:#2563EB; font-weight:900; }
+/* 급여명세서 */
+.slide-card--deck .dk-pay-date{ text-align:right; font-size:calc(var(--u) * 1.8); font-weight:700; padding-top:calc(var(--u) * 4); margin-bottom:calc(var(--u) * .6) !important; }
+.slide-card--deck table.dk-pay{ display:table; width:100%; border-collapse:collapse; table-layout:fixed; }
+.slide-card--deck .dk-pay col.c-k{ width:20%; }
+.slide-card--deck .dk-pay th, .slide-card--deck .dk-pay td{ border:1px solid #9AA5A0; font-size:calc(var(--u) * 1.7); font-weight:600; padding:calc(var(--u) * .55) calc(var(--u) * .6); text-align:center; height:calc(var(--u) * 3.4); }
+.slide-card--deck .dk-pay thead th{ background:var(--green-softer); color:var(--green); font-weight:800; }
+.slide-card--deck .dk-pay tbody th{ background:#fff; }
+.slide-card--deck .dk-pay-sum th{ font-weight:800; }
+/* 3p 참조: 두 칸 가운데 */
+.slide-card--deck .dk-table--ref{ position:relative; }
+.slide-card--deck .dk-ref{ position:absolute; left:0; right:0; bottom:calc(var(--u) * 7); text-align:center; font-size:calc(var(--u) * 3); margin:0 !important; z-index:1; }
+.slide-card--deck .dk-ref .blank-answer{ min-width:calc(var(--u) * 16); background:#fff; }
+/* 활동 문장 */
+.slide-card--deck .dk-qs--act > li{ font-weight:800; margin-bottom:calc(var(--u) * 7); }
+@media (max-width:1024px){
+  .slide-card--deck .dk-steps th, .slide-card--deck .dk-steps td{ white-space:normal; word-break:keep-all; }
+}
+@media (max-width:640px){
+  .slide-card--deck .dk-brace{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-brace > i{ display:none; }
+  .slide-card--deck .dk-brace > p{ text-align:left; margin-top:calc(var(--u) * 2) !important; }
+  .slide-card--deck .dk-brace > p br{ display:none; }
+  .slide-card--deck .dk-steps thead th:nth-child(2){ width:26%; }
+  .slide-card--deck .dk-steps th:nth-child(1){ width:18%; }
+  .slide-card--deck .dk-pay th, .slide-card--deck .dk-pay td{ font-size:calc(var(--u) * 1.5); padding:calc(var(--u) * .4) calc(var(--u) * .2); word-break:keep-all; }
+  .slide-card--deck .dk-table--ref .dk-col + .dk-col{ margin-top:0; }
+  .slide-card--deck .dk-table--ref{ grid-template-columns:1fr 1fr !important; }
+  .slide-card--deck .dk-ref{ bottom:auto; top:50%; }
+}
+.slide-card--deck .dk-brace{ margin-top:calc(var(--u) * 2.4); }
+.slide-card--deck .dk-pay col.c-k{ width:24%; }
+.slide-card--deck .dk-pay tbody th{ white-space:nowrap; }
+@media (max-width:640px){ .slide-card--deck .dk-pay tbody th{ white-space:normal; } }

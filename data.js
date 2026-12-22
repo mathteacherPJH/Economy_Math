@@ -1352,9 +1352,238 @@ const CURRICULUM = [
       {
         title: '소득세의 계산',
         slides: [
+          // ---- 08차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHSXTSqE2c/nAYW9KToO_iAcsMzOcjK1Q/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">08차시</p>
+                <p class="dk-cover-title">근로소득세의 계산</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>소득세의 종류</li>
+                <li><span>02</span>근로소득세의 계산</li>
+                <li><span>03</span>절세 전략</li>
+                <li><span>04</span>나만의 절세 전략 수립하기</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">소득세의 종류</h2>
+              <p class="dk-sub">여러 가지 소득세</p>
+              <div class="dk-brace">
+                <ul class="dk-list dk-list--calc dk-list--tight2">
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">근로소득</span> :</span><span class="dk-term-v">회사에서 받는 월급, 성과상여금 등</span></li>
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">사업소득</span> :</span><span class="dk-term-v">자영업, 프리랜서 활동 소득 등</span></li>
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">이자소득</span> :</span><span class="dk-term-v">예금 이자, 적금 이자, 채권 이자 등</span></li>
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">배당소득</span> :</span><span class="dk-term-v">주식 배당금, 펀드 배당금 등</span></li>
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">기타소득</span> :</span><span class="dk-term-v">강연료, 원고료, 상금, 복권 당첨금 등</span></li>
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">연금소득</span> :</span><span class="dk-term-v">국민연금, 퇴직연금, 개인연금 등</span></li>
+                </ul>
+                <i></i>
+                <p><span class="blank-answer">종합소득<br>과세</span></p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">소득세의 종류</h2>
+              <p class="dk-sub">여러 가지 소득세</p>
+              <div class="dk-brace dk-brace--2">
+                <ul class="dk-list dk-list--calc">
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">퇴직소득</span> :</span><span class="dk-term-v">퇴직금</span></li>
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">양도소득</span> :</span><span class="dk-term-v">부동산, 해외주식 등을 팔아 생긴 차익 등</span></li>
+                </ul>
+                <i></i>
+                <p><span class="blank-answer">분류과세</span></p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">근로소득세의 계산 과정</p>
+              <table class="dk-steps">
+                <thead><tr><th>단계</th><th>계산 과정</th><th>계산 방법</th></tr></thead>
+                <tbody><tr><th>0단계</th><td>연간 근로소득</td><td></td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">근로소득세의 계산 과정</p>
+              <table class="dk-steps">
+                <thead><tr><th>단계</th><th>계산 과정</th><th>계산 방법</th></tr></thead>
+                <tbody><tr><th>1단계</th><td>총급여액</td><td>연간 근로소득 − <span class="blank-answer dk-w6">비과세소득</span></td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <p class="dk-pay-date">2026.08.31</p>
+              <table class="dk-pay">
+                <colgroup><col class="c-k"><col><col class="c-k"><col><col class="c-k"><col></colgroup>
+                <thead><tr><th colspan="2">급여내역</th><th colspan="2">세금내역</th><th colspan="2">공제내역</th></tr></thead>
+                <tbody>
+                  <tr><th>본봉</th><td></td><th>소득세</th><td></td><th>일반기여금</th><td></td></tr>
+                  <tr><th>정근수당</th><td></td><th>지방소득세</th><td></td><th>건강보험</th><td></td></tr>
+                  <tr><th>정근수당가산금</th><td></td><th></th><td></td><th>노인장기요양보험</th><td></td></tr>
+                  <tr><th>정액급식비</th><td></td><th></th><td></td><th>교직원공제회비</th><td></td></tr>
+                  <tr><th>교직수당</th><td></td><th></th><td></td><th></th><td></td></tr>
+                  <tr><th>시간외근무수당(정액분)</th><td></td><th></th><td></td><th></th><td></td></tr>
+                  <tr><th>시간외근무수당(초과분)</th><td></td><th></th><td></td><th></th><td></td></tr>
+                  <tr><th>교원연구비(중등5년이상)</th><td></td><th></th><td></td><th></th><td></td></tr>
+                  <tr class="dk-pay-sum"><th>급여총액</th><td></td><th>세금총액</th><td></td><th>공제총액</th><td></td></tr>
+                  <tr><th>실수령액</th><td colspan="5"></td></tr>
+                </tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">근로소득세의 계산 과정</p>
+              <table class="dk-steps">
+                <thead><tr><th>단계</th><th>계산 과정</th><th>계산 방법</th></tr></thead>
+                <tbody><tr><th>2단계</th><td>근로소득금액</td><td>총급여액 − <span class="blank-answer dk-w6">근로소득공제</span></td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">근로소득세의 계산 과정</p>
+              <table class="dk-steps">
+                <thead><tr><th>단계</th><th>계산 과정</th><th>계산 방법</th></tr></thead>
+                <tbody><tr><th>3단계</th><td>과세표준</td><td>근로소득금액 − <span class="blank-answer dk-w6">(종합)소득공제</span></td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">근로소득세의 계산 과정</p>
+              <table class="dk-steps">
+                <thead><tr><th>단계</th><th>계산 과정</th><th>계산 방법</th></tr></thead>
+                <tbody><tr><th>4단계</th><td>산출세액</td><td>과세표준 X <span class="blank-answer dk-w3">세율</span> − <span class="blank-answer dk-w6">누진공제액</span></td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">근로소득세의 계산 과정</p>
+              <table class="dk-steps">
+                <thead><tr><th>단계</th><th>계산 과정</th><th>계산 방법</th></tr></thead>
+                <tbody><tr><th>5단계</th><td>결정세액</td><td>산출세액 − <span class="blank-answer dk-w6">세액공제</span></td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">근로소득세의 계산 과정</p>
+              <table class="dk-steps">
+                <thead><tr><th>단계</th><th>계산 과정</th><th>계산 방법</th></tr></thead>
+                <tbody><tr><th>6단계</th><td>지방세</td><td>결정세액 X 10%</td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">연말정산</p>
+              <ul class="dk-list dk-list--calc">
+                <li>근로소득자가 한 해 동안 납부한 세금을 실제 소득과 공제 항목을 바탕으로 다시 계산하여, 이미 납부한 세금보다 많은지 적은지 계산한 뒤 그 차액만큼 세금을 추가로 납부하거나 돌려받는 일</li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">연말정산</p>
+              <ul class="dk-list dk-list--calc">
+                <li>차감징수세액 = <span class="blank-answer dk-w6">결정세액</span> − <span class="blank-answer dk-w6">기납부세액</span></li>
+                <li>차감징수세액이 <span class="blank-answer dk-w3">양수</span>이면 추가로 납부해야 한다.<br>차감징수세액이 <span class="blank-answer dk-w3">음수</span>이면 돈을 돌려받는다.</li>
+              </ul>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">절세전략</h2>
+              <p class="dk-sub">소득공제와 세액공제</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w4">소득공제</span></p>
+                  <div class="dk-td dk-def"><span>산출세액을 계산하기 전에 공제<br><em>(과세대상 ‘소득’을 빼준다)</em></span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w4">세액공제</span></p>
+                  <div class="dk-td dk-def"><span>산출세액을 계산한 후에 공제<br><em>(‘세금’을 빼준다)</em></span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">절세전략</h2>
+              <p class="dk-sub">소득공제와 세액공제</p>
+              <div class="dk-table dk-table--2 dk-table--ref">
+                <div class="dk-col"><p class="dk-th">소득공제</p><div class="dk-td"></div></div>
+                <div class="dk-col"><p class="dk-th">세액공제</p><div class="dk-td"></div></div>
+                <p class="dk-ref"><span class="blank-answer">3p 참조</span></p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">나만의 절세 전략 수립</h2>
+              <p class="dk-sub">나만의 절세 전략 수립하기 / 간이 근로소득세 계산기 사용해 보기</p>
+              <ol class="dk-qs dk-qs--long dk-qs--act">
+                <li>(1) 나만의 절세 전략을 수립해보자.</li>
+                <li>(2) 간이 근로소득세 계산기를 사용해 보자.</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           },
 
           {
