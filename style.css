@@ -79,7 +79,8 @@ body{
   -webkit-font-smoothing:antialiased;
 }
 @media (prefers-reduced-motion: reduce){
-  *{ animation-duration:0.001ms !important; transition-duration:0.001ms !important; }
+  /* 수업 슬라이드(.slide-card--deck)의 전환 효과는 선생님 요청으로 항상 유지 */
+  *:not(.slide-card--deck):not(.slide-card--deck *){ animation-duration:0.001ms !important; transition-duration:0.001ms !important; }
 }
 
 /* ---------- 앱 레이아웃 ---------- */
@@ -2084,14 +2085,14 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 /* ===== 덱 슬라이드 전환 효과 (영상처럼 부드럽게, 과하지 않게) =====
    다음 장: 오른쪽에서 살짝 밀려 들어오며 선명해짐 / 이전 장: 왼쪽에서.
    제목 → 소제목 → 본문 순서로 아주 짧은 간격을 두고 등장. */
-@keyframes dk-in{ from{ opacity:0; transform:translateX(var(--dk-dx, 28px)); filter:blur(6px); } to{ opacity:1; transform:none; filter:none; } }
+@keyframes dk-in{ from{ opacity:0; transform:translate3d(var(--dk-dx, 36px),0,0); } to{ opacity:1; transform:none; } }
 @keyframes dk-bar{ from{ transform:scaleY(0); } to{ transform:none; } }
 @keyframes dk-line{ from{ transform:scaleX(0); opacity:0; } to{ transform:none; opacity:1; } }
-@keyframes dk-rise{ from{ opacity:0; transform:translateY(18px); filter:blur(6px); } to{ opacity:1; transform:none; filter:none; } }
-@keyframes dk-next-in{ from{ opacity:0; letter-spacing:.5em; filter:blur(8px); } to{ opacity:1; letter-spacing:.12em; filter:none; } }
-@keyframes dk-reveal{ from{ opacity:0; transform:translateY(.25em); filter:blur(3px); } to{ opacity:1; transform:none; filter:none; } }
+@keyframes dk-rise{ from{ opacity:0; transform:translate3d(0,20px,0); } to{ opacity:1; transform:none; } }
+@keyframes dk-next-in{ from{ opacity:0; transform:scale(1.25); } to{ opacity:1; transform:none; } }
+@keyframes dk-reveal{ from{ opacity:0; transform:translate3d(0,.3em,0); } to{ opacity:1; transform:none; } }
 
-.slide-card[data-enter="prev"]{ --dk-dx:-28px; }
+.slide-card[data-enter="prev"]{ --dk-dx:-36px; }
 .slide-card[data-enter] .slide-body > *{ animation:dk-in .6s cubic-bezier(.22,.8,.24,1) both; }
 .slide-card[data-enter] .slide-body > .dk-h{ animation-delay:0s; }
 .slide-card[data-enter] .slide-body > .dk-sub{ animation-delay:.07s; }
@@ -2108,9 +2109,16 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 /* 빈칸 열림: 톡 튀는 대신 살짝 떠오르며 선명해짐 */
 .slide-card--deck .blank-answer.is-revealed{ animation:dk-reveal .35s cubic-bezier(.22,.8,.24,1); }
 
-@media (prefers-reduced-motion: reduce){
-  .slide-card[data-enter] *, .slide-card[data-enter] *::before,
-  .slide-card--deck .blank-answer.is-revealed{ animation:none !important; }
-}
 /* 옆에서 들어오는 동안 가로 스크롤이 생기지 않도록 */
 .slide-card--deck{ overflow-x:clip; }
+
+/* 이전 장이 뚝 사라지지 않고, 진행 방향으로 살짝 밀려나며 흐려진 뒤 다음 장이 들어옴 */
+@keyframes dk-out{ to{ opacity:0; transform:translate3d(var(--dk-ox, -36px),0,0); } }
+@keyframes dk-card-in{ from{ opacity:0; } to{ opacity:1; } }
+@keyframes dk-card-out{ to{ opacity:0; } }
+.slide-card[data-leave="prev"]{ --dk-ox:36px; }
+.slide-card[data-leave] .slide-body > *{ animation:dk-out .22s cubic-bezier(.4,0,1,1) both; }
+/* NEXT(초록 화면)로 들어가고 나올 때는 화면 전체가 부드럽게 바뀜 */
+.slide-card--deck-next[data-enter]{ animation:dk-card-in .45s ease both; }
+.slide-card--deck-next[data-leave], .slide-card[data-leave][data-to-next]{ animation:dk-card-out .22s ease-in both; }
+.slide-card[data-enter] .slide-body > *, .slide-card[data-leave] .slide-body > *{ will-change:transform, opacity; }
