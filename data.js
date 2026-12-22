@@ -537,6 +537,7 @@ const CURRICULUM = [
               <h2 class="dk-h">국내총생산(GDP)</h2>
               <p class="dk-sub">개념 확인 문제</p>
               <table class="dk-grid dk-grid--gdp">
+                <colgroup><col class="c-head"><col><col><col><col></colgroup>
                 <thead>
                   <tr><th>연도</th><th colspan="2">2023</th><th colspan="2">2024</th></tr>
                   <tr><th>상품</th><th>사과</th><th>배</th><th>사과</th><th>배</th></tr>
