@@ -1011,9 +1011,132 @@ const CURRICULUM = [
       {
         title: '환율의 변동',
         slides: [
+          // ---- 06차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHSXVZBkgY/D5d3B3o9AUv25a-nA8kmjA/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">06차시</p>
+                <p class="dk-cover-title">환율의 변동</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>환율 변동에 따른 영향</li>
+                <li><span>02</span>원자재</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환율 변동에 따른 영향 <span class="blank-answer dk-w6 dk-h-tag" data-order="9">평가 절하</span></h2>
+              <p class="dk-sub">환율의 상승과 하락이 미치는 영향</p>
+              <div class="dk-flow dk-flow--up">
+                <div class="dk-flow-top"><p class="dk-flow-h dk-up">환율 상승 ▲</p><p>원화 가치 <span class="blank-answer dk-w3" data-order="1">하락</span> &amp; 외화 가치 <span class="blank-answer dk-w3" data-order="2">상승</span></p></div>
+                <div class="dk-flow-cols">
+                  <div><i></i><p>수출 상품 가격 <span class="blank-answer dk-w3" data-order="3">하락</span></p><i></i><p>수출 <span class="blank-answer dk-w3" data-order="4">증가</span></p></div>
+                  <div><i></i><p>수입 상품 가격 <span class="blank-answer dk-w3" data-order="5">상승</span></p><i></i><p>수입 <span class="blank-answer dk-w3" data-order="6">감소</span></p></div>
+                  <div><i></i><p>수입 원자재 가격 <span class="blank-answer dk-w3" data-order="7">상승</span></p><i></i><p>물가 <span class="blank-answer dk-w3" data-order="8">증가</span></p></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환율 변동에 따른 영향 <span class="blank-answer dk-w6 dk-h-tag" data-order="9">평가 절상</span></h2>
+              <p class="dk-sub">환율의 상승과 하락이 미치는 영향</p>
+              <div class="dk-flow dk-flow--down">
+                <div class="dk-flow-top"><p class="dk-flow-h dk-down">환율 하락 ▼</p><p>원화 가치 <span class="blank-answer dk-w3" data-order="1">상승</span> &amp; 외화 가치 <span class="blank-answer dk-w3" data-order="2">하락</span></p></div>
+                <div class="dk-flow-cols">
+                  <div><i></i><p>수출 상품 가격 <span class="blank-answer dk-w3" data-order="3">상승</span></p><i></i><p>수출 <span class="blank-answer dk-w3" data-order="4">감소</span></p></div>
+                  <div><i></i><p>수입 상품 가격 <span class="blank-answer dk-w3" data-order="5">하락</span></p><i></i><p>수입 <span class="blank-answer dk-w3" data-order="6">증가</span></p></div>
+                  <div><i></i><p>수입 원자재 가격 <span class="blank-answer dk-w3" data-order="7">하락</span></p><i></i><p>물가 <span class="blank-answer dk-w3" data-order="8">감소</span></p></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환율 변동에 따른 영향</h2>
+              <p class="dk-sub">개념 확인 문제 1</p>
+              <ul class="dk-list dk-list--tight2 dk-list--q1">
+                <li>반도체를 미국에 수출하는 국내 기업 <span class="blank-answer dk-w3">유리</span></li>
+                <li>해외에서 원유를 수입해 국내에서 가공 및 판매하는 기업 <span class="blank-answer dk-w3">불리</span></li>
+                <li>자녀를 미국에 유학 보내 매달 생활비를 달러로 송금하는 학부모 <span class="blank-answer dk-w3">불리</span></li>
+                <li>미국 주식에 투자해 배당금(달러)를 환전하여 국내로 들여오는 투자자 <span class="blank-answer dk-w3">유리</span></li>
+                <li>다음 달 미국 여행을 앞두고 있는 개인 <span class="blank-answer dk-w3">불리</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환율 변동에 따른 영향</h2>
+              <p class="dk-sub">개념 확인 문제 2</p>
+              <p class="dk-para dk-prob">A 기업은 환율이 1,200원/달러 일 때 미국의 수입업자에게 1대에 20만 달러인 수소 전기 트럭 30대를 납품하기로 계약하였다. 그런데 납품 대금을 받는 날 환율이 1,250원/달러로 상승하였다. 환율 상승으로 A 기업이 얻게 될 이익을 구하시오. (단, 환전수수료는 고려하지 않는다.)</p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">환율 변동에 따른 영향</h2>
+              <p class="dk-sub">개념 확인 문제 3</p>
+              <p class="dk-para dk-prob">B 기업은 매달 초에 10억 원으로 일본에서 25,000엔짜리 게임기를 수입한다. 지난달 초에는 환율이 1000원/100엔이었는데, 이번 달 초에는 환율이 800원/100엔으로 하락하였다. 지난달에 비해 이번 달 B 기업이 수입한 게임기 개수의 증감을 구하시오. (단, 환전수수료는 생각하지 않는다.)</p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">원자재</h2>
+              <p class="dk-sub">원자재의 뜻과 종류</p>
+              <p class="dk-para dk-lead">공산품을 만들기 이전 단계의 가공되지 않은 자연 상태의 재료</p>
+              <div class="dk-kinds">
+                <div><p>에너지 자원</p><span class="blank-answer">원유 &nbsp;천연가스</span></div>
+                <div><p>금속(광물) 자원</p><span class="blank-answer">구리 &nbsp;철광석 &nbsp;희토류</span></div>
+                <div><p>농산물 자원</p><span class="blank-answer">커피 &nbsp;밀</span></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">원자재</h2>
+              <p class="dk-sub">원자재와 환율</p>
+              <ul class="dk-list dk-list--calc">
+                <li>원자재는 국제 상품시장에서 대부분 <span class="blank-answer dk-w3">달러</span> 표시 가격으로 거래된다.</li>
+                <li>특히 한국은 원자재가 거의 없어, <span class="blank-answer dk-w3">수입</span>에 의존하므로,<br>원/달러 환율이 오르면 원자잿값도 <span class="blank-answer dk-w4">오른다</span>.</li>
+                <li>(원자재 원화 환산 비용) = (원자재 국제 달러 가격) X (환율)</li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">원자재</h2>
+              <p class="dk-sub">호르무즈 해협과 기름값 폭등</p>
+              <p class="dk-center">영상</p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           },
 
           {
