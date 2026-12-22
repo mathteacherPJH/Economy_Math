@@ -104,9 +104,73 @@ const CURRICULUM = [
       {
         title: '오리엔테이션',
         slides: [
+          // ---- 01차시 오리엔테이션: '경제수학, 왜 배울까?'만 (선생님 요청) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHSIU6dcrc/Xs6AeqxLbO7Z7v0GBCxHkg/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">01차시</p>
+                <p class="dk-cover-title">오리엔테이션</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-why-q">
+                <p class="dk-why-kicker">ORIENTATION</p>
+                <p class="dk-why-big">경제수학,<br><b>왜</b> 배울까?</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">경제수학, 왜 배울까?</h2>
+              <p class="dk-sub">생활 속 돈 계산은 모두 수학</p>
+              <div class="dk-life">
+                <div class="dk-life-card"><span class="dk-life-ico" aria-hidden="true">💱</span><p class="dk-life-t">환율</p><p class="dk-life-q">해외여행 갈 때, 내 돈은 얼마로 바뀔까?</p><p class="dk-life-tag">05·06차시</p></div>
+                <div class="dk-life-card"><span class="dk-life-ico" aria-hidden="true">🧾</span><p class="dk-life-t">세금</p><p class="dk-life-q">월급에서 세금은 얼마나 빠질까?</p><p class="dk-life-tag">07·08차시</p></div>
+                <div class="dk-life-card"><span class="dk-life-ico" aria-hidden="true">🏦</span><p class="dk-life-t">이자</p><p class="dk-life-q">예금과 적금, 어디에 맡겨야 이득일까?</p><p class="dk-life-tag">09·10차시</p></div>
+                <div class="dk-life-card"><span class="dk-life-ico" aria-hidden="true">⏳</span><p class="dk-life-t">연금</p><p class="dk-life-q">미래에 받을 돈은 지금 얼마의 가치일까?</p><p class="dk-life-tag">11차시</p></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">경제수학, 왜 배울까?</h2>
+              <p class="dk-sub">같은 돈, 다른 가치</p>
+              <div class="dk-side">
+                <div class="dk-years">
+                  <p>1990년대 자장면 : <span class="blank-answer dk-w6">약 1000원</span></p>
+                  <p>2020년대 자장면 : <span class="blank-answer dk-w6">약 7000원</span></p>
+                  <p class="dk-why-note">→ 돈의 가치는 시간이 지나면 달라진다!</p>
+                </div>
+                <div class="dk-pic" aria-hidden="true">🍜</div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">경제수학, 왜 배울까?</h2>
+              <p class="dk-sub">1년 동안 배우는 것</p>
+              <div class="dk-units">
+                <div class="dk-unit"><p class="dk-unit-n">1단원</p><p class="dk-unit-t">수와 경제</p><ul><li>경제지표</li><li>환율</li><li>세금</li><li>예금·적금</li><li>연금</li></ul></div>
+                <div class="dk-unit"><p class="dk-unit-n">2단원</p><p class="dk-unit-t">함수와 경제</p><ul><li>수요·공급</li><li>균형가격</li><li>최대·최소</li></ul></div>
+                <div class="dk-unit"><p class="dk-unit-n">3단원</p><p class="dk-unit-t">행렬과 경제</p><ul><li>행렬의 연산</li><li>역행렬</li><li>연립일차방정식</li></ul></div>
+                <div class="dk-unit"><p class="dk-unit-n">4단원</p><ul><li>한계</li><li>탄력성</li><li>최적화</li></ul></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-why-q dk-why-q--end">
+                <p class="dk-why-big dk-why-big--sm">경제수학은<br><b>숫자로 경제를 읽고</b>,<br><b>더 나은 선택</b>을 하는 힘!</p>
+              </div>`
           }
         ]
       },
