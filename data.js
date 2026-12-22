@@ -1769,9 +1769,90 @@ const CURRICULUM = [
       {
         title: '적금의 원리합계',
         slides: [
+          // ---- 10차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHUCfrQjb0/xC3RSxcWE3UtkjkweMkujQ/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">10차시</p>
+                <p class="dk-cover-title">적금의 원리합계</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>단리 적금의 원리합계</li>
+                <li><span>02</span>복리 적금의 원리합계</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">적금의 원리합계</h2>
+              <p class="dk-sub"><b class="dk-blue">단리 적금</b>의 원리합계</p>
+              <ul class="dk-list dk-list--calc">
+                <li><b class="dk-red">매년 초</b>에 <b class="dk-red"><i>a</i>원</b>씩 <b class="dk-red">연이율 <i>r</i></b>인 <b class="dk-red">단리</b>로 계산하는 <b class="dk-red">적금</b> 상품에 <b class="dk-red"><i>n</i>년</b>동안 적립할 때, <i>n</i>년 후의 원리합계</li>
+              </ul>
+              <p class="dk-formula"><i>S</i> = <span class="blank-answer dk-w6"><i>na</i> + <span class="dk-mfrac"><span><i>n</i>(<i>n</i> + 1)</span><span>2</span></span><i>ar</i></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">적금의 원리합계</h2>
+              <p class="dk-sub"><b class="dk-blue">복리 적금</b>의 원리합계</p>
+              <ul class="dk-list dk-list--calc">
+                <li><b class="dk-red">매년 초</b>에 <b class="dk-red"><i>a</i>원</b>씩 <b class="dk-red">연이율 <i>r</i></b>인 <b class="dk-red">복리</b>로 계산하는 <b class="dk-red">적금</b> 상품에 <b class="dk-red"><i>n</i>년</b>동안 적립할 때, <i>n</i>년 후의 원리합계</li>
+              </ul>
+              <p class="dk-formula"><i>S</i> = <span class="blank-answer dk-w6"><span class="dk-mfrac"><span><i>a</i>(1 + <i>r</i>){(1 + <i>r</i>)<sup><i>n</i></sup> − 1}</span><span><i>r</i></span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">적금의 원리합계</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 매년 초에 1,000만 원씩 연이율 3%인 1년마다 복리로 계산하는 적금 상품에 5년 동안 적립할 때, 5년 후의 원리합계를 구하시오. (단, (1.03)<sup>5</sup> = 1.16으로 계산한다.)</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">적금의 원리합계</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 매월 초에 50만 원씩 월이율 1%인 1개월마다 복리로 계산하는 적금 상품에 36개월 동안 적립할 때, 36개월 후의 원리합계를 구하시오. (단, (1.01)<sup>36</sup> = 1.43으로 계산한다.)</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">적금의 원리합계</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 3]</b> 매월 초에 10만 원씩 연이율 6%인 1개월마다 복리로 계산하는 적금 상품에 60개월 동안 적립할 때, 60개월 후의 원리합계를 구하시오. (단, (1.005)<sup>60</sup> = 1.35로 계산한다.)</p>
+                <p class="dk-note dk-note--p">※ 원금 납입 주기가 ‘매월’이므로, ‘연이율’이 주어져 있다면, ‘월 이율’로 변경해서 계산해야 한다.</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
@@ -1779,9 +1860,176 @@ const CURRICULUM = [
       {
         title: '현재가치와 연금',
         slides: [
+          // ---- 11차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHSXTLACcQ/CxEYrAkQOGrXTIeHrrcHUA/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">11차시</p>
+                <p class="dk-cover-title">현재가치와 연금</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>현재가치와 미래가치</li>
+                <li><span>02</span>연금</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">현재가치와 미래가치</h2>
+              <p class="dk-sub">현재가치 vs 미래가치</p>
+              <div class="dk-side">
+                <div class="dk-years">
+                  <p>1990년대 : <span class="blank-answer dk-w6">약 1000원</span></p>
+                  <p>2020년대 : <span class="blank-answer dk-w6">약 7000원</span></p>
+                </div>
+                <div class="dk-pic" aria-hidden="true">🍜</div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">현재가치와 미래가치</h2>
+              <p class="dk-sub">현재가치 vs 미래가치</p>
+              <div class="dk-pics" aria-hidden="true"><span>🔐</span><span>💵</span><span>🏦</span></div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">현재가치와 미래가치</h2>
+              <p class="dk-sub">현재가치 vs 미래가치</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w4">현재가치</span></p>
+                  <div class="dk-td dk-td--pv"><span>미래의 한 시점에 받게 될 금액과<br>동일한 가치를 갖는 현재 시점의 금액</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w4">미래가치</span></p>
+                  <div class="dk-td dk-td--pv"><span>현재에 받는 금액과<br>동일한 가치를 갖는 미래 시점의 금액</span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">현재가치와 미래가치</h2>
+              <p class="dk-sub">현재가치의 계산</p>
+              <ul class="dk-list dk-list--calc">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">할인율</span> :</span><span class="dk-term-v">현재가치를 구할 때 적용되는 이자율</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">현재가치와 미래가치</h2>
+              <p class="dk-sub">현재가치의 계산</p>
+              <ul class="dk-list dk-list--calc">
+                <li><b class="dk-grn">연 할인율이 <i>r</i></b>이고 <b class="dk-grn">1년마다</b> 단리 또는 복리를 적용한다고 할 때, <b class="dk-grn"><i>n</i>년 후</b>의 <b class="dk-grn"><i>A</i>원</b>의 현재가치</li>
+              </ul>
+              <div class="dk-table dk-table--2 dk-table--pv">
+                <div class="dk-col">
+                  <p class="dk-th"><b class="dk-red">단리</b>에 의한 현재가치</p>
+                  <div class="dk-td dk-formula-td"><span class="blank-answer"><span class="dk-mfrac"><span><i>A</i></span><span>1 + <i>rn</i></span></span></span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th"><b class="dk-red">복리</b>에 의한 현재가치</p>
+                  <div class="dk-td dk-formula-td"><span class="blank-answer"><span class="dk-mfrac"><span><i>A</i></span><span>(1 + <i>r</i>)<sup><i>n</i></sup></span></span></span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">현재가치와 미래가치</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 연 할인율이 4%이고 1년마다 복리를 적용할 때, 5년 후 받게 될 1억의 현재가치를 구하시오. (단, (1.04)<sup>−5</sup> = 0.82로 계산한다.)</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">현재가치와 미래가치</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> L씨는 다음과 같은 두 가지 제안을 받았다.</p>
+                <div class="dk-offer"><span>(가) 지금 5,000만 원을 받는다.</span><span>(나) 10년 후 8,000만 원을 받는다.</span></div>
+                <p class="dk-plain">연 할인율이 5%이고 1년마다 복리로 할인한다고 할 때, L씨는 현재 (가)를 선택하는 것이 유리한가, (나)를 선택하는 것이 유리한가? (단, (1.05)<sup>−10</sup> = 0.61으로 계산한다.)</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연금</h2>
+              <p class="dk-sub">연금의 뜻</p>
+              <ul class="dk-list dk-list--calc">
+                <li>정부 또는 회사 등의 단체로부터 약정 기간 동안 주기적으로 받는 금액</li>
+                <li>종류 : 국민연금(노령연금), 공무원연금, 사학연금, 군인연금, 개인연금 등</li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연금</h2>
+              <p class="dk-sub">연금의 뜻</p>
+              <div class="dk-age">
+                <span class="blank-answer">적은 금액으로 시작</span>
+                <i class="dk-ar dk-ar--l"></i>
+                <b class="dk-age-line"><em>65세</em></b>
+                <i class="dk-ar dk-ar--r"></i>
+                <span class="blank-answer">많은 금액으로 시작</span>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연금</h2>
+              <p class="dk-sub">연금의 현재가치 계산</p>
+              <ul class="dk-list dk-list--calc">
+                <li><b class="dk-grn">연 할인율이 <i>r</i></b>이고 <b class="dk-grn">1년마다</b> 복리를 적용한다고 할 때, 현재부터 <b class="dk-grn">1년마다</b> <b class="dk-grn"><i>A</i>원</b>을 <b class="dk-grn"><i>n</i>년</b> 동안 받는 총금액의 현재가치는</li>
+              </ul>
+              <p class="dk-formula"><span class="blank-answer dk-w6"><span class="dk-mfrac"><span><i>A</i>(1 + <i>r</i>){1 − (1 + <i>r</i>)<sup>−<i>n</i></sup>}</span><span><i>r</i></span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연금</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제]</b> P씨는 매월 1일 700만 원씩을 20년간 수령하는 연금복권에 당첨되었다. 오늘은 P씨가 첫 번째 연금을 수령하는 날이다. 앞으로 20년간 수령하게 될 이 연금의 현재가치를 구하시오. (단, 연 할인율 6%로 1개월마다 복리를 적용하고, (1.005)<sup>−240</sup> = 0.3으로 계산한다.)</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
@@ -1789,9 +2037,154 @@ const CURRICULUM = [
       {
         title: '1단원 마무리 문제',
         slides: [
+          // ---- 1단원 마무리 문제: 캔바 대신 사이트 자체 슬라이드 (남색 테마) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHSXX6b8v0/sS6Dx4aSLowzWEgxLxndGA/view?embed'
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">12차시</p>
+                <p class="dk-cover-title">1단원 마무리 문제</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam">
+                <p class="dk-qno">01</p>
+                <p class="dk-stem">다음에 해당하는 용어로 가장 적절한 것은?</p>
+                <div class="dk-pbox">일정 기간 동안 한 나라 안에서 생산된 최종 생산물의 시장 가치의 합으로 국가 간의 경제 규모를 비교하거나, 국가의 경기가 좋아졌는지, 나빠졌는지 분석하는 자료로 활용되는 지표이다.</div>
+                <ol class="dk-choices dk-choices--1"><li><span>①</span>생산자 물가지수 (PPI)</li><li><span>②</span>소비자 물가지수 (CPI)</li><li><span>③</span>국내 총생산 (GDP)</li><li><span>④</span>국민 총소득 (GNI)</li><li><span>⑤</span>코스피 지수 (KOSPI)</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid">
+                <p class="dk-qno">02</p>
+                <p class="dk-stem">다음은 어느 날의 신문 기사의 일부를 발췌한 내용이다.</p>
+                <div class="dk-pbox">중동 전쟁의 장기화 및 미국의 금리 인상으로 인한 안전 자산에 대한 확보 심리가 확대됨으로써 달러에 대한 수요가 증가하기 시작했다. 이로 인해 환율이 걷잡을 수 없이 상승하며, 원/달러 환율이 1,550원을 돌파하였다.</div>
+                <p class="dk-stem">위와 같이 환율이 변동함에 따라 나타나게 되는 현상으로 가장 적절한 것을 고르면?</p>
+                <ol class="dk-choices dk-choices--1"><li><span>①</span>미국에 수출하는 상품의 가격이 상승할 것이다.</li><li><span>②</span>미국으로의 수출이 전반적으로 감소할 것이다.</li><li><span>③</span>수입 상품의 가격경쟁력이 높아질 것이다.</li><li><span>④</span>수입 원자재 가격이 비싸져서 물가가 상승할 것이다.</li><li><span>⑤</span>달러 부채를 가지고 있는 기업의 부담감이 감소할 것이다.</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam">
+                <p class="dk-qno">03</p>
+                <p class="dk-stem">다음은 A국가의 2020년에서 2024년까지의 소비자 물가 상승률을 나타낸 자료이다. 이에 대한 설명으로 &lt;보기&gt;에서 옳은 것만을 있는 대로 모두 고른 것은?</p>
+                <table class="dk-ptable"><thead><tr><th>2020년</th><th>2021년</th><th>2022년</th><th>2023년</th><th>2024년</th></tr></thead><tbody><tr><td>2.0%</td><td>3.0%</td><td>3.1%</td><td>3.3%</td><td>3.8%</td></tr></tbody></table>
+                <div class="dk-pbox dk-bogi"><p><span>ㄱ.</span>소비자 물가상승률은 2020년부터 2024년까지 지속적으로 증가하고 있다.</p><p><span>ㄴ.</span>2020년 대비 2021년 소비자 물가상승률은 50% 상승하였다.</p><p><span>ㄷ.</span>2023년 대비 2024년 소비자 물가상승률은 0.5% 상승하였다.</p></div>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>ㄱ</li><li><span>②</span>ㄴ</li><li><span>③</span>ㄱ, ㄴ</li><li><span>④</span>ㄱ, ㄷ</li><li><span>⑤</span>ㄱ, ㄴ, ㄷ</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid">
+                <p class="dk-qno">04</p>
+                <p class="dk-stem">다음은 P씨의 일과를 정리한 내용이다.</p>
+                <div class="dk-pbox">P씨는 모처럼 휴가를 쓰고 집에서 쉬고 있었다. 그래서 오늘 점심은 배달 음식을 시키기로 하였다. <u>㉠배달 어플을 켜고 족발을 하나 주문하였다.</u> 그리고 오늘 들어오는 월급을 확인하며 <u>㉡근로소득세가 얼마나 빠졌는지 확인</u>하였다. 세금이 많이 나간 걸 보니 아쉬웠지만, 월급이 들어왔으므로, 사고 싶었던 것인 <u>㉢명품 가방을 해외직구를 통해 구매</u>하였다. 또한 자신이 사고 싶은 <u>㉣자동차를 구매할 때 내는 개별소비세를 확인하며</u>, 언제쯤 차를 살 수 있을지 생각해 보았다. 그러다 문득 맥주가 생각나, <u>㉤족발과 같이 먹을 맥주를 편의점에 가서 구매</u>하였다.</div>
+                <p class="dk-stem">㉠~㉤ 중 직접세와 관련이 가장 깊은 상황은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>㉠</li><li><span>②</span>㉡</li><li><span>③</span>㉢</li><li><span>④</span>㉣</li><li><span>⑤</span>㉤</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid">
+                <p class="dk-qno">05</p>
+                <p class="dk-stem">다음은 2020년 A지역의 노동 시장 현황에 대한 자료이다.</p>
+                <table class="dk-ptable"><thead><tr><th>15세 이상 인구</th><th>경제활동인구</th><th>실업자 수</th></tr></thead><tbody><tr><td>100,000명</td><td>60,000명</td><td>10,000명</td></tr></tbody></table>
+                <p class="dk-stem">1년 후 실업자 중 5,000명이 구직 활동을 포기하고 비경제활동인구로 편입되었을 때, 이에 대한 설명으로 &lt;보기&gt;에서 옳은 것만을 있는 대로 모두 고른 것은?</p>
+                <div class="dk-pbox dk-bogi"><p><span>ㄱ.</span>1년 후 경제 활동 참가율은 감소한다.</p><p><span>ㄴ.</span>1년 후 실업률은 감소한다.</p><p><span>ㄷ.</span>1년 후 고용률은 증가한다.</p></div>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>ㄱ</li><li><span>②</span>ㄴ</li><li><span>③</span>ㄱ, ㄴ</li><li><span>④</span>ㄱ, ㄷ</li><li><span>⑤</span>ㄱ, ㄴ, ㄷ</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid">
+                <p class="dk-qno">06</p>
+                <p class="dk-stem">X재와 Y재만을 생산하는 A 국가의 2020년, 2021년 X재와 Y재의 생산량과 가격을 나타낸 표이다.</p>
+                <p class="dk-pcap">(기준 연도: 2020년)</p>
+                <table class="dk-ptable dk-ptable--gdp"><thead><tr><th colspan="2">연도</th><th>2020년</th><th>2021년</th></tr></thead><tbody><tr><th rowspan="2">X재</th><th>생산량(개)</th><td>30</td><td>40</td></tr><tr><th>가격(만원/개)</th><td>3</td><td>2</td></tr><tr><th rowspan="2">Y재</th><th>생산량(개)</th><td>20</td><td>40</td></tr><tr><th>가격(만원/개)</th><td>4</td><td>3</td></tr></tbody></table>
+                <p class="dk-stem">A국가의 2021년 실질 GDP를 구하면?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>280만 원</li><li><span>②</span>320만 원</li><li><span>③</span>360만 원</li><li><span>④</span>400만 원</li><li><span>⑤</span>440만 원</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam">
+                <p class="dk-qno">07</p>
+                <p class="dk-stem">다음은 어느 시점에 ○○은행의 원/달러 환율에 대한 정보를 나타낸 자료이다.</p>
+                <table class="dk-ptable"><thead><tr><th>통화</th><th>매매기준율</th><th>살 때 환율</th><th>팔 때 환율</th></tr></thead><tbody><tr><td>미국(USD)</td><td>1,320원</td><td>1,350원</td><td>1,290원</td></tr></tbody></table>
+                <p class="dk-stem">Y씨는 미국 여행을 앞두고 ○○은행에서 환전수수료 80%를 우대받아 원화를 900달러로 환전하려고 한다. Y씨가 지불해야 할 원화의 총액으로 가장 적절한 것은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>1,148,400원</li><li><span>②</span>1,163,400원</li><li><span>③</span>1,178,400원</li><li><span>④</span>1,193,400원</li><li><span>⑤</span>1,208,400원</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid">
+                <p class="dk-qno">08</p>
+                <p class="dk-stem">H씨는 미국 온라인 쇼핑몰에서 판매가 400달러인 운동화를 직구로 구매하려고 한다. 이 운동화의 관세율은 8%이며, 미국 온라인 판매가는 관세가 부과되지 않은 가격이다. 부가가치세율은 10%이고 환전 당일 원/달러 환율은 1,250원이다. H씨가 이 운동화를 구매하기 위해 최종적으로 지불해야 할 금액(원화 환산 가격+관세+부가가치세)으로 가장 적절한 것은? (단, 관세, 부가가치세 이외의 세금과 환전수수료는 고려하지 않으며, 문제에 제시된 조건 이외에는 고려하지 않는다.)</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>554,000원</li><li><span>②</span>564,000원</li><li><span>③</span>574,000원</li><li><span>④</span>584,000원</li><li><span>⑤</span>594,000원</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam">
+                <p class="dk-qno">09</p>
+                <p class="dk-stem">S씨는 연이율 5%인 1년마다 복리로 계산하는 대출 상품을 통해 사업 자금 6,000,000원을 3년간 대출받았다. 원금과 이자를 대출 기간 동안 전혀 상환하지 않다가, 만기일에 원금과 그동안 불어난 이자를 모두 한 번에 상환할 때, 만기일에 상환해야 할 총 금액으로 가장 적절한 것은? (단, 1.05<sup>3</sup> = 1.16으로 계산한다.)</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>6,900,000원</li><li><span>②</span>6,960,000원</li><li><span>③</span>7,020,000원</li><li><span>④</span>7,080,000원</li><li><span>⑤</span>7,140,000원</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam">
+                <p class="dk-qno">10</p>
+                <p class="dk-stem">C씨는 매월 초에 300,000원씩 연이율 4.8%인 1개월마다 복리로 계산하는 적금 상품에 24개월 동안 납입하려고 한다. C씨가 24개월 후 만기 시 받게 되는 이자로 가장 적절한 것은? (단, 1.004<sup>24</sup> = 1.1로 계산하며, 세금은 고려하지 않는다.)</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>285,000원</li><li><span>②</span>300,000원</li><li><span>③</span>315,000원</li><li><span>④</span>330,000원</li><li><span>⑤</span>345,000원</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid">
+                <p class="dk-qno">11</p>
+                <p class="dk-stem">다음은 K씨가 가입하려는 개인연금 상품에 대한 안내문이다.</p>
+                <div class="dk-pbox">이 연금 상품은 가입자가 별도의 추가 납입 없이, 계약 시점부터 매월 초 일정 금액을 5년간 지급받는 방식으로 운영된다. 지급액은 매월 초 1,000,000원으로 일정하다.</div>
+                <p class="dk-stem">연이율(연 할인율)을 6%이고, 1개월마다 복리를 적용한다고 할 때, K씨가 이 연금 상품을 계약 시점에 일시에 받고자 할 때, 수령하는 금액으로 가장 적절한 것은? (단, 1.005<sup>−60</sup> = 0.74로 계산하며, 세금은 고려하지 않는다.)</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>50,460,000원</li><li><span>②</span>51,360,000원</li><li><span>③</span>52,260,000원</li><li><span>④</span>53,160,000원</li><li><span>⑤</span>54,060,000원</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--long">
+                <p class="dk-qno">12</p>
+                <p class="dk-stem">다음은 한 경제 신문 기사의 일부이다.</p>
+                <div class="dk-pbox">한국은행이 기준금리를 인상하면서 주요 은행의 적금 금리도 일제히 올랐다. ○○은행은 월복리 방식 적금 상품의 금리를 기존 월이율 0.5%에서 월이율 1%로 인상한다고 밝혔다.</div>
+                <p class="dk-stem">A씨는 이 소식이 있기 전에 ○○은행의 해당 상품에 가입하여 매월 초에 30만 원씩 적립하였다. 이때 1년 후 A씨의 원리합계를 <i>a</i>라 하자.<br>B씨는 이 소식이 있고 난 후 ○○은행의 해당 상품에 가입하여 매월 초에 20만 원씩 적립하였다. 이때 1년 후 B씨의 원리합계를 <i>b</i>라 하자. 이때 |<i>a</i> − <i>b</i>|의 값을 구하시오.<br>(단, 1.005<sup>12</sup> = 1.062, 1.01<sup>12</sup> = 1.127으로 계산하며, A, B의 월 이율은 처음 가입했을 때의 월 이율이 1년 동안 그대로 적용된다. 또한 세금은 고려하지 않는다.)</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>973,200원</li><li><span>②</span>1,023,200원</li><li><span>③</span>1,073,200원</li><li><span>④</span>1,123,200원</li><li><span>⑤</span>1,173,200원</li></ol>
+              </div>`
           }
         ]
       }

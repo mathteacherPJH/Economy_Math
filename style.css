@@ -2401,3 +2401,113 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
   .slide-card--deck .dk-arr{ border-bottom:none; border-left:calc(var(--u) * .2) solid #333; margin:0 auto; padding:calc(var(--u) * 1) 0 calc(var(--u) * 1) calc(var(--u) * 1.6); text-align:left; flex:none; }
   .slide-card--deck .dk-arr::after{ right:auto; left:calc(var(--u) * -.95); bottom:calc(var(--u) * -.6); border-left:calc(var(--u) * .75) solid transparent; border-right:calc(var(--u) * .75) solid transparent; border-top:calc(var(--u) * 1.2) solid #333; border-bottom:none; }
 }
+
+/* ===== 10차시 덱 추가 요소 ===== */
+/* 공식 안 분수 */
+.slide-card--deck .dk-mfrac{ display:inline-flex; flex-direction:column; align-items:center; vertical-align:middle; margin:0 .15em; line-height:1.25; }
+.slide-card--deck .dk-mfrac > span:first-child{ border-bottom:calc(var(--u) * .25) solid currentColor; padding:0 .15em .05em; }
+.slide-card--deck .dk-mfrac > span:last-child{ padding-top:.05em; }
+.slide-card--deck .dk-formula .blank-answer:has(.dk-mfrac){ padding-top:calc(var(--u) * .8); padding-bottom:calc(var(--u) * .8); }
+.slide-card--deck .dk-note--p{ margin-top:calc(var(--u) * -1) !important; font-size:calc(var(--u) * 2) !important; font-weight:700; color:#E03131; word-break:keep-all; }
+@media (max-width:640px){
+  .slide-card--deck .dk-formula{ font-size:calc(var(--u) * 3.6); }
+}
+
+/* ===== 11차시 덱 추가 요소 ===== */
+.slide-card--deck b.dk-grn{ color:var(--green-2); font-weight:900; }
+/* 1990/2020 + 그림 */
+.slide-card--deck .dk-side{ display:grid; grid-template-columns:1fr auto; align-items:center; gap:calc(var(--u) * 4); margin-top:calc(var(--u) * 2); }
+.slide-card--deck .dk-years p{ font-size:calc(var(--u) * 2.8); font-weight:800; margin-bottom:calc(var(--u) * 5) !important; }
+.slide-card--deck .dk-pic{ font-size:calc(var(--u) * 20); line-height:1; }
+.slide-card--deck .dk-pics{ display:flex; justify-content:space-around; align-items:center; margin-top:calc(var(--u) * 5); font-size:calc(var(--u) * 16); line-height:1; }
+/* 현재가치 공식 표 */
+.slide-card--deck .dk-table--pv .dk-th{ font-size:calc(var(--u) * 2.4); }
+.slide-card--deck .dk-formula-td{ font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3.8); }
+.slide-card--deck .dk-formula-td .blank-answer{ min-width:calc(var(--u) * 18); font-family:inherit; padding:calc(var(--u) * .8) calc(var(--u) * 1.6); }
+.slide-card--deck .dk-formula .blank-answer:has(.dk-mfrac), .slide-card--deck .dk-formula-td .blank-answer{ line-height:1.25; }
+/* (가)/(나) 제안 상자 */
+.slide-card--deck .dk-offer{ display:grid; grid-template-columns:1fr 1fr; border:1px solid #888; margin:0 0 calc(var(--u) * 2.4); }
+.slide-card--deck .dk-offer span{ padding:calc(var(--u) * 1) calc(var(--u) * 1.6); font-size:calc(var(--u) * 2.2); font-weight:600; }
+.slide-card--deck .dk-offer span + span{ border-left:1px solid #888; }
+.slide-card--deck .dk-probset p.dk-plain{ padding-left:0; text-indent:0; }
+/* 65세 그림 */
+.slide-card--deck .dk-age{ display:grid; grid-template-columns:1fr auto auto auto 1fr; align-items:center; column-gap:calc(var(--u) * 2.4); margin-top:calc(var(--u) * 3); }
+.slide-card--deck .dk-age .blank-answer{ font-size:calc(var(--u) * 2.6); text-align:center; }
+.slide-card--deck .dk-age > .blank-answer:first-child{ justify-self:end; }
+.slide-card--deck .dk-age-line{ position:relative; width:calc(var(--u) * .25); height:calc(var(--u) * 26); background:#222; }
+.slide-card--deck .dk-age-line em{ position:absolute; top:100%; left:50%; transform:translateX(-50%); margin-top:calc(var(--u) * 1); font-style:normal; font-size:calc(var(--u) * 2.6); font-weight:900; white-space:nowrap; color:#222; }
+.slide-card--deck .dk-ar{ display:block; width:calc(var(--u) * 14); height:calc(var(--u) * 8); background:#CBD5DF; }
+.slide-card--deck .dk-ar--l{ clip-path:polygon(0 50%, 38% 0, 38% 25%, 100% 25%, 100% 75%, 38% 75%, 38% 100%); }
+.slide-card--deck .dk-ar--r{ clip-path:polygon(100% 50%, 62% 0, 62% 25%, 0 25%, 0 75%, 62% 75%, 62% 100%); }
+@media (max-width:640px){
+  .slide-card--deck .dk-side{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-pic{ font-size:calc(var(--u) * 14); text-align:center; }
+  .slide-card--deck .dk-pics{ font-size:calc(var(--u) * 10); }
+  .slide-card--deck .dk-offer{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-offer span + span{ border-left:none; border-top:1px solid #888; }
+  .slide-card--deck .dk-age{ column-gap:calc(var(--u) * 1); }
+  .slide-card--deck .dk-age .blank-answer{ font-size:calc(var(--u) * 2.2); word-break:keep-all; min-width:0; }
+  .slide-card--deck .dk-ar{ width:calc(var(--u) * 6); height:calc(var(--u) * 4); }
+  .slide-card--deck .dk-age-line{ height:calc(var(--u) * 18); }
+  .slide-card--deck .dk-formula .dk-mfrac{ font-size:.8em; }
+}
+.slide-card--deck .dk-td--pv{ font-size:calc(var(--u) * 2.25); text-align:center; word-break:keep-all; line-height:1.9; }
+@media (min-width:641px){ .slide-card--deck .dk-age .blank-answer{ white-space:nowrap; } }
+
+/* ===== 1단원 마무리 문제: 남색 테마 ===== */
+.slide-card--navy{
+  --green:#1E3A8A; --green-2:#2B4FA8; --green-3:#3B6FD8; --green-soft:#E6EDFB; --green-softer:#F2F6FD;
+  background:
+    radial-gradient(60% 55% at 100% 0%, rgba(59,111,216,.12), transparent 70%),
+    radial-gradient(45% 50% at 0% 100%, rgba(30,58,138,.07), transparent 70%),
+    #fff !important;
+}
+.slide-card--navy .slide-body{ color:#1B2233; }
+.slide-card--navy .dk-cover-title{ color:#14213D; }
+/* 문제 장 */
+.slide-card--deck .dk-exam{ padding-top:calc(var(--u) * 4); font-size:calc(var(--u) * 2.15); }
+.slide-card--deck .dk-qno{ display:inline-block; font-size:calc(var(--u) * 3.6); font-weight:900; color:#fff; background:linear-gradient(135deg, var(--green), var(--green-3)); padding:0 calc(var(--u) * 1.6); border-radius:calc(var(--u) * 1); letter-spacing:.02em; margin-bottom:calc(var(--u) * 1.4) !important; }
+.slide-card--deck .dk-stem{ font-weight:700; line-height:1.75; word-break:keep-all; margin:calc(var(--u) * .8) 0 !important; }
+.slide-card--deck .dk-pbox{ border:calc(var(--u) * .18) solid #C9D4EA; border-left:calc(var(--u) * .6) solid var(--green-3); background:var(--green-softer); border-radius:calc(var(--u) * 1); padding:calc(var(--u) * 1.2) calc(var(--u) * 2); margin:calc(var(--u) * 1.2) 0; line-height:1.75; word-break:keep-all; font-weight:500; }
+.slide-card--deck .dk-pbox u{ text-underline-offset:.2em; }
+.slide-card--deck .dk-bogi p{ display:grid; grid-template-columns:1.8em 1fr; margin:0 !important; }
+.slide-card--deck .dk-bogi p span{ font-weight:800; color:var(--green); }
+.slide-card--deck table.dk-ptable{ display:table; border-collapse:collapse; margin:calc(var(--u) * 1.2) 0; min-width:60%; }
+.slide-card--deck .dk-ptable th, .slide-card--deck .dk-ptable td{ border:1px solid #B8C4DD; padding:calc(var(--u) * .7) calc(var(--u) * 2.2); text-align:center; font-weight:600; font-variant-numeric:tabular-nums; }
+.slide-card--deck .dk-ptable thead th{ background:var(--green); color:#fff; font-weight:700; }
+.slide-card--deck .dk-ptable tbody th{ background:var(--green-softer); font-weight:700; }
+.slide-card--deck .dk-pcap{ text-align:right; font-size:.85em; margin:0 !important; max-width:60%; }
+.slide-card--deck .dk-ptable--gdp{ min-width:60%; }
+.slide-card--deck .dk-choices{ list-style:none; display:grid; gap:calc(var(--u) * .6) calc(var(--u) * 3); margin:calc(var(--u) * 1.4) 0 0; padding:0; font-weight:600; }
+.slide-card--deck .dk-choices--3{ grid-template-columns:repeat(3, max-content); }
+.slide-card--deck .dk-choices--1{ grid-template-columns:1fr; }
+.slide-card--deck .dk-choices li{ display:flex; gap:.5em; align-items:baseline; }
+.slide-card--deck .dk-choices li span{ color:var(--green); font-weight:800; }
+.slide-card--deck .dk-exam--long{ font-size:calc(var(--u) * 1.95); padding-top:calc(var(--u) * 2.4); }
+.slide-card--deck .dk-exam--long .dk-qno{ margin-bottom:calc(var(--u) * .4) !important; }
+@media (max-width:640px){
+  .slide-card--deck .dk-exam, .slide-card--deck .dk-exam--long{ font-size:calc(var(--u) * 2.3); padding-top:calc(var(--u) * 1); }
+  .slide-card--deck .dk-choices--3{ grid-template-columns:repeat(2, max-content); }
+  .slide-card--deck table.dk-ptable{ min-width:0; width:100%; }
+  .slide-card--deck .dk-ptable th, .slide-card--deck .dk-ptable td{ padding:calc(var(--u) * .6) calc(var(--u) * .5); word-break:keep-all; }
+  .slide-card--deck .dk-pcap{ max-width:none; }
+}
+.slide-card--deck .dk-exam{ font-size:calc(var(--u) * 2.45); }
+.slide-card--deck .dk-exam--mid{ font-size:calc(var(--u) * 2.2); }
+.slide-card--deck .dk-exam--long{ font-size:calc(var(--u) * 2); }
+.slide-card--deck table.dk-ptable{ width:auto !important; min-width:55%; }
+.slide-card--deck .dk-ptable--gdp{ min-width:55%; }
+.slide-card--deck .dk-pcap{ max-width:none; width:fit-content; min-width:55%; }
+@media (max-width:640px){
+  .slide-card--deck .dk-exam, .slide-card--deck .dk-exam--mid, .slide-card--deck .dk-exam--long{ font-size:calc(var(--u) * 2.3); }
+  .slide-card--deck table.dk-ptable{ width:100% !important; }
+}
+@media (max-width:1024px){
+  .slide-card--deck .dk-ptable th, .slide-card--deck .dk-ptable td{ font-size:1em !important; }
+  .slide-card--navy .slide-inner{ overflow-y:auto; }
+  .slide-card--deck .dk-exam{ padding-bottom:calc(var(--u) * 12); }
+}
+@media (max-width:640px){
+  .slide-card--deck .dk-exam, .slide-card--deck .dk-exam--mid, .slide-card--deck .dk-exam--long{ font-size:calc(var(--u) * 2.05); }
+  .slide-card--deck .dk-choices--3{ grid-template-columns:repeat(3, max-content); gap:calc(var(--u) * .6) calc(var(--u) * 2); }
+}

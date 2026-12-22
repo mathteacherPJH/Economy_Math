@@ -182,6 +182,7 @@
     // PPT처럼 화면 크기에 비례해 글자가 커지는 수업 슬라이드
     if (page.deck) card.classList.add('slide-card--deck');
     if (page.deck === 'next') card.classList.add('slide-card--deck-next');
+    if (page.deck && page.theme) card.classList.add('slide-card--' + page.theme);
     // 슬라이드를 넘길 때만 영상처럼 부드럽게 등장 (처음 열 때는 바로 보임)
     if (page.deck && navDir) card.dataset.enter = navDir > 0 ? 'next' : 'prev';
     navDir = 0;
