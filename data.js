@@ -1769,9 +1769,90 @@ const CURRICULUM = [
       {
         title: '적금의 원리합계',
         slides: [
+          // ---- 10차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHUCfrQjb0/xC3RSxcWE3UtkjkweMkujQ/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">10차시</p>
+                <p class="dk-cover-title">적금의 원리합계</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>단리 적금의 원리합계</li>
+                <li><span>02</span>복리 적금의 원리합계</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">적금의 원리합계</h2>
+              <p class="dk-sub"><b class="dk-blue">단리 적금</b>의 원리합계</p>
+              <ul class="dk-list dk-list--calc">
+                <li><b class="dk-red">매년 초</b>에 <b class="dk-red"><i>a</i>원</b>씩 <b class="dk-red">연이율 <i>r</i></b>인 <b class="dk-red">단리</b>로 계산하는 <b class="dk-red">적금</b> 상품에 <b class="dk-red"><i>n</i>년</b>동안 적립할 때, <i>n</i>년 후의 원리합계</li>
+              </ul>
+              <p class="dk-formula"><i>S</i> = <span class="blank-answer dk-w6"><i>na</i> + <span class="dk-mfrac"><span><i>n</i>(<i>n</i> + 1)</span><span>2</span></span><i>ar</i></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">적금의 원리합계</h2>
+              <p class="dk-sub"><b class="dk-blue">복리 적금</b>의 원리합계</p>
+              <ul class="dk-list dk-list--calc">
+                <li><b class="dk-red">매년 초</b>에 <b class="dk-red"><i>a</i>원</b>씩 <b class="dk-red">연이율 <i>r</i></b>인 <b class="dk-red">복리</b>로 계산하는 <b class="dk-red">적금</b> 상품에 <b class="dk-red"><i>n</i>년</b>동안 적립할 때, <i>n</i>년 후의 원리합계</li>
+              </ul>
+              <p class="dk-formula"><i>S</i> = <span class="blank-answer dk-w6"><span class="dk-mfrac"><span><i>a</i>(1 + <i>r</i>){(1 + <i>r</i>)<sup><i>n</i></sup> − 1}</span><span><i>r</i></span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">적금의 원리합계</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 매년 초에 1,000만 원씩 연이율 3%인 1년마다 복리로 계산하는 적금 상품에 5년 동안 적립할 때, 5년 후의 원리합계를 구하시오. (단, (1.03)<sup>5</sup> = 1.16으로 계산한다.)</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">적금의 원리합계</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 매월 초에 50만 원씩 월이율 1%인 1개월마다 복리로 계산하는 적금 상품에 36개월 동안 적립할 때, 36개월 후의 원리합계를 구하시오. (단, (1.01)<sup>36</sup> = 1.43으로 계산한다.)</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">적금의 원리합계</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 3]</b> 매월 초에 10만 원씩 연이율 6%인 1개월마다 복리로 계산하는 적금 상품에 60개월 동안 적립할 때, 60개월 후의 원리합계를 구하시오. (단, (1.005)<sup>60</sup> = 1.35로 계산한다.)</p>
+                <p class="dk-note dk-note--p">※ 원금 납입 주기가 ‘매월’이므로, ‘연이율’이 주어져 있다면, ‘월 이율’로 변경해서 계산해야 한다.</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },

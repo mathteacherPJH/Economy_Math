@@ -2401,3 +2401,14 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
   .slide-card--deck .dk-arr{ border-bottom:none; border-left:calc(var(--u) * .2) solid #333; margin:0 auto; padding:calc(var(--u) * 1) 0 calc(var(--u) * 1) calc(var(--u) * 1.6); text-align:left; flex:none; }
   .slide-card--deck .dk-arr::after{ right:auto; left:calc(var(--u) * -.95); bottom:calc(var(--u) * -.6); border-left:calc(var(--u) * .75) solid transparent; border-right:calc(var(--u) * .75) solid transparent; border-top:calc(var(--u) * 1.2) solid #333; border-bottom:none; }
 }
+
+/* ===== 10차시 덱 추가 요소 ===== */
+/* 공식 안 분수 */
+.slide-card--deck .dk-mfrac{ display:inline-flex; flex-direction:column; align-items:center; vertical-align:middle; margin:0 .15em; line-height:1.25; }
+.slide-card--deck .dk-mfrac > span:first-child{ border-bottom:calc(var(--u) * .25) solid currentColor; padding:0 .15em .05em; }
+.slide-card--deck .dk-mfrac > span:last-child{ padding-top:.05em; }
+.slide-card--deck .dk-formula .blank-answer:has(.dk-mfrac){ padding-top:calc(var(--u) * .8); padding-bottom:calc(var(--u) * .8); }
+.slide-card--deck .dk-note--p{ margin-top:calc(var(--u) * -1) !important; font-size:calc(var(--u) * 2) !important; font-weight:700; color:#E03131; word-break:keep-all; }
+@media (max-width:640px){
+  .slide-card--deck .dk-formula{ font-size:calc(var(--u) * 3.6); }
+}
