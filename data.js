@@ -676,8 +676,8 @@ const CURRICULUM = [
                 <div class="dk-col">
                   <p class="dk-th">퍼센트포인트 <span class="dk-abbr">%p</span></p>
                   <div class="dk-td"><ul class="dk-list dk-list--cell dk-list--sign">
-                    <li><span class="blank-answer dk-w3">양수</span>일 때, (양수)% <span class="blank-answer dk-w3">증가</span>했다.</li>
-                    <li><span class="blank-answer dk-w3">음수</span>일 때, (양수)% <span class="blank-answer dk-w3">감소</span>했다.</li>
+                    <li><span class="blank-answer dk-w3">양수</span>일 때, (양수)%p <span class="blank-answer dk-w3">증가</span>했다.</li>
+                    <li><span class="blank-answer dk-w3">음수</span>일 때, (양수)%p <span class="blank-answer dk-w3">감소</span>했다.</li>
                   </ul></div>
                 </div>
               </div>`
