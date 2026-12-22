@@ -2247,3 +2247,42 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 @media (max-width:1024px){
   .slide-card--deck .dk-list--calc > li.dk-calc::before{ top:.75em; transform:none; }
 }
+
+/* ===== 06차시 덱 추가 요소 ===== */
+/* 제목 옆 빈칸(평가 절하/절상) */
+.slide-card--deck .dk-h .dk-h-tag{ margin-left:calc(var(--u) * 3); font-size:calc(var(--u) * 2.8); }
+/* 환율 상승/하락 흐름도 */
+.slide-card--deck .dk-flow{ --flow:#E03131; margin-top:calc(var(--u) * 2.4); }
+.slide-card--deck .dk-flow--down{ --flow:#2563EB; }
+.slide-card--deck .dk-flow-top{ border:calc(var(--u) * .2) solid var(--flow); border-radius:calc(var(--u) * 1.6); padding:calc(var(--u) * 1.4) calc(var(--u) * 2); text-align:center; background:#fff; }
+.slide-card--deck .dk-flow-top p{ font-size:calc(var(--u) * 2.6); font-weight:800; }
+.slide-card--deck .dk-flow-h{ color:var(--flow); font-weight:900 !important; margin-bottom:calc(var(--u) * .6) !important; }
+.slide-card--deck .dk-flow-cols{ display:grid; grid-template-columns:repeat(3, 1fr); gap:calc(var(--u) * 2); }
+.slide-card--deck .dk-flow-cols > div{ display:flex; flex-direction:column; align-items:center; }
+.slide-card--deck .dk-flow-cols i{ position:relative; display:block; width:calc(var(--u) * .5); height:calc(var(--u) * 3.4); margin:calc(var(--u) * .4) 0 calc(var(--u) * 1.8); background:var(--flow); border-radius:2px; }
+.slide-card--deck .dk-flow-cols i::after{ content:''; position:absolute; left:50%; bottom:calc(var(--u) * -1.4); transform:translateX(-50%); border-left:calc(var(--u) * 1.1) solid transparent; border-right:calc(var(--u) * 1.1) solid transparent; border-top:calc(var(--u) * 1.5) solid var(--flow); }
+.slide-card--deck .dk-flow-cols p{ font-size:calc(var(--u) * 2.5); font-weight:800; white-space:nowrap; text-align:center; }
+/* 문제 1 */
+.slide-card--deck .dk-list--q1 > li{ font-size:calc(var(--u) * 2.3); margin-bottom:calc(var(--u) * 2.3); }
+/* 긴 문제 문장 */
+.slide-card--deck .dk-prob{ margin-top:calc(var(--u) * 3.6) !important; font-weight:600; line-height:1.85; word-break:keep-all; }
+/* 원자재 종류 3칸 */
+.slide-card--deck .dk-lead{ margin-top:calc(var(--u) * 3) !important; font-weight:800; }
+.slide-card--deck .dk-kinds{ display:grid; grid-template-columns:repeat(3, 1fr); gap:calc(var(--u) * 2.4); margin-top:calc(var(--u) * 3.6); }
+.slide-card--deck .dk-kinds > div{ display:flex; flex-direction:column; align-items:center; justify-content:center; gap:calc(var(--u) * 1.6); min-height:calc(var(--u) * 16); padding:calc(var(--u) * 2); border-radius:calc(var(--u) * 1.6); background:var(--green-softer); border:1px solid #DCE5DF; }
+.slide-card--deck .dk-kinds p{ font-size:calc(var(--u) * 2.3); font-weight:800; color:var(--green); }
+.slide-card--deck .dk-kinds .blank-answer{ font-size:calc(var(--u) * 2.9); min-width:80%; text-align:center; }
+@media (max-width:640px){
+  .slide-card--deck .dk-flow-cols{ grid-template-columns:1fr; gap:calc(var(--u) * 1); }
+  .slide-card--deck .dk-flow-cols > div{ flex-direction:row; flex-wrap:wrap; justify-content:center; gap:calc(var(--u) * 1); }
+  .slide-card--deck .dk-flow-cols i:first-child{ display:none; }
+  .slide-card--deck .dk-flow-cols i{ width:auto; height:auto; background:none; margin:0; }
+  .slide-card--deck .dk-flow-cols i::after{ position:static; transform:none; display:inline-block; border:none; content:'→'; color:var(--flow); font-style:normal; font-weight:900; font-size:calc(var(--u) * 2.6); }
+  .slide-card--deck .dk-flow-top p, .slide-card--deck .dk-flow-cols p{ white-space:normal; }
+  .slide-card--deck .dk-kinds{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-h .dk-h-tag{ margin-left:calc(var(--u) * 1.4); }
+}
+.slide-card--deck .dk-h .dk-h-tag{ white-space:nowrap; }
+@media (max-width:640px){
+  .slide-card--deck .dk-h:has(.dk-h-tag){ flex-wrap:wrap; word-break:keep-all; row-gap:calc(var(--u) * 1); }
+}
