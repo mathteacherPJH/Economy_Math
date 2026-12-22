@@ -181,6 +181,9 @@
     // PPT처럼 화면 크기에 비례해 글자가 커지는 수업 슬라이드
     if (page.deck) card.classList.add('slide-card--deck');
     if (page.deck === 'next') card.classList.add('slide-card--deck-next');
+    // 슬라이드를 넘길 때만 영상처럼 부드럽게 등장 (처음 열 때는 바로 보임)
+    if (page.deck && navDir) card.dataset.enter = navDir > 0 ? 'next' : 'prev';
+    navDir = 0;
     const inner = document.createElement('div');
     inner.className = 'slide-inner';
     card.appendChild(inner);
@@ -316,6 +319,7 @@
      (이전 슬라이드는 빈칸이 모두 열린 상태로 보여준다).
   ------------------------------------------------------------- */
   let revealAllOnRender = false;
+  let navDir = 0;
 
   function currentPages() {
     if (currentUnitIndex === null) return [];
@@ -325,6 +329,7 @@
   function goPage(i, revealAll = false) {
     const pages = currentPages();
     if (i < 0 || i >= pages.length || i === currentPageIndex) return;
+    navDir = i > currentPageIndex ? 1 : -1;
     currentPageIndex = i;
     revealAllOnRender = revealAll;
     renderStage();

@@ -2080,3 +2080,37 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 }
 .slide-card--deck .slide-body table.dk-grid{ display:table; }
 .slide-card--deck .dk-qs > li{ word-break:keep-all; }
+
+/* ===== 덱 슬라이드 전환 효과 (영상처럼 부드럽게, 과하지 않게) =====
+   다음 장: 오른쪽에서 살짝 밀려 들어오며 선명해짐 / 이전 장: 왼쪽에서.
+   제목 → 소제목 → 본문 순서로 아주 짧은 간격을 두고 등장. */
+@keyframes dk-in{ from{ opacity:0; transform:translateX(var(--dk-dx, 28px)); filter:blur(6px); } to{ opacity:1; transform:none; filter:none; } }
+@keyframes dk-bar{ from{ transform:scaleY(0); } to{ transform:none; } }
+@keyframes dk-line{ from{ transform:scaleX(0); opacity:0; } to{ transform:none; opacity:1; } }
+@keyframes dk-rise{ from{ opacity:0; transform:translateY(18px); filter:blur(6px); } to{ opacity:1; transform:none; filter:none; } }
+@keyframes dk-next-in{ from{ opacity:0; letter-spacing:.5em; filter:blur(8px); } to{ opacity:1; letter-spacing:.12em; filter:none; } }
+@keyframes dk-reveal{ from{ opacity:0; transform:translateY(.25em); filter:blur(3px); } to{ opacity:1; transform:none; filter:none; } }
+
+.slide-card[data-enter="prev"]{ --dk-dx:-28px; }
+.slide-card[data-enter] .slide-body > *{ animation:dk-in .6s cubic-bezier(.22,.8,.24,1) both; }
+.slide-card[data-enter] .slide-body > .dk-h{ animation-delay:0s; }
+.slide-card[data-enter] .slide-body > .dk-sub{ animation-delay:.07s; }
+.slide-card[data-enter] .slide-body > :nth-child(n+3){ animation-delay:.16s; }
+.slide-card[data-enter] .dk-h::before{ transform-origin:bottom; animation:dk-bar .5s .1s cubic-bezier(.22,.8,.24,1) both; }
+/* 표지: 위로 떠오르며 등장, 가로선은 가운데서 양옆으로 그어짐 */
+.slide-card[data-enter] .slide-body > .dk-cover{ animation:none; }
+.slide-card[data-enter] .dk-cover > *{ animation:dk-rise .7s cubic-bezier(.22,.8,.24,1) both; }
+.slide-card[data-enter] .dk-cover > :nth-child(2){ animation-delay:.1s; }
+.slide-card[data-enter] .dk-cover > :nth-child(3){ animation-delay:.25s; }
+.slide-card[data-enter] .dk-cover-sub::before{ animation:dk-line .8s .3s cubic-bezier(.22,.8,.24,1) both; }
+/* NEXT: 글자 간격이 모이며 선명해짐 */
+.slide-card[data-enter] .slide-body > .dk-next{ animation:dk-next-in .7s cubic-bezier(.22,.8,.24,1) both; }
+/* 빈칸 열림: 톡 튀는 대신 살짝 떠오르며 선명해짐 */
+.slide-card--deck .blank-answer.is-revealed{ animation:dk-reveal .35s cubic-bezier(.22,.8,.24,1); }
+
+@media (prefers-reduced-motion: reduce){
+  .slide-card[data-enter] *, .slide-card[data-enter] *::before,
+  .slide-card--deck .blank-answer.is-revealed{ animation:none !important; }
+}
+/* 옆에서 들어오는 동안 가로 스크롤이 생기지 않도록 */
+.slide-card--deck{ overflow-x:clip; }
