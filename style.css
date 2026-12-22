@@ -2150,3 +2150,8 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 @media (min-width:1025px){
   .slide-card--deck .dk-quiz{ max-width:calc(var(--u) * 76); margin-left:auto; margin-right:auto; }
 }
+
+/* 빨간 정답·핵심어도 네이비 정답과 똑같이 굵게 */
+.slide-card--deck .blank-answer.is-revealed em,
+.slide-card--deck .blank-answer.imp.is-revealed,
+.slide-card--deck .dk-def em{ font-weight:900; }
