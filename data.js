@@ -1352,9 +1352,238 @@ const CURRICULUM = [
       {
         title: '소득세의 계산',
         slides: [
+          // ---- 08차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHSXTSqE2c/nAYW9KToO_iAcsMzOcjK1Q/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">08차시</p>
+                <p class="dk-cover-title">근로소득세의 계산</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>소득세의 종류</li>
+                <li><span>02</span>근로소득세의 계산</li>
+                <li><span>03</span>절세 전략</li>
+                <li><span>04</span>나만의 절세 전략 수립하기</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">소득세의 종류</h2>
+              <p class="dk-sub">여러 가지 소득세</p>
+              <div class="dk-brace">
+                <ul class="dk-list dk-list--calc dk-list--tight2">
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">근로소득</span> :</span><span class="dk-term-v">회사에서 받는 월급, 성과상여금 등</span></li>
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">사업소득</span> :</span><span class="dk-term-v">자영업, 프리랜서 활동 소득 등</span></li>
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">이자소득</span> :</span><span class="dk-term-v">예금 이자, 적금 이자, 채권 이자 등</span></li>
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">배당소득</span> :</span><span class="dk-term-v">주식 배당금, 펀드 배당금 등</span></li>
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">기타소득</span> :</span><span class="dk-term-v">강연료, 원고료, 상금, 복권 당첨금 등</span></li>
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">연금소득</span> :</span><span class="dk-term-v">국민연금, 퇴직연금, 개인연금 등</span></li>
+                </ul>
+                <i></i>
+                <p><span class="blank-answer">종합소득<br>과세</span></p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">소득세의 종류</h2>
+              <p class="dk-sub">여러 가지 소득세</p>
+              <div class="dk-brace dk-brace--2">
+                <ul class="dk-list dk-list--calc">
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">퇴직소득</span> :</span><span class="dk-term-v">퇴직금</span></li>
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">양도소득</span> :</span><span class="dk-term-v">부동산, 해외주식 등을 팔아 생긴 차익 등</span></li>
+                </ul>
+                <i></i>
+                <p><span class="blank-answer">분류과세</span></p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">근로소득세의 계산 과정</p>
+              <table class="dk-steps">
+                <thead><tr><th>단계</th><th>계산 과정</th><th>계산 방법</th></tr></thead>
+                <tbody><tr><th>0단계</th><td>연간 근로소득</td><td></td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">근로소득세의 계산 과정</p>
+              <table class="dk-steps">
+                <thead><tr><th>단계</th><th>계산 과정</th><th>계산 방법</th></tr></thead>
+                <tbody><tr><th>1단계</th><td>총급여액</td><td>연간 근로소득 − <span class="blank-answer dk-w6">비과세소득</span></td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <p class="dk-pay-date">2026.08.31</p>
+              <table class="dk-pay">
+                <colgroup><col class="c-k"><col><col class="c-k"><col><col class="c-k"><col></colgroup>
+                <thead><tr><th colspan="2">급여내역</th><th colspan="2">세금내역</th><th colspan="2">공제내역</th></tr></thead>
+                <tbody>
+                  <tr><th>본봉</th><td></td><th>소득세</th><td></td><th>일반기여금</th><td></td></tr>
+                  <tr><th>정근수당</th><td></td><th>지방소득세</th><td></td><th>건강보험</th><td></td></tr>
+                  <tr><th>정근수당가산금</th><td></td><th></th><td></td><th>노인장기요양보험</th><td></td></tr>
+                  <tr><th>정액급식비</th><td></td><th></th><td></td><th>교직원공제회비</th><td></td></tr>
+                  <tr><th>교직수당</th><td></td><th></th><td></td><th></th><td></td></tr>
+                  <tr><th>시간외근무수당(정액분)</th><td></td><th></th><td></td><th></th><td></td></tr>
+                  <tr><th>시간외근무수당(초과분)</th><td></td><th></th><td></td><th></th><td></td></tr>
+                  <tr><th>교원연구비(중등5년이상)</th><td></td><th></th><td></td><th></th><td></td></tr>
+                  <tr class="dk-pay-sum"><th>급여총액</th><td></td><th>세금총액</th><td></td><th>공제총액</th><td></td></tr>
+                  <tr><th>실수령액</th><td colspan="5"></td></tr>
+                </tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">근로소득세의 계산 과정</p>
+              <table class="dk-steps">
+                <thead><tr><th>단계</th><th>계산 과정</th><th>계산 방법</th></tr></thead>
+                <tbody><tr><th>2단계</th><td>근로소득금액</td><td>총급여액 − <span class="blank-answer dk-w6">근로소득공제</span></td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">근로소득세의 계산 과정</p>
+              <table class="dk-steps">
+                <thead><tr><th>단계</th><th>계산 과정</th><th>계산 방법</th></tr></thead>
+                <tbody><tr><th>3단계</th><td>과세표준</td><td>근로소득금액 − <span class="blank-answer dk-w6">(종합)소득공제</span></td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">근로소득세의 계산 과정</p>
+              <table class="dk-steps">
+                <thead><tr><th>단계</th><th>계산 과정</th><th>계산 방법</th></tr></thead>
+                <tbody><tr><th>4단계</th><td>산출세액</td><td>과세표준 X <span class="blank-answer dk-w3">세율</span> − <span class="blank-answer dk-w6">누진공제액</span></td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">근로소득세의 계산 과정</p>
+              <table class="dk-steps">
+                <thead><tr><th>단계</th><th>계산 과정</th><th>계산 방법</th></tr></thead>
+                <tbody><tr><th>5단계</th><td>결정세액</td><td>산출세액 − <span class="blank-answer dk-w6">세액공제</span></td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">근로소득세의 계산 과정</p>
+              <table class="dk-steps">
+                <thead><tr><th>단계</th><th>계산 과정</th><th>계산 방법</th></tr></thead>
+                <tbody><tr><th>6단계</th><td>지방세</td><td>결정세액 X 10%</td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">연말정산</p>
+              <ul class="dk-list dk-list--calc">
+                <li>근로소득자가 한 해 동안 납부한 세금을 실제 소득과 공제 항목을 바탕으로 다시 계산하여, 이미 납부한 세금보다 많은지 적은지 계산한 뒤 그 차액만큼 세금을 추가로 납부하거나 돌려받는 일</li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">근로소득세의 계산</h2>
+              <p class="dk-sub">연말정산</p>
+              <ul class="dk-list dk-list--calc">
+                <li>차감징수세액 = <span class="blank-answer dk-w6">결정세액</span> − <span class="blank-answer dk-w6">기납부세액</span></li>
+                <li>차감징수세액이 <span class="blank-answer dk-w3">양수</span>이면 추가로 납부해야 한다.<br>차감징수세액이 <span class="blank-answer dk-w3">음수</span>이면 돈을 돌려받는다.</li>
+              </ul>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">절세전략</h2>
+              <p class="dk-sub">소득공제와 세액공제</p>
+              <div class="dk-table dk-table--2">
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w4">소득공제</span></p>
+                  <div class="dk-td dk-def"><span>산출세액을 계산하기 전에 공제<br><em>(과세대상 ‘소득’을 빼준다)</em></span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w4">세액공제</span></p>
+                  <div class="dk-td dk-def"><span>산출세액을 계산한 후에 공제<br><em>(‘세금’을 빼준다)</em></span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">절세전략</h2>
+              <p class="dk-sub">소득공제와 세액공제</p>
+              <div class="dk-table dk-table--2 dk-table--ref">
+                <div class="dk-col"><p class="dk-th">소득공제</p><div class="dk-td"></div></div>
+                <div class="dk-col"><p class="dk-th">세액공제</p><div class="dk-td"></div></div>
+                <p class="dk-ref"><span class="blank-answer">3p 참조</span></p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">나만의 절세 전략 수립</h2>
+              <p class="dk-sub">나만의 절세 전략 수립하기 / 간이 근로소득세 계산기 사용해 보기</p>
+              <ol class="dk-qs dk-qs--long dk-qs--act">
+                <li>(1) 나만의 절세 전략을 수립해보자.</li>
+                <li>(2) 간이 근로소득세 계산기를 사용해 보자.</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           },
 
           {
@@ -1380,9 +1609,159 @@ const CURRICULUM = [
       {
         title: '예금의 원리합계',
         slides: [
+          // ---- 09차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHSXclP1EE/qmK5iezug_P5y3bgkhWTFw/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">09차시</p>
+                <p class="dk-cover-title">예금의 원리합계</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>이자와 이자율</li>
+                <li><span>02</span>예금의 원리합계</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이자와 이자율</h2>
+              <p class="dk-sub">이자 관련 용어 정리</p>
+              <ul class="dk-list dk-list--calc">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">원금</span> :</span><span class="dk-term-v">돈을 빌려주거나 맡긴 금액</span></li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">이자</span> :</span><span class="dk-term-v">돈을 빌려주거나 맡긴 대가로 지급하는 돈</span></li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">이율</span> :</span><span class="dk-term-v">원금 대비 이자의 비율 (동의어 : <span class="blank-answer dk-w4">이자율</span>)</span></li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">원리합계</span> :</span><span class="dk-term-v">원금과 이자의 합</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이자와 이자율</h2>
+              <p class="dk-sub">이자율의 종류</p>
+              <table class="dk-rates">
+                <thead><tr><th class="dk-diag"></th><th><span class="blank-answer">연이율</span></th><th><span class="blank-answer">반기이율</span></th><th><span class="blank-answer">분기이율</span></th><th><span class="blank-answer">월이율</span></th></tr></thead>
+                <tbody><tr><th>뜻</th><td>1년 단위</td><td>반기 단위</td><td>분기 단위</td><td>1개월 단위</td></tr></tbody>
+              </table>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이자와 이자율</h2>
+              <p class="dk-sub">이자율의 종류</p>
+              <p class="dk-para dk-prob dk-prob--top"><b class="dk-qtag">[문제]</b> 연이율 4%일 때, 다음을 각각 계산하시오.</p>
+              <div class="dk-qrow">
+                <p>(1) 반기 이율 : <span class="blank-answer dk-w3">2%</span></p>
+                <p>(2) 분기 이율 : <span class="blank-answer dk-w3">1%</span></p>
+                <p>(3) 월 이율 : <span class="blank-answer dk-w4">약 0.3%</span></p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">예금의 원리합계</h2>
+              <p class="dk-sub">단리와 복리</p>
+              <ul class="dk-list dk-list--calc">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">단리</span> :</span><span class="dk-term-v">원금에 대해서만 이자를 주는 방법</span></li>
+              </ul>
+              <div class="dk-chain">
+                <span class="dk-pill">100만 원</span>
+                <span class="dk-arr"><small>원금 100만원에 대한<br>5%이자 5만원</small></span>
+                <span class="dk-pill">105만 원</span>
+                <span class="dk-arr"><small>원금 100만원에 대한<br>5%이자 5만원</small></span>
+                <span class="dk-pill">110만 원</span>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">예금의 원리합계</h2>
+              <p class="dk-sub">단리와 복리</p>
+              <ul class="dk-list dk-list--calc">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">복리</span> :</span><span class="dk-term-v">원금과 이자를 합한 금액에 대해서 이자를 주는 방법</span></li>
+              </ul>
+              <div class="dk-chain">
+                <span class="dk-pill">100만 원</span>
+                <span class="dk-arr"><small>원금 100만원에 대한<br>5%이자 5만원</small></span>
+                <span class="dk-pill">105만 원</span>
+                <span class="dk-arr"><small>원금 105만원에 대한<br>5%이자 5.25만원</small></span>
+                <span class="dk-pill">110.25만 원</span>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">예금의 원리합계</h2>
+              <p class="dk-sub"><b class="dk-blue">단리 예금</b>의 원리합계</p>
+              <ul class="dk-list dk-list--calc">
+                <li><b class="dk-red">원금 <i>A</i></b>를 <b class="dk-red">연이율 <i>r</i></b>인 <b class="dk-red">단리</b>로 계산하는 <b class="dk-red">예금</b> 상품에 <b class="dk-red"><i>n</i>년</b>동안 예치할 때 <i>n</i>년 후의 원리합계</li>
+              </ul>
+              <p class="dk-formula"><i>S</i> = <span class="blank-answer dk-w6"><i>A</i>(1 + <i>rn</i>)</span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">예금의 원리합계</h2>
+              <p class="dk-sub"><b class="dk-blue">복리 예금</b>의 원리합계</p>
+              <ul class="dk-list dk-list--calc">
+                <li><b class="dk-red">원금 <i>A</i></b>를 <b class="dk-red">연이율 <i>r</i></b>인 <b class="dk-red">1년마다 복리</b>로 계산하는 <b class="dk-red">예금</b> 상품에 <b class="dk-red"><i>n</i>년</b>동안 예치할 때 <i>n</i>년 후의 원리합계</li>
+              </ul>
+              <p class="dk-formula"><i>S</i> = <span class="blank-answer dk-w6"><i>A</i>(1 + <i>r</i>)<sup><i>n</i></sup></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">예금의 원리합계</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 연 이자율이 5%일 때 다음 물음에 답하시오.</p>
+                <p>(1) 원금 50만 원을 <u>단리</u>로 계산하는 예금 상품에 3년간 예치할 때, 3년 후 받게 되는 원리합계를 구하시오.</p>
+                <p>(2) 원금 50만 원을 1년마다 <u>복리</u>로 계산하는 예금 상품에 3년간 예치할 때, 3년 후 받게 되는 원리합계를 구하시오. (단, (1.05)<sup>3</sup> = 1.16으로 계산한다.)</p>
+                <p>(3) (1)에서 계산한 값과 (2)에서 계산한 값의 차이를 계산하고, 단리와 복리 중 어느 것이 더 유리한지 작성하시오.</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">예금의 원리합계</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 연 이자율이 5%일 때 다음 물음에 답하시오.</p>
+                <p>(1) 원금 50만 원을 단리로 계산하는 예금 상품에 예치할 때, 원리합계가 100만 원 이상이 되려면 최소 몇 년 예치해야 하는가?</p>
+                <p>(2) 원금 50만 원을 1년마다 복리로 계산하는 예금 상품에 예치할 때, 원리합계가 100만 원 이상이 되려면 최소 몇 년 예치해야 하는가? (단, log1.05 = 0.02, log2 = 0.3으로 계산한다.)</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
