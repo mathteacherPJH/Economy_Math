@@ -2685,9 +2685,95 @@ const CURRICULUM = [
       {
         title: '효용함수',
         slides: [
+          // ---- 15차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로, 사진은 그림 글자로 대신) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHUpsGg8g4/NY62x0Yj7YwsfM1EvIpt9w/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">15차시</p>
+                <p class="dk-cover-title">효용함수</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-pics dk-pics--solo"><span>🍬</span></div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>효용함수</li>
+                <li><span>02</span>한계효용</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">효용함수</h2>
+              <p class="dk-sub">효용</p>
+              <ul class="dk-list dk-list--plain">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">효용</span> :</span><span class="dk-term-v">상품을 소비함으로써 느끼는 주관적인 만족감</span></li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">총효용</span> :</span><span class="dk-term-v">일정 기간 동안 일정량의 상품을 소비함으로써 얻는 효용의 총량</span></li>
+              </ul>
+              <div class="dk-survey" aria-hidden="true">
+                <p>저희 제품에 대한 경험을 어떻게 평가하시겠습니까?</p>
+                <ul><li>매우 만족함</li><li>불만족함</li><li>만족함</li><li>매우 불만족함</li><li>만족하지도<br>불만족하지도 않음</li></ul>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">효용함수</h2>
+              <p class="dk-sub">효용함수의 그래프</p>
+              <ul class="dk-list dk-list--plain dk-fn-list">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="1">효용함수</span> :</span><span class="dk-term-v">상품 소비량과 총효용의 관계를 나타내는 함수</span></li>
+              </ul>
+              <div class="dk-fn dk-fn--low">
+                <div class="dk-fn-l">
+                  <p class="dk-fn-h">● 효용함수의 그래프</p>
+                  <ul class="dk-fn-axes">
+                    <li>가로축 : <span class="blank-answer dk-w4" data-order="2">상품 소비량</span></li>
+                    <li>세로축 : <span class="blank-answer dk-w4" data-order="3">총효용</span></li>
+                  </ul>
+                </div>
+                <div class="dk-graph" aria-hidden="true">
+                  <svg viewBox="0 0 100 100"><path class="dk-axis" d="M8 92 H96 M8 92 V4"/><path class="dk-axis-head" d="M93 89.5 L97 92 L93 94.5 Z M5.5 7 L8 3 L10.5 7 Z"/></svg>
+                  <span class="blank-answer dk-glabel dk-glabel--x" data-order="4"><i>Q</i></span>
+                  <span class="blank-answer dk-glabel dk-glabel--y" data-order="5"><i>U</i></span>
+                  <span class="blank-answer dk-gcurve" data-order="6"><svg viewBox="0 0 100 100"><path d="M20 76 C30 40 40 14 52 14 C64 14 74 40 82 74"/></svg></span>
+                </div>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">한계효용</h2>
+              <p class="dk-sub">한계효용의 뜻</p>
+              <ul class="dk-list dk-list--plain dk-list--mu">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="1">한계효용</span> :</span><span class="dk-term-v">상품 소비량이 한 단위 증가할 때 총효용이 얼마만큼 증가하는지</span></li>
+                <li>상품 소비량 <i>Q</i> 일 때의 한계효용 : <span class="blank-answer dk-mu" data-order="2"><i>u</i>(<i>Q</i>) − <i>u</i>(<i>Q</i> − 1)</span></li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w6" data-order="3">한계효용 체감의 법칙</span> :</span><span class="dk-term-v">상품 소비량이 1단위 증가할수록 한계효용은 체감</span></li>
+              </ul>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
