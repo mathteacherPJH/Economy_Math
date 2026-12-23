@@ -2962,9 +2962,153 @@ const CURRICULUM = [
       {
         title: '균형가격의 변화',
         slides: [
+          // ---- 17차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로, 그래프 색은 16차시와 같게: 수요 파랑·공급 초록) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHUppRGoFI/xq9BOQVn-gge-m-LaBFxiA/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">17차시</p>
+                <p class="dk-cover-title">균형가격의 변화</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>균형가격 변화 요인</li>
+                <li><span>02</span>소득에 따른 수요곡선의 변화</li>
+                <li><span>03</span>세금에 따른 공급곡선의 변화</li>
+                <li><span>04</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">균형가격 변화 요인</h2>
+              <p class="dk-sub">수요의 변동과 공급의 변동</p>
+              <ul class="dk-list dk-list--plain">
+                <li>(1) <span class="blank-answer dk-w3">수요</span>의 변동 : 수요곡선 그래프가 평행이동</li>
+                <li>(2) <span class="blank-answer dk-w3">공급</span>의 변동 : 공급곡선 그래프가 평행이동</li>
+              </ul>
+              <div class="dk-table dk-table--2 dk-factors">
+                <div class="dk-col">
+                  <p class="dk-th">수요 변동 요인</p>
+                  <div class="dk-td dk-cost-ex"><span class="blank-answer dk-w6"><em>소비자의 소득</em></span><span class="blank-answer dk-w6">소비자의 기호</span><span class="blank-answer dk-w6">대체재 · 보완재 가격</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th">공급 변동 요인</p>
+                  <div class="dk-td dk-cost-ex"><span class="blank-answer dk-w6"><em>세금의 증감</em></span><span class="blank-answer dk-w6">생산 요소의 가격</span><span class="blank-answer dk-w6">생산 기술의 변화</span><span class="blank-answer dk-w6">공급자수 변화</span></div>
+                </div>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">소득에 따른 수요곡선의 변화</h2>
+              <p class="dk-sub">정상재와 열등재</p>
+              <ul class="dk-list dk-list--plain">
+                <li class="dk-term"><span class="dk-term-k">(1) <span class="blank-answer dk-w4">정상재</span> :</span><span class="dk-term-v">소비자의 소득이 <b class="dk-red">증가(▲)</b>할 때 수요가 <b class="dk-red">증가(▲)</b>하는 재화</span></li>
+                <li class="dk-term"><span class="dk-term-k">(2) <span class="blank-answer dk-w4">열등재</span> :</span><span class="dk-term-v">소비자의 소득이 <b class="dk-red">증가(▲)</b>할 때 수요가 <b class="dk-blue">감소(▼)</b>하는 재화</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">소득에 따른 수요곡선의 변화</h2>
+              <p class="dk-sub">정상재의 경우, 소득에 따른 수요곡선의 변화</p>
+              <div class="dk-excess dk-shift">
+                <div class="dk-sgraph dk-sdgraph" aria-hidden="true"><svg viewBox="0 0 130 103"><path class="g-ax" d="M16 88 H124 M16 88 V5"/><path class="g-head" d="M121 86 L125 88 L121 90 Z M14 8 L16 4 L18 8 Z"/><text class="g-o" x="8.0" y="96.0" text-anchor="middle">O</text><text class="g-v" x="9.0" y="9.0" text-anchor="middle">P</text><text class="g-v" x="122.0" y="97.0" text-anchor="middle">Q</text><path class="g-dash" d="M16 50.7 H62.4 V88 M16 40.0 H75.5 V88"/><line class="g-line" x1="28" y1="22" x2="100" y2="82" stroke="#2563EB"/><line class="g-line" x1="24" y1="82" x2="100" y2="20" stroke="#16A34A"/><line class="g-line" x1="54" y1="22" x2="116" y2="73.7" stroke="#2563EB" stroke-dasharray="2.4 1.6"/><circle cx="62.4" cy="50.7" r="1.2" fill="#222"/><circle cx="75.5" cy="40.0" r="1.2" fill="#222"/><text class="g-v g-vb" x="59.8" y="52.2" text-anchor="end"><tspan>E</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v g-vb" x="78.1" y="41.5" text-anchor="start"><tspan>E</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="25.0" y="23.0" text-anchor="middle">d</text><text class="g-v" x="103.0" y="21.0" text-anchor="middle">s</text><text class="g-v" x="51.0" y="23.0" text-anchor="middle"><tspan>d</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="11.0" y="50.2" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="11.0" y="43.5" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="60.4" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="77.5" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><line x1="5.0" y1="50.7" x2="5.0" y2="42.4" stroke="#E03131" stroke-width="1.1"/><polygon points="5.0,40.0 6.4,42.4 3.6,42.4" fill="#E03131"/><line x1="62.4" y1="100.5" x2="73.1" y2="100.5" stroke="#E03131" stroke-width="1.1"/><polygon points="75.5,100.5 73.1,101.9 73.1,99.1" fill="#E03131"/><line x1="47.8" y1="36.0" x2="64.8" y2="36.0" stroke="#E03131" stroke-width="1.3"/><polygon points="67.8,36.0 64.8,37.8 64.8,34.2" fill="#E03131"/><text class="g-k2 g-kb" x="57.8" y="32.0" text-anchor="middle">소득 증가</text></svg></div>
+                <div class="dk-flow2">
+                  <p>수요곡선이 <span class="blank-answer dk-w3">오른쪽</span>으로 이동</p>
+                  <p class="dk-flow2-ar dk-flow2-ar--big">⬇</p>
+                  <p>균형가격 <span class="blank-answer dk-w3">상승</span></p>
+                  <p>균형거래량 <span class="blank-answer dk-w3">증가</span></p>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">소득에 따른 수요곡선의 변화</h2>
+              <p class="dk-sub">정상재의 경우, 소득에 따른 수요곡선의 변화</p>
+              <div class="dk-excess dk-shift">
+                <div class="dk-sgraph dk-sdgraph" aria-hidden="true"><svg viewBox="0 0 130 103"><path class="g-ax" d="M16 88 H124 M16 88 V5"/><path class="g-head" d="M121 86 L125 88 L121 90 Z M14 8 L16 4 L18 8 Z"/><text class="g-o" x="8.0" y="96.0" text-anchor="middle">O</text><text class="g-v" x="9.0" y="9.0" text-anchor="middle">P</text><text class="g-v" x="122.0" y="97.0" text-anchor="middle">Q</text><path class="g-dash" d="M16 50.7 H62.4 V88 M16 61.4 H49.3 V88"/><line class="g-line" x1="28" y1="22" x2="100" y2="82" stroke="#2563EB"/><line class="g-line" x1="24" y1="82" x2="100" y2="20" stroke="#16A34A"/><line class="g-line" x1="21" y1="37.8" x2="74" y2="82" stroke="#2563EB" stroke-dasharray="2.4 1.6"/><circle cx="62.4" cy="50.7" r="1.2" fill="#222"/><circle cx="49.3" cy="61.4" r="1.2" fill="#222"/><text class="g-v g-vb" x="65.0" y="52.2" text-anchor="start"><tspan>E</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v g-vb" x="46.7" y="62.9" text-anchor="end"><tspan>E</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><text class="g-v" x="25.0" y="23.0" text-anchor="middle">d</text><text class="g-v" x="103.0" y="21.0" text-anchor="middle">s</text><text class="g-v" x="18.0" y="38.8" text-anchor="middle"><tspan>d</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><text class="g-v" x="11.0" y="54.2" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="11.0" y="60.9" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><text class="g-v" x="64.4" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="47.3" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><line x1="5.0" y1="50.7" x2="5.0" y2="59.0" stroke="#2563EB" stroke-width="1.1"/><polygon points="5.0,61.4 3.6,59.0 6.4,59.0" fill="#2563EB"/><line x1="62.4" y1="100.5" x2="51.7" y2="100.5" stroke="#2563EB" stroke-width="1.1"/><polygon points="49.3,100.5 51.7,99.1 51.7,101.9" fill="#2563EB"/><line x1="41.8" y1="36.0" x2="24.8" y2="36.0" stroke="#2563EB" stroke-width="1.3"/><polygon points="21.8,36.0 24.8,34.2 24.8,37.8" fill="#2563EB"/><text class="g-k2 g-kb" x="31.8" y="32.0" text-anchor="middle">소득 감소</text></svg></div>
+                <div class="dk-flow2">
+                  <p>수요곡선이 <span class="blank-answer dk-w3">왼쪽</span>으로 이동</p>
+                  <p class="dk-flow2-ar dk-flow2-ar--big">⬇</p>
+                  <p>균형가격 <span class="blank-answer dk-w3">하락</span></p>
+                  <p>균형거래량 <span class="blank-answer dk-w3">감소</span></p>
+                </div>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">세금에 따른 공급곡선의 변화</h2>
+              <p class="dk-sub">세금에 따른 공급곡선의 변화</p>
+              <div class="dk-excess dk-shift">
+                <div class="dk-sgraph dk-sdgraph" aria-hidden="true"><svg viewBox="0 0 130 103"><path class="g-ax" d="M16 88 H124 M16 88 V5"/><path class="g-head" d="M121 86 L125 88 L121 90 Z M14 8 L16 4 L18 8 Z"/><text class="g-o" x="8.0" y="96.0" text-anchor="middle">O</text><text class="g-v" x="9.0" y="9.0" text-anchor="middle">P</text><text class="g-v" x="122.0" y="97.0" text-anchor="middle">Q</text><path class="g-dash" d="M16 50.7 H62.4 V88 M16 39.9 H49.5 V88"/><line class="g-line" x1="28" y1="22" x2="100" y2="82" stroke="#2563EB"/><line class="g-line" x1="24" y1="82" x2="100" y2="20" stroke="#16A34A"/><line class="g-line" x1="21" y1="63.2" x2="74" y2="20" stroke="#16A34A" stroke-dasharray="2.4 1.6"/><circle cx="62.4" cy="50.7" r="1.2" fill="#222"/><circle cx="49.5" cy="39.9" r="1.2" fill="#222"/><text class="g-v g-vb" x="65.0" y="52.2" text-anchor="start"><tspan>E</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v g-vb" x="46.9" y="41.4" text-anchor="end"><tspan>E</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="25.0" y="23.0" text-anchor="middle">d</text><text class="g-v" x="103.0" y="21.0" text-anchor="middle">s</text><text class="g-v" x="77.0" y="21.0" text-anchor="middle"><tspan>s</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="11.0" y="50.2" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="11.0" y="43.4" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="64.4" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="47.5" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><line x1="5.0" y1="50.7" x2="5.0" y2="42.3" stroke="#E03131" stroke-width="1.1"/><polygon points="5.0,39.9 6.4,42.3 3.6,42.3" fill="#E03131"/><line x1="62.4" y1="100.5" x2="51.9" y2="100.5" stroke="#2563EB" stroke-width="1.1"/><polygon points="49.5,100.5 51.9,99.1 51.9,101.9" fill="#2563EB"/><line x1="79.8" y1="34.0" x2="62.8" y2="34.0" stroke="#2563EB" stroke-width="1.3"/><polygon points="59.8,34.0 62.8,32.2 62.8,35.8" fill="#2563EB"/><text class="g-k2 g-kb" x="69.8" y="30.0" text-anchor="middle">세금 증가</text></svg></div>
+                <div class="dk-flow2">
+                  <p>공급곡선이 <span class="blank-answer dk-w3">왼쪽</span>으로 이동</p>
+                  <p class="dk-flow2-ar dk-flow2-ar--big">⬇</p>
+                  <p>균형가격 <span class="blank-answer dk-w3">상승</span></p>
+                  <p>균형거래량 <span class="blank-answer dk-w3">감소</span></p>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">세금에 따른 공급곡선의 변화</h2>
+              <p class="dk-sub">세금에 따른 공급곡선의 변화</p>
+              <div class="dk-excess dk-shift">
+                <div class="dk-sgraph dk-sdgraph" aria-hidden="true"><svg viewBox="0 0 130 103"><path class="g-ax" d="M16 88 H124 M16 88 V5"/><path class="g-head" d="M121 86 L125 88 L121 90 Z M14 8 L16 4 L18 8 Z"/><text class="g-o" x="8.0" y="96.0" text-anchor="middle">O</text><text class="g-v" x="9.0" y="9.0" text-anchor="middle">P</text><text class="g-v" x="122.0" y="97.0" text-anchor="middle">Q</text><path class="g-dash" d="M16 50.7 H62.4 V88 M16 61.4 H75.3 V88"/><line class="g-line" x1="28" y1="22" x2="100" y2="82" stroke="#2563EB"/><line class="g-line" x1="24" y1="82" x2="100" y2="20" stroke="#16A34A"/><line class="g-line" x1="50" y1="82" x2="116" y2="28.2" stroke="#16A34A" stroke-dasharray="2.4 1.6"/><circle cx="62.4" cy="50.7" r="1.2" fill="#222"/><circle cx="75.3" cy="61.4" r="1.2" fill="#222"/><text class="g-v g-vb" x="59.8" y="52.2" text-anchor="end"><tspan>E</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v g-vb" x="77.9" y="62.9" text-anchor="start"><tspan>E</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><text class="g-v" x="25.0" y="23.0" text-anchor="middle">d</text><text class="g-v" x="103.0" y="21.0" text-anchor="middle">s</text><text class="g-v" x="119.0" y="29.2" text-anchor="middle"><tspan>s</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><text class="g-v" x="11.0" y="54.2" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="11.0" y="60.9" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><text class="g-v" x="60.4" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="77.3" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><line x1="5.0" y1="50.7" x2="5.0" y2="59.0" stroke="#2563EB" stroke-width="1.1"/><polygon points="5.0,61.4 3.6,59.0 6.4,59.0" fill="#2563EB"/><line x1="62.4" y1="100.5" x2="72.9" y2="100.5" stroke="#E03131" stroke-width="1.1"/><polygon points="75.3,100.5 72.9,101.9 72.9,99.1" fill="#E03131"/><line x1="85.8" y1="34.0" x2="102.9" y2="34.0" stroke="#E03131" stroke-width="1.3"/><polygon points="105.9,34.0 102.9,35.8 102.9,32.2" fill="#E03131"/><text class="g-k2 g-kb" x="95.9" y="30.0" text-anchor="middle">세금 감소</text></svg></div>
+                <div class="dk-flow2">
+                  <p>공급곡선이 <span class="blank-answer dk-w3">오른쪽</span>으로 이동</p>
+                  <p class="dk-flow2-ar dk-flow2-ar--big">⬇</p>
+                  <p>균형가격 <span class="blank-answer dk-w3">하락</span></p>
+                  <p>균형거래량 <span class="blank-answer dk-w3">증가</span></p>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">수요곡선, 공급곡선의 변화</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset dk-probset--sm dk-probset--17">
+                <p><b class="dk-qtag">[문제]</b> 어느 시장에 판매되는 친환경 텀블러 한 개의 가격 <i>P</i>원에 대한 수요함수와 공급함수가 각각</p>
+                <p class="dk-pformula"><i>d</i><sub>1</sub>(<i>P</i>) = −<span class="dk-mfrac"><span>1</span><span>30</span></span><i>P</i> + 1,000,&nbsp;&nbsp; <i>s</i><sub>1</sub>(<i>P</i>) = <span class="dk-mfrac"><span>1</span><span>60</span></span><i>P</i> + 400</p>
+                <p class="dk-plain">이라고 한다. 이때 다음 물음에 답하시오.</p>
+                <p class="dk-plain">(1) 균형가격과 균형거래량을 각각 구하시오.</p>
+                <p class="dk-plain">(2) 수요함수가 <i>d</i><sub>2</sub>(<i>P</i>) = −<span class="dk-mfrac"><span>1</span><span>30</span></span><i>P</i> + 1,150이 되었을 때, 다음 물음에 답하시오. (단, 공급함수는 <i>s</i><sub>1</sub>(<i>P</i>)로 일정하다.)</p>
+                <p class="dk-plain dk-blist"><span>● 수요곡선의 이동 :</span><span>● 균형가격 :</span><span>● 균형거래량 :</span></p>
+                <p class="dk-plain">(3) 공급함수가 <i>s</i><sub>2</sub>(<i>P</i>) = <span class="dk-mfrac"><span>1</span><span>60</span></span><i>P</i> + 550이 되었을 때, 다음 물음에 답하시오. (단, 수요함수는 <i>d</i><sub>1</sub>(<i>P</i>)로 일정하다.)</p>
+                <p class="dk-plain dk-blist"><span>● 공급곡선의 이동 :</span><span>● 균형가격 :</span><span>● 균형거래량 :</span></p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },

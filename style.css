@@ -2764,3 +2764,27 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 @media (max-width:640px){
   .slide-card--deck .dk-flow2 p{ white-space:nowrap; font-size:calc(var(--u) * 2.4); }
 }
+
+/* ===== 17차시: 균형가격의 변화 ===== */
+.slide-card--deck .dk-factors{ margin-top:calc(var(--u) * 1); }
+.slide-card--deck .dk-factors .dk-cost-ex{ border-top:none; flex-wrap:wrap; justify-content:center; font-size:calc(var(--u) * 2.4); gap:calc(var(--u) * 1) calc(var(--u) * 1.6); padding:calc(var(--u) * 2) calc(var(--u) * 1.4); }
+.slide-card--deck .dk-factors .dk-td{ min-height:0; }
+.slide-card--deck .dk-shift{ grid-template-columns:calc(var(--u) * 44) minmax(0, 1fr); }
+.slide-card--deck .dk-flow2 .dk-flow2-ar--big{ font-size:calc(var(--u) * 4); margin:calc(var(--u) * 1) 0 !important; }
+.slide-card--deck .dk-shift .dk-flow2 p{ font-size:calc(var(--u) * 2.7); margin-bottom:calc(var(--u) * .6); }
+.slide-card--deck .dk-probset--17 p{ font-size:calc(var(--u) * 1.95); margin-bottom:calc(var(--u) * 1) !important; }
+.slide-card--deck .dk-probset p.dk-blist{ display:flex; gap:calc(var(--u) * 1); padding-left:1.5em; }
+.slide-card--deck .dk-blist span{ flex:1; }
+.slide-card--deck .dk-probset sub{ font-size:.65em; }
+@media (max-width:1024px){
+  .slide-card--deck .dk-shift{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-shift .dk-sgraph{ width:calc(var(--u) * 40); margin:0 auto; }
+  .slide-card--deck .slide-inner:has(.dk-probset--17){ overflow-y:auto; }
+  .slide-card--deck .slide-body:has(.dk-probset--17){ padding-bottom:calc(var(--u) * 12); }
+}
+@media (max-width:640px){
+  .slide-card--deck .dk-probset p.dk-blist{ flex-direction:column; gap:0; }
+}
+.dk-sgraph .g-vb{ paint-order:stroke; stroke:#fff; stroke-width:1.2px; }
+.slide-card--deck .dk-probset--17 p{ font-size:calc(var(--u) * 1.85); line-height:1.55; margin-bottom:calc(var(--u) * .7) !important; }
+.slide-card--deck .dk-probset--17 .dk-pformula{ font-size:calc(var(--u) * 2.3) !important; }
