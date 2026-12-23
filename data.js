@@ -2263,10 +2263,174 @@ const CURRICULUM = [
       {
         title: '생산함수와 비용함수',
         slides: [
+          // ---- 13차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHUfMUWI3o/BSUp-yp3m58_MyfCYhm4QA/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">13차시</p>
+                <p class="dk-cover-title">생산함수와 비용함수</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
           },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>생산함수</li>
+                <li><span>02</span>비용함수</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">생산함수</h2>
+              <p class="dk-sub">생산의 3요소</p>
+              <ul class="dk-list dk-list--plain">
+                <li class="dk-term"><span class="dk-term-k">(1) <span class="blank-answer dk-w4">생산요소</span> :</span><span class="dk-term-v">제품의 생산 과정에서 투입되는 경제 자원</span></li>
+              </ul>
+              <div class="dk-table dk-table--3 dk-table--fac">
+                <div class="dk-col"><p class="dk-th"><span class="blank-answer dk-w3">노동</span></p><div class="dk-td dk-def"><span>상품을 만들기 위해<br>투입되는 인간의 노력</span></div></div>
+                <div class="dk-col"><p class="dk-th"><span class="blank-answer dk-w3">자본</span></p><div class="dk-td dk-def"><span>기계, 공장, 건물 같은<br>물적 자산과 자금</span></div></div>
+                <div class="dk-col"><p class="dk-th"><span class="blank-answer dk-w3">토지</span></p><div class="dk-td dk-def"><span>토지, 지하자원, 산림 등<br>자연에서 얻어지는 자원</span></div></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">생산함수</h2>
+              <p class="dk-sub">생산함수</p>
+              <div class="dk-fn">
+                <div class="dk-fn-l">
+                  <ul class="dk-list dk-list--plain">
+                    <li class="dk-term"><span class="dk-term-k">(2) <span class="dk-anchor"><span class="blank-answer dk-w4" data-order="1">생산함수</span><span class="blank-answer dk-anno dk-anno--up" data-order="2">‘노동’만 생각함</span></span> :</span><span class="dk-term-v"><b class="dk-red">생산요소</b>와 생산량의 관계를 나타내는 함수</span></li>
+                  </ul>
+                  <p class="dk-fn-h">● 생산함수의 그래프</p>
+                  <ul class="dk-fn-axes">
+                    <li>가로축 : <span class="blank-answer dk-w4" data-order="3">노동량(<i>L</i>)</span></li>
+                    <li>세로축 : <span class="blank-answer dk-w4" data-order="4">생산량(<i>Q</i>)</span></li>
+                  </ul>
+                </div>
+                <div class="dk-graph" aria-hidden="true">
+                  <svg viewBox="0 0 100 100"><path class="dk-axis" d="M8 92 H96 M8 92 V4"/><path class="dk-axis-head" d="M93 89.5 L97 92 L93 94.5 Z M5.5 7 L8 3 L10.5 7 Z"/></svg>
+                  <span class="blank-answer dk-glabel dk-glabel--x" data-order="5"><i>L</i></span>
+                  <span class="blank-answer dk-glabel dk-glabel--y" data-order="6"><i>Q</i></span>
+                  <span class="blank-answer dk-gcurve" data-order="7"><svg viewBox="0 0 100 100"><path d="M10 88 C12 40 40 12 96 10"/></svg></span>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">생산함수</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 어느 반도체 기업의 일주일 동안 웨이퍼 생산량 <i>Q</i>(장)은 투입 노동량 <i>L</i>에 대하여 <span class="dk-nw"><i>Q</i> = 2<i>L</i> + 6</span>인 관계에 있다고 한다. 일주일 동안 투입된 노동량이 4일 때, 일주일 동안 웨이퍼 생산량을 구하시오.</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">생산함수</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 어느 방위 산업체가 생산하는 장갑차의 한 달 생산량 <i>Q</i>(대)는 투입 노동량 <i>L</i>(일)에 대하여 <span class="dk-nw"><i>Q</i> = 3<span class="dk-sqrt">√<span>2<i>L</i></span></span></span>인 관계에 있다고 한다. 장갑차 12대를 생산하려면 며칠(일)이 걸리는지 구하시오.</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">비용함수</h2>
+              <p class="dk-sub">비용 요소</p>
+              <ul class="dk-list dk-list--plain">
+                <li class="dk-term"><span class="dk-term-k">(1) <span class="blank-answer dk-w4" data-order="1">비용요소</span> :</span><span class="dk-term-v">생산의 과정에서 드는 비용</span></li>
+              </ul>
+              <div class="dk-table dk-table--2 dk-costs">
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w3" data-order="2">고정</span> 비용</p>
+                  <div class="dk-td dk-def"><span><em>생산량에 관계없이</em><br>고정적으로 투입되는 비용</span></div>
+                  <div class="dk-td dk-cost-ex"><span class="blank-answer dk-w3" data-order="4">임대료</span><span class="blank-answer dk-w3" data-order="5">렌탈비</span><span class="blank-answer dk-w4" data-order="6">대출상환</span></div>
+                </div>
+                <div class="dk-col">
+                  <p class="dk-th"><span class="blank-answer dk-w3" data-order="3">가변</span> 비용</p>
+                  <div class="dk-td dk-def"><span><em>생산량에 따라</em> 변하는 비용</span></div>
+                  <div class="dk-td dk-cost-ex"><span class="blank-answer dk-w3" data-order="7"><em>인건비</em></span><span class="blank-answer dk-w4" data-order="8">결제 수수료</span><span class="blank-answer dk-w3" data-order="9">로열티</span></div>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">비용함수</h2>
+              <p class="dk-sub">비용함수</p>
+              <div class="dk-fn">
+                <div class="dk-fn-l">
+                  <ul class="dk-list dk-list--plain dk-fn-list">
+                    <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="1">총비용</span> :</span><span class="dk-term-v"><span class="blank-answer dk-w4" data-order="2">고정 비용</span> + <span class="dk-anchor"><span class="blank-answer dk-w4" data-order="3">가변 비용</span><span class="blank-answer dk-anno dk-anno--up" data-order="4">‘인건비’만 생각함</span></span></span></li>
+                    <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="5">비용함수</span> :</span><span class="dk-term-v">생산량과 총비용의 관계 함수</span></li>
+                  </ul>
+                  <p class="dk-fn-h">● 비용함수의 그래프</p>
+                  <ul class="dk-fn-axes">
+                    <li>가로축 : <span class="blank-answer dk-w4" data-order="6">생산량(<i>Q</i>)</span></li>
+                    <li>세로축 : <span class="blank-answer dk-w4" data-order="7">총비용(<i>C</i>)</span></li>
+                  </ul>
+                </div>
+                <div class="dk-graph" aria-hidden="true">
+                  <svg viewBox="0 0 100 100"><path class="dk-axis" d="M8 92 H96 M8 92 V4"/><path class="dk-axis-head" d="M93 89.5 L97 92 L93 94.5 Z M5.5 7 L8 3 L10.5 7 Z"/></svg>
+                  <span class="blank-answer dk-glabel dk-glabel--x" data-order="8"><i>Q</i></span>
+                  <span class="blank-answer dk-glabel dk-glabel--y" data-order="9"><i>C</i></span>
+                  <span class="blank-answer dk-gcurve" data-order="10"><svg viewBox="0 0 100 100"><path d="M14 84 L92 12"/></svg></span>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">비용함수</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 다음은 ○○구에서 프렌차이즈 카페를 운영하고 있는 A씨의 한 달 동안 비용을 정리한 내역이다.</p>
+              </div>
+              <table class="dk-ptable dk-ptable--cost">
+                <thead><tr><th>매장 임대료</th><th>인건비<br>(알바 1명)</th><th>프렌차이즈<br>로열티</th><th>원두·우유 등<br>재료비</th><th>일회용 컵 등<br>소모품비</th><th>카드 결제<br>수수료</th><th>포스기<br>렌탈비</th></tr></thead>
+                <tbody><tr><td>250</td><td>150</td><td>300</td><td>440</td><td>80</td><td>80</td><td>20</td></tr></tbody>
+              </table>
+              <p class="dk-probnote">고정 비용과 가변 비용을 각각 분류하시오. (단, 세금은 고려하지 않는다.)</p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">비용함수</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 카페를 운영하는 Y씨는 아메리카노 생산량 <i>Q</i>(잔)에 대한 비용함수가</p>
+                <p class="dk-pformula"><i>c</i>(<i>Q</i>) = 100 + 600<i>Q</i> (원)</p>
+                <p class="dk-plain">이라고 한다. 이때 다음 물음에 답하시오.</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
+          },
+
 
           {
             type: 'video',
@@ -2279,10 +2443,236 @@ const CURRICULUM = [
       {
         title: '수요함수와 공급함수',
         slides: [
+          // ---- 14차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로, 사진은 그림 글자로 대신) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHUppKmlTA/R_A_8fyP0yRcvNpuO_9Zaw/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">14차시</p>
+                <p class="dk-cover-title">수요함수와 공급함수</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
           },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-foods"><div class="dk-food"><p class="dk-food-n">냉면</p><p class="dk-food-i">🍜</p><p class="dk-food-p">12,692원</p></div><div class="dk-food"><p class="dk-food-n">비빔밥</p><p class="dk-food-i">🍲</p><p class="dk-food-p">11,769원</p></div><div class="dk-food"><p class="dk-food-n">김치찌개 백반</p><p class="dk-food-i">🥘</p><p class="dk-food-p">8,654원</p></div><div class="dk-food"><p class="dk-food-n">삼겹살</p><p class="dk-food-i">🥓</p><p class="dk-food-p">21,321원</p></div><div class="dk-food"><p class="dk-food-n">자장면</p><p class="dk-food-i">🍝</p><p class="dk-food-p">7,654원</p></div><div class="dk-food"><p class="dk-food-n">삼계탕</p><p class="dk-food-i">🍗</p><p class="dk-food-p">18,192원</p></div><div class="dk-food"><p class="dk-food-n">칼국수</p><p class="dk-food-i">🍜</p><p class="dk-food-p">10,038원</p></div><div class="dk-food"><p class="dk-food-n">김밥</p><p class="dk-food-i">🍙</p><p class="dk-food-p">3,869원</p></div></div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-pics dk-pics--solo"><span>🥬</span></div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-pics dk-pics--solo"><span>🏨</span></div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-news">
+                <p class="dk-news-t">역대 서울 아파트값 연속 상승 기록</p>
+                <p class="dk-news-src">자료: 한국부동산원</p>
+                <p class="dk-news-row">• 2025년 2월 첫째주 ~ 2026년 9월 첫째주 <span>83주 연속</span> <b>누적 상승률 17%</b></p>
+                <p class="dk-news-hl">→ 설·추석 기간 합산 시 86주 연속</p>
+                <p class="dk-news-row">• 2020년 6월 둘째주 ~ 2022년 1월 셋째주 <span>85주 연속</span> <b>누적 상승률 7.7%</b></p>
+                <p class="dk-news-cap">특히 이 시기 동안 누적 상승률은 17%에 달해<br>지난 2020년부터 2022년까지의 상승률 7.7%를 크게 웃돌았습니다.</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>수요함수</li>
+                <li><span>02</span>공급함수</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">수요함수</h2>
+              <p class="dk-sub">수요함수와 수요곡선</p>
+                            <ul class="dk-list dk-list--plain dk-fn-list">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="1">수요함수</span> :</span><span class="dk-term-v">상품의 가격과 일정 기간의 수요량 사이의 관계를 나타내는 함수</span></li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="2">수요곡선</span> :</span><span class="dk-term-v">수요함수를 그래프로 나타낸 것</span></li>
+              </ul>
+<div class="dk-fn dk-fn--low">
+                <div class="dk-fn-l">
+                  <ul class="dk-fn-axes">
+                    <li>가로축 : <span class="blank-answer dk-w4" data-order="3">수요량</span></li>
+                    <li>세로축 : <span class="blank-answer dk-w4" data-order="4">가격</span></li>
+                  </ul>
+                </div>
+                <div class="dk-graph" aria-hidden="true">
+                  <svg viewBox="0 0 100 100"><path class="dk-axis" d="M8 92 H96 M8 92 V4"/><path class="dk-axis-head" d="M93 89.5 L97 92 L93 94.5 Z M5.5 7 L8 3 L10.5 7 Z"/></svg>
+                  <span class="blank-answer dk-glabel dk-glabel--x" data-order="5"><i>Q</i></span>
+                  <span class="blank-answer dk-glabel dk-glabel--y" data-order="6"><i>P</i></span>
+                  <span class="blank-answer dk-gcurve" data-order="7"><svg viewBox="0 0 100 100"><path d="M20 12 L96 80"/></svg></span>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">수요함수</h2>
+              <p class="dk-sub"><span class="dk-red">수요량</span>의 변동</p>
+                            <ul class="dk-list dk-list--plain dk-fn-list">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w6">수요량의 변동</span> :</span><span class="dk-term-v"><b class="dk-red">제품 가격</b>의 변동에 따라 수요량이 변하는 것</span></li>
+              </ul>
+<div class="dk-fn dk-fn--chg">
+                <div class="dk-fn-l">
+                  <p class="dk-fn-h">● 특징</p>
+                  <ul class="dk-fn-axes">
+                    <li><span class="blank-answer dk-w6">제품 가격 하락</span> → 수요량 <b class="dk-red">증가 ▲</b></li>
+                    <li><span class="blank-answer dk-w6">제품 가격 상승</span> → 수요량 <b class="dk-blue">감소 ▼</b></li>
+                    <li>그래프 위에서 점의 위치 변화</li>
+                  </ul>
+                </div>
+                <div class="dk-sgraph" aria-hidden="true"><svg viewBox="0 0 120 100"><path class="g-ax" d="M14 88 H114 M14 88 V5"/><path class="g-head" d="M111 86 L115 88 L111 90 Z M12 8 L14 4 L16 8 Z"/><text class="g-v" x="5" y="8">P</text><text class="g-v" x="112" y="98">Q</text><text class="g-o" x="7" y="96">O</text><line class="g-line" x1="28" y1="22" x2="80" y2="80"/><path class="g-dash" d="M14 30.7 H35.8 M35.8 30.7 V88"/><path class="g-dash" d="M14 48.1 H51.4 M51.4 48.1 V88"/><path class="g-dash" d="M14 65.5 H67 M67 65.5 V88"/><circle cx="35.8" cy="30.7" r="1.3" fill="#2563EB"/><circle cx="51.4" cy="48.1" r="1.3" fill="#222"/><circle cx="67" cy="65.5" r="1.3" fill="#E03131"/><text class="g-v" x="3" y="32"><tspan>P</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="3" y="50"><tspan>P</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="3" y="67"><tspan>P</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><text class="g-v" x="33" y="97"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="49" y="97"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="64.5" y="97"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><text class="g-k" x="30" y="15" fill="#222" text-anchor="start"><tspan x="30" dy="0">수요곡선</tspan></text><line x1="52" y1="40" x2="44.5" y2="31.6" stroke="#2563EB" stroke-width=".7"/><polygon points="43.0,30.0 45.3,30.9 43.7,32.4" fill="#2563EB"/><text class="g-k" x="54" y="31" fill="#2563EB" text-anchor="start"><tspan x="54" dy="0">수요량</tspan><tspan x="54" dy="5">감소</tspan></text><line x1="58" y1="50" x2="64.6" y2="58.3" stroke="#E03131" stroke-width=".7"/><polygon points="66.0,60.0 63.8,59.0 65.5,57.6" fill="#E03131"/><text class="g-k" x="70" y="52" fill="#E03131" text-anchor="start"><tspan x="70" dy="0">수요량</tspan><tspan x="70" dy="5">증가</tspan></text></svg></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">수요함수</h2>
+              <p class="dk-sub"><span class="dk-red">수요</span>의 변동</p>
+                            <ul class="dk-list dk-list--plain dk-fn-list">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w6">수요의 변동</span> :</span><span class="dk-term-v"><b class="dk-red">제품 가격 외의 요인</b>에 따라 <b class="dk-red">모든 가격에서 수요량이 변하는 것</b></span></li>
+              </ul>
+<div class="dk-fn dk-fn--chg">
+                <div class="dk-fn-l">
+                  <p class="dk-fn-h">● 특징</p>
+                  <ul class="dk-fn-axes">
+                    <li><span class="blank-answer dk-w6">대체재 가격 상승</span> → 수요 <b class="dk-red">증가 ▲</b></li>
+                    <li><span class="blank-answer dk-w6">보완재 가격 하락</span> → 수요 <b class="dk-red">증가 ▲</b></li>
+                    <li><span class="blank-answer dk-w6">대체재 가격 하락</span> → 수요 <b class="dk-blue">감소 ▼</b></li>
+                    <li><span class="blank-answer dk-w6">보완재 가격 상승</span> → 수요 <b class="dk-blue">감소 ▼</b></li>
+                    <li>그래프 자체가 평행이동</li>
+                  </ul>
+                </div>
+                <div class="dk-sgraph" aria-hidden="true"><svg viewBox="0 0 120 100"><path class="g-ax" d="M14 88 H114 M14 88 V5"/><path class="g-head" d="M111 86 L115 88 L111 90 Z M12 8 L14 4 L16 8 Z"/><text class="g-v" x="5" y="8">P</text><text class="g-v" x="112" y="98">Q</text><text class="g-o" x="7" y="96">O</text><line class="g-line" x1="22" y1="18" x2="62" y2="85" stroke="#2563EB"/><line class="g-line" x1="38" y1="18" x2="78" y2="85"/><line class="g-line" x1="54" y1="18" x2="94" y2="85" stroke="#16A34A"/><path class="g-dash" d="M14 55 H76 M44.1 55 V88 M60.1 55 V88 M76.1 55 V88"/><text class="g-v" x="3" y="57"><tspan>P</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="41.5" y="97"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="57.5" y="97"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="73.5" y="97"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><text class="g-k" x="38" y="9" fill="#222" text-anchor="middle"><tspan x="38" dy="0">수요</tspan><tspan x="38" dy="5">곡선</tspan></text><line x1="59" y1="50" x2="48.2" y2="50.0" stroke="#2563EB" stroke-width=".7"/><polygon points="46.0,50.0 48.2,48.9 48.2,51.1" fill="#2563EB"/><text class="g-k" x="47" y="37" fill="#2563EB" text-anchor="start"><tspan x="47" dy="0">수요</tspan><tspan x="47" dy="5">감소</tspan></text><line x1="61" y1="50" x2="71.8" y2="50.0" stroke="#16A34A" stroke-width=".7"/><polygon points="74.0,50.0 71.8,51.1 71.8,48.9" fill="#16A34A"/><text class="g-k" x="63" y="37" fill="#16A34A" text-anchor="start"><tspan x="63" dy="0">수요</tspan><tspan x="63" dy="5">증가</tspan></text></svg></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">수요함수</h2>
+              <p class="dk-sub">수요 vs 수요량 비교하기</p>
+              <p class="dk-oxq">다음 중 옳은 문장을 O, 틀린 문장은 X 표시하시오.</p>
+              <ul class="dk-list dk-list--plain dk-list--oxn">
+                <li>1. 가격이 상승하면 수요량이 감소한다. <span class="blank-answer dk-ox">O</span></li>
+                <li>2. 가격이 상승하면 수요가 감소한다. <span class="blank-answer dk-ox">X</span></li>
+                <li>3. 수요량이 증가하면 가격이 상승한다. <span class="blank-answer dk-ox">X</span></li>
+                <li>4. 수요가 증가하면 가격이 상승한다. <span class="blank-answer dk-ox">O</span></li>
+              </ul>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">공급함수</h2>
+              <p class="dk-sub">공급함수와 공급곡선</p>
+                            <ul class="dk-list dk-list--plain dk-fn-list">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="1">공급함수</span> :</span><span class="dk-term-v">상품의 가격과 일정 기간의 공급량 사이의 관계를 나타내는 함수</span></li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="2">공급곡선</span> :</span><span class="dk-term-v">공급함수를 그래프로 나타낸 것</span></li>
+              </ul>
+<div class="dk-fn dk-fn--low">
+                <div class="dk-fn-l">
+                  <ul class="dk-fn-axes">
+                    <li>가로축 : <span class="blank-answer dk-w4" data-order="3">공급량</span></li>
+                    <li>세로축 : <span class="blank-answer dk-w4" data-order="4">가격</span></li>
+                  </ul>
+                </div>
+                <div class="dk-graph" aria-hidden="true">
+                  <svg viewBox="0 0 100 100"><path class="dk-axis" d="M8 92 H96 M8 92 V4"/><path class="dk-axis-head" d="M93 89.5 L97 92 L93 94.5 Z M5.5 7 L8 3 L10.5 7 Z"/></svg>
+                  <span class="blank-answer dk-glabel dk-glabel--x" data-order="5"><i>Q</i></span>
+                  <span class="blank-answer dk-glabel dk-glabel--y" data-order="6"><i>P</i></span>
+                  <span class="blank-answer dk-gcurve" data-order="7"><svg viewBox="0 0 100 100"><path d="M20 82 L96 14"/></svg></span>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">공급함수</h2>
+              <p class="dk-sub"><span class="dk-red">공급량</span>의 변동</p>
+                            <ul class="dk-list dk-list--plain dk-fn-list">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w6">공급량의 변동</span> :</span><span class="dk-term-v"><b class="dk-red">제품 가격</b>의 변동에 따라 공급량이 변하는 것</span></li>
+              </ul>
+<div class="dk-fn dk-fn--chg">
+                <div class="dk-fn-l">
+                  <p class="dk-fn-h">● 특징</p>
+                  <ul class="dk-fn-axes">
+                    <li><span class="blank-answer dk-w6">제품 가격 상승</span> → 공급량 <b class="dk-red">증가 ▲</b></li>
+                    <li><span class="blank-answer dk-w6">제품 가격 하락</span> → 공급량 <b class="dk-blue">감소 ▼</b></li>
+                    <li>그래프 위에서 점의 위치 변화</li>
+                  </ul>
+                </div>
+                <div class="dk-sgraph" aria-hidden="true"><svg viewBox="0 0 120 100"><path class="g-ax" d="M14 88 H114 M14 88 V5"/><path class="g-head" d="M111 86 L115 88 L111 90 Z M12 8 L14 4 L16 8 Z"/><text class="g-v" x="5" y="8">P</text><text class="g-v" x="112" y="98">Q</text><text class="g-o" x="7" y="96">O</text><line class="g-line" x1="28" y1="82" x2="82" y2="20"/><path class="g-dash" d="M14 64 H43.7 M43.7 64 V88"/><path class="g-dash" d="M14 48 H57.7 M57.7 48 V88"/><path class="g-dash" d="M14 31 H72.5 M72.5 31 V88"/><circle cx="43.7" cy="64" r="1.3" fill="#16A34A"/><circle cx="57.7" cy="48" r="1.3" fill="#222"/><circle cx="72.5" cy="31" r="1.3" fill="#E03131"/><text class="g-v" x="3" y="33"><tspan>P</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><text class="g-v" x="3" y="50"><tspan>P</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="3" y="66"><tspan>P</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="41" y="97"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="55" y="97"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="70" y="97"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><text class="g-k" x="74" y="15" fill="#222" text-anchor="start"><tspan x="74" dy="0">공급곡선</tspan></text><line x1="62" y1="42" x2="68.5" y2="34.6" stroke="#E03131" stroke-width=".7"/><polygon points="70.0,33.0 69.4,35.4 67.7,33.9" fill="#E03131"/><text class="g-k" x="46" y="26" fill="#E03131" text-anchor="start"><tspan x="46" dy="0">공급량</tspan><tspan x="46" dy="5">증가</tspan></text><line x1="53" y1="54" x2="47.4" y2="60.3" stroke="#16A34A" stroke-width=".7"/><polygon points="46.0,62.0 46.6,59.6 48.3,61.1" fill="#16A34A"/><text class="g-k" x="28" y="46" fill="#16A34A" text-anchor="start"><tspan x="28" dy="0">공급량</tspan><tspan x="28" dy="5">감소</tspan></text></svg></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">공급함수</h2>
+              <p class="dk-sub"><span class="dk-red">공급</span>의 변동</p>
+                            <ul class="dk-list dk-list--plain dk-fn-list">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w6">공급의 변동</span> :</span><span class="dk-term-v"><b class="dk-red">제품 가격 외의 요인</b>에 따라 <b class="dk-red">모든 가격에서 공급량이 변하는 것</b></span></li>
+              </ul>
+<div class="dk-fn dk-fn--chg">
+                <div class="dk-fn-l">
+                  <p class="dk-fn-h">● 특징</p>
+                  <ul class="dk-fn-axes">
+                    <li><span class="blank-answer dk-w6">원자재 가격 감소</span> → 공급 <b class="dk-red">증가 ▲</b></li>
+                    <li><span class="blank-answer dk-w6">세금 감소</span> → 공급 <b class="dk-red">증가 ▲</b></li>
+                    <li><span class="blank-answer dk-w6">원자재 가격 증가</span> → 공급 <b class="dk-blue">감소 ▼</b></li>
+                    <li><span class="blank-answer dk-w6">세금 증가</span> → 공급 <b class="dk-blue">감소 ▼</b></li>
+                    <li>그래프 자체가 평행이동</li>
+                  </ul>
+                </div>
+                <div class="dk-sgraph" aria-hidden="true"><svg viewBox="0 0 120 100"><path class="g-ax" d="M14 88 H114 M14 88 V5"/><path class="g-head" d="M111 86 L115 88 L111 90 Z M12 8 L14 4 L16 8 Z"/><text class="g-v" x="5" y="8">P</text><text class="g-v" x="112" y="98">Q</text><text class="g-o" x="7" y="96">O</text><line class="g-line" x1="20" y1="80" x2="64" y2="20" stroke="#E03131"/><line class="g-line" x1="36" y1="80" x2="80" y2="20"/><line class="g-line" x1="52" y1="80" x2="96" y2="20" stroke="#16A34A"/><path class="g-dash" d="M14 52 H76 M40.5 52 V88 M56.5 52 V88 M72.5 52 V88"/><text class="g-v" x="3" y="54"><tspan>P</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="38" y="97"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="54" y="97"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="70" y="97"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><text class="g-k" x="84" y="14" fill="#222" text-anchor="middle"><tspan x="84" dy="0">공급곡선</tspan></text><line x1="55" y1="47" x2="45.2" y2="47.0" stroke="#E03131" stroke-width=".7"/><polygon points="43.0,47.0 45.2,45.9 45.2,48.1" fill="#E03131"/><text class="g-k" x="44" y="34" fill="#E03131" text-anchor="start"><tspan x="44" dy="0">공급</tspan><tspan x="44" dy="5">감소</tspan></text><line x1="58" y1="47" x2="67.8" y2="47.0" stroke="#16A34A" stroke-width=".7"/><polygon points="70.0,47.0 67.8,48.1 67.8,45.9" fill="#16A34A"/><text class="g-k" x="66" y="34" fill="#16A34A" text-anchor="start"><tspan x="66" dy="0">공급</tspan><tspan x="66" dy="5">증가</tspan></text></svg></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">공급함수</h2>
+              <p class="dk-sub">공급 vs 공급량 비교하기</p>
+              <p class="dk-oxq">다음 중 옳은 문장을 O, 틀린 문장은 X 표시하시오.</p>
+              <ul class="dk-list dk-list--plain dk-list--oxn">
+                <li>1. 가격이 상승하면 공급량이 증가한다. <span class="blank-answer dk-ox">O</span></li>
+                <li>2. 가격이 상승하면 공급이 증가한다. <span class="blank-answer dk-ox">X</span></li>
+                <li>3. 공급량이 증가하면 가격이 감소한다. <span class="blank-answer dk-ox">X</span></li>
+                <li>4. 공급이 증가하면 가격이 감소한다. <span class="blank-answer dk-ox">O</span></li>
+              </ul>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
+          },
+
 
           {
             type: 'video',
@@ -2295,9 +2685,95 @@ const CURRICULUM = [
       {
         title: '효용함수',
         slides: [
+          // ---- 15차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로, 사진은 그림 글자로 대신) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHUpsGg8g4/NY62x0Yj7YwsfM1EvIpt9w/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">15차시</p>
+                <p class="dk-cover-title">효용함수</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-pics dk-pics--solo"><span>🍬</span></div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>효용함수</li>
+                <li><span>02</span>한계효용</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">효용함수</h2>
+              <p class="dk-sub">효용</p>
+              <ul class="dk-list dk-list--plain">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">효용</span> :</span><span class="dk-term-v">상품을 소비함으로써 느끼는 주관적인 만족감</span></li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4">총효용</span> :</span><span class="dk-term-v">일정 기간 동안 일정량의 상품을 소비함으로써 얻는 효용의 총량</span></li>
+              </ul>
+              <div class="dk-survey" aria-hidden="true">
+                <p>저희 제품에 대한 경험을 어떻게 평가하시겠습니까?</p>
+                <ul><li>매우 만족함</li><li>불만족함</li><li>만족함</li><li>매우 불만족함</li><li>만족하지도<br>불만족하지도 않음</li></ul>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">효용함수</h2>
+              <p class="dk-sub">효용함수의 그래프</p>
+              <ul class="dk-list dk-list--plain dk-fn-list">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="1">효용함수</span> :</span><span class="dk-term-v">상품 소비량과 총효용의 관계를 나타내는 함수</span></li>
+              </ul>
+              <div class="dk-fn dk-fn--low">
+                <div class="dk-fn-l">
+                  <p class="dk-fn-h">● 효용함수의 그래프</p>
+                  <ul class="dk-fn-axes">
+                    <li>가로축 : <span class="blank-answer dk-w4" data-order="2">상품 소비량</span></li>
+                    <li>세로축 : <span class="blank-answer dk-w4" data-order="3">총효용</span></li>
+                  </ul>
+                </div>
+                <div class="dk-graph" aria-hidden="true">
+                  <svg viewBox="0 0 100 100"><path class="dk-axis" d="M8 92 H96 M8 92 V4"/><path class="dk-axis-head" d="M93 89.5 L97 92 L93 94.5 Z M5.5 7 L8 3 L10.5 7 Z"/></svg>
+                  <span class="blank-answer dk-glabel dk-glabel--x" data-order="4"><i>Q</i></span>
+                  <span class="blank-answer dk-glabel dk-glabel--y" data-order="5"><i>U</i></span>
+                  <span class="blank-answer dk-gcurve" data-order="6"><svg viewBox="0 0 100 100"><path d="M20 76 C30 40 40 14 52 14 C64 14 74 40 82 74"/></svg></span>
+                </div>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">한계효용</h2>
+              <p class="dk-sub">한계효용의 뜻</p>
+              <ul class="dk-list dk-list--plain dk-list--mu">
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="1">한계효용</span> :</span><span class="dk-term-v">상품 소비량이 한 단위 증가할 때 총효용이 얼마만큼 증가하는지</span></li>
+                <li>상품 소비량 <i>Q</i> 일 때의 한계효용 : <span class="blank-answer dk-mu" data-order="2"><i>u</i>(<i>Q</i>) − <i>u</i>(<i>Q</i> − 1)</span></li>
+                <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w6" data-order="3">한계효용 체감의 법칙</span> :</span><span class="dk-term-v">상품 소비량이 1단위 증가할수록 한계효용은 체감</span></li>
+              </ul>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
