@@ -3520,9 +3520,152 @@ const CURRICULUM = [
       {
         title: '2단원 마무리 문제',
         slides: [
+          // ---- 2단원 마무리 문제: 캔바 대신 사이트 자체 슬라이드 (남색 테마, 원본 그림의 글자를 옮겨 적음) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHUpqFWO68/pUXMklyAW4aiwBM18FiZyg/view?embed'
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">20차시</p>
+                <p class="dk-cover-title">2단원 마무리 문제</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--long dk-exam--tbl dk-exam--xl">
+                <p class="dk-qno">01</p>
+                <p class="dk-stem">다음 표는 어느 시장에서 거래되는 상품의 가격에 따른 수요량과 공급량을 나타낸 것이다.</p>
+                <table class="dk-ptable"><thead><tr><th>가격(원)</th><th>수요량(개)</th><th>공급량(개)</th></tr></thead><tbody><tr><td>3,000</td><td>150</td><td>70</td></tr><tr><td>4,000</td><td>130</td><td>90</td></tr><tr><td>5,000</td><td>110</td><td>110</td></tr><tr><td>6,000</td><td>90</td><td>130</td></tr><tr><td>7,000</td><td>70</td><td>150</td></tr></tbody></table>
+                <p class="dk-stem">자료에 대한 분석으로 옳은 것은?</p>
+                <ol class="dk-choices dk-choices--1"><li><span>①</span>균형가격은 4,000원이고, 균형거래량은 130개다.</li><li><span>②</span>균형가격은 5,000원이고, 균형거래량은 110개다.</li><li><span>③</span>가격이 3,000원일 때 초과공급량은 80개다.</li><li><span>④</span>가격이 6,000원일 때 초과수요량은 40개다.</li><li><span>⑤</span>가격이 7,000원일 때 초과수요가 발생하여 가격이 상승할 것이다.</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid">
+                <p class="dk-qno">02</p>
+                <p class="dk-stem">다음은 어느 전자제품 매장에서 판매하는 무선 키보드의 가격에 대해 두 학생이 나눈 대화이다.</p>
+                <div class="dk-talk"><p><span class="dk-talk-who"><span aria-hidden="true">🧑‍🎓</span>(민수)</span><span>무선 키보드 한 개의 가격을 <i>P</i>(천 원)라 할 때, 수요함수와 공급함수는 각각 <i>d</i>(<i>P</i>) = −2<i>P</i> + 220, <i>s</i>(<i>P</i>) = <i>P</i> + 40이래!</span></p><p><span class="dk-talk-who"><span aria-hidden="true">👩‍🎓</span>(지우)</span><span>그렇다면 수요량과 공급량이 일치하는 가격을 구하면, 균형가격과 균형거래량을 알 수 있겠네!</span></p></div>
+                <p class="dk-stem">위 대화를 바탕으로 무선 키보드의 균형가격을 구하면?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>50,000원</li><li><span>②</span>60,000원</li><li><span>③</span>70,000원</li><li><span>④</span>80,000원</li><li><span>⑤</span>90,000원</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--long dk-exam--gr">
+                <p class="dk-qno">03</p>
+                <p class="dk-stem">다음은 어느 시장에서 정상재인 상품 A의 수요곡선과 공급곡선을 나타낸 것이다. 소비자의 소득이 증가하여 수요곡선이 <i>d</i><sub>1</sub>에서 <i>d</i><sub>2</sub>로 이동하였으며, 공급곡선 <i>s</i>는 변하지 않았다.</p>
+                <div class="dk-sgraph dk-ugraph" aria-hidden="true"><svg viewBox="0 0 130 100"><path d="M28 88 V8 M28 88 H120" stroke="#222" stroke-width=".8" fill="none"/><path d="M26 11 L28 6 L30 11 Z M117 86 L122 88 L117 90 Z" fill="#222"/><line x1="36" y1="22" x2="92" y2="78" stroke="#2563EB" stroke-width="1"/><line x1="52" y1="20" x2="110" y2="78" stroke="#2563EB" stroke-width="1" stroke-dasharray="1.6 1.2"/><line x1="44" y1="76" x2="112" y2="24" stroke="#15803D" stroke-width="1"/><path d="M28 56.1 H70.1 V88 M28 48.3 H80.3 V88" stroke="#333" stroke-width=".45" stroke-dasharray="1 1" fill="none"/><circle cx="70.1" cy="56.1" r="1.4" fill="#222"/><circle cx="80.3" cy="48.3" r="1.4" fill="#222"/><text x="34" y="19" class="g-iv g-ivB">d<tspan class="g-sub" dy="1.2">1</tspan></text><text x="50" y="17" class="g-iv g-ivB">d<tspan class="g-sub" dy="1.2">2</tspan></text><text x="111" y="21" class="g-iv g-ivG">s</text><text x="21" y="10" class="g-iv">P</text><text x="118" y="96" class="g-iv">Q</text><text x="22" y="95" class="g-io">O</text></svg></div>
+                <p class="dk-stem">이에 대한 설명으로 옳은 것은?</p>
+                <ol class="dk-choices dk-choices--1"><li><span>①</span>수요곡선이 왼쪽으로 이동하여 균형거래량이 증가한다.</li><li><span>②</span>수요곡선이 왼쪽으로 이동하여 균형가격이 하락한다.</li><li><span>③</span>수요곡선이 오른쪽으로 이동하여 균형거래량이 감소한다.</li><li><span>④</span>수요곡선이 오른쪽으로 이동하여 균형가격이 하락한다.</li><li><span>⑤</span>수요곡선이 오른쪽으로 이동하여 균형가격과 균형거래량이 모두 증가한다.</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--long">
+                <p class="dk-qno">04</p>
+                <p class="dk-stem">다음은 어느 상품의 생산자에게 부과되는 세금에 관한 신문 기사의 일부이다.</p>
+                <div class="dk-pbox"><b class="dk-ptitle">정부, 상품 B 생산자에 대한 세금 인상 발표</b>정부는 상품 B를 생산하는 기업에 부과하는 세금을 인상하기로 하였다. 이에 따라 생산자의 생산 비용이 증가할 것으로 예상된다. 전문가들은 이번 세금 인상이 상품 B의 시장균형에도 영향을 미칠 것으로 전망하였다.</div>
+                <p class="dk-stem">위 기사에 나타난 세금 인상으로 발생할 수 있는 시장의 변화로 가장 적절한 것은? (단, 수요함수는 변하지 않으며, 다른 조건 역시 변하지 않는다.)</p>
+                <ol class="dk-choices dk-choices--1"><li><span>①</span>공급곡선이 오른쪽으로 이동하여 균형가격이 상승한다.</li><li><span>②</span>공급곡선이 오른쪽으로 이동하여 균형거래량이 증가한다.</li><li><span>③</span>공급곡선이 왼쪽으로 이동하여 균형가격이 상승하고 균형거래량이 감소한다.</li><li><span>④</span>공급곡선이 왼쪽으로 이동하여 균형가격이 하락하고 균형거래량이 증가한다.</li><li><span>⑤</span>공급곡선이 왼쪽으로 이동하여 균형가격과 균형거래량이 모두 증가한다.</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid">
+                <p class="dk-qno">05</p>
+                <p class="dk-stem">어느 동아리에서 축제 기간에 상품 A와 상품 B를 판매하려고 한다. 상품 A와 B의 판매량을 각각 <i>x</i>개, <i>y</i>개라 할 때, 두 상품의 판매량은</p>
+                <p class="dk-uformula"><i>x</i> ≥ 0,&nbsp; <i>y</i> ≥ 0,&nbsp; <i>x</i> + <i>y</i> ≤ 6</p>
+                <p class="dk-stem">을 동시에 만족한다. 상품 A 한 개를 팔면 2,000원, 상품 B 한 개를 팔면 3,000원의 이익이 생긴다. 두 상품을 판매하여 얻을 수 있는 최대 이익은? (단, <i>x</i>, <i>y</i>는 음이 아닌 정수이다.)</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>12,000원</li><li><span>②</span>14,000원</li><li><span>③</span>16,000원</li><li><span>④</span>18,000원</li><li><span>⑤</span>20,000원</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--long dk-exam--gr6">
+                <p class="dk-qno">06</p>
+                <p class="dk-stem">다음 그림은 어느 시장에서 거래되는 상품의 수요곡선 <i>d</i>와 공급곡선 <i>s</i>를 나타낸 것이다.</p>
+                <div class="dk-sgraph dk-ugraph" aria-hidden="true"><svg viewBox="0 0 130 100"><path d="M28 88 V8 M28 88 H122" stroke="#222" stroke-width=".8" fill="none"/><path d="M26 11 L28 6 L30 11 Z M119 86 L124 88 L119 90 Z" fill="#222"/><line x1="36.7" y1="18" x2="88.5" y2="74" stroke="#2563EB" stroke-width="1"/><line x1="47.6" y1="82" x2="98.8" y2="18" stroke="#15803D" stroke-width="1"/><path d="M28 34 H86 M28 54 H70 M51.5 34 V88 M70 54 V88 M86 34 V88" stroke="#333" stroke-width=".45" stroke-dasharray="1 1" fill="none"/><circle cx="70" cy="54" r="1.4" fill="#222"/><circle cx="86" cy="34" r="1.4" fill="#222"/><text x="35" y="15" class="g-iv g-ivB">d</text><text x="99" y="15" class="g-iv g-ivG">s</text><text x="26" y="36" class="g-io" text-anchor="end">13,000</text><text x="51.5" y="95" class="g-io" text-anchor="middle">30</text><text x="70" y="95" class="g-io" text-anchor="middle">50</text><text x="86" y="95" class="g-io" text-anchor="middle">70</text><text x="21" y="10" class="g-iv">P</text><text x="120" y="96" class="g-iv">Q</text><text x="22" y="95" class="g-io">O</text></svg></div>
+                <p class="dk-stem">이 상품의 가격이 13,000원일 때 발생하는 초과수요량 또는 초과공급량은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>초과공급 30개</li><li><span>②</span>초과수요 30개</li><li><span>③</span>초과공급 40개</li><li><span>④</span>초과수요 40개</li><li><span>⑤</span>초과공급 50개</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid">
+                <p class="dk-qno">07</p>
+                <p class="dk-stem">어느 카페에서 판매하는 음료 한 잔의 가격 <i>P</i>(백 원)에 대한 수요함수와 공급함수가 각각</p>
+                <p class="dk-uformula"><i>d</i>(<i>P</i>) = −<i>P</i> + 180,&nbsp;&nbsp; <i>s</i>(<i>P</i>) = 2<i>P</i> + 30</p>
+                <p class="dk-stem">이다. 이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p>
+                <div class="dk-pbox dk-bogi"><p><span>ㄱ.</span><span class="dk-bv">음료의 가격이 4,000원일 때 초과수요량은 30개다.</span></p><p><span>ㄴ.</span><span class="dk-bv">음료의 가격이 7,000원일 때 <u class="dk-dotu">초과공급량은</u> 60개다.</span></p><p><span>ㄷ.</span><span class="dk-bv">음료의 가격이 7,000원일 때 시장이 균형을 향해 조정된다면 가격은 하락할 것이다.</span></p></div>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>ㄱ</li><li><span>②</span>ㄴ</li><li><span>③</span>ㄱ, ㄴ</li><li><span>④</span>ㄴ, ㄷ</li><li><span>⑤</span>ㄱ, ㄴ, ㄷ</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid">
+                <p class="dk-qno">08</p>
+                <p class="dk-stem">다음은 어느 시장에서 판매되는 정상재인 상품 C에 관한 자료이다.</p>
+                <div class="dk-pbox">상품 C를 구매하는 소비자의 소득이 증가하였다. 동시에 정부가 상품 C의 생산자에게 부과하던 세금을 인하하였다. 이 두 변화 외에 시장에 영향을 미치는 다른 요인은 없다고 한다.</div>
+                <p class="dk-stem">위 자료에 따른 시장의 변화에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p>
+                <div class="dk-pbox dk-bogi"><p><span>ㄱ.</span><span class="dk-bv">수요곡선은 오른쪽으로 평행이동한다.</span></p><p><span>ㄴ.</span><span class="dk-bv">공급곡선은 오른쪽으로 평행이동한다.</span></p><p><span>ㄷ.</span><span class="dk-bv">균형거래량은 증가하지만, 균형가격이 상승할지 하락할지는 주어진 정보만으로 단정할 수 없다.</span></p></div>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>ㄱ</li><li><span>②</span>ㄷ</li><li><span>③</span>ㄱ, ㄴ</li><li><span>④</span>ㄴ, ㄷ</li><li><span>⑤</span>ㄱ, ㄴ, ㄷ</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid">
+                <p class="dk-qno">09</p>
+                <p class="dk-stem">다음 표는 어느 공방에서 제작하는 노트 세트와 수첩의 제작 조건을 나타낸 것이다.</p>
+                <table class="dk-ptable"><thead><tr><th>구분</th><th>노트 세트</th><th>수첩</th></tr></thead><tbody><tr><th>상품 1개당 작업시간</th><td>2시간</td><td>1시간</td></tr><tr><th>상품 1개당 이익</th><td>5,000원</td><td>3,000원</td></tr></tbody></table>
+                <p class="dk-stem">공방의 하루 총작업 가능 시간은 60시간이며, 하루에 제작할 수 있는 두 상품의 개수의 합은 40개를 넘지 않는다. 노트 세트 <i>x</i>개와 수첩 <i>y</i>개를 제작하여 모두 판매한다고 할 때, 하루 최대 이익은? (단, <i>x</i>, <i>y</i>는 음이 아닌 정수이다.)</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>150,000원</li><li><span>②</span>160,000원</li><li><span>③</span>170,000원</li><li><span>④</span>180,000원</li><li><span>⑤</span>190,000원</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--long dk-exam--xl">
+                <p class="dk-qno">10</p>
+                <p class="dk-stem">어느 시장에서 판매되는 상품 한 개의 가격 <i>P</i>(백 원)에 대한 수요함수와 공급함수가 각각</p>
+                <p class="dk-uformula"><i>d</i><sub>1</sub>(<i>P</i>) = −<i>P</i> + 500,&nbsp;&nbsp; <i>s</i><sub>1</sub>(<i>P</i>) = 2<i>P</i> + 80</p>
+                <p class="dk-stem">이었다. 이후 소비자의 소득 증가와 생산자에 대한 세금 부과가 동시에 이루어져 수요함수와 공급함수가 각각</p>
+                <p class="dk-uformula"><i>d</i><sub>2</sub>(<i>P</i>) = −<i>P</i> + 590,&nbsp;&nbsp; <i>s</i><sub>2</sub>(<i>P</i>) = 2<i>P</i> + 80 − <i>a</i></p>
+                <p class="dk-stem">로 변하였다. 이때 변화 후의 균형거래량은 변화 전과 같았다. 이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p>
+                <div class="dk-pbox dk-bogi"><p><span>ㄱ.</span><span class="dk-bv"><i>a</i> = 180이다.</span></p><p><span>ㄴ.</span><span class="dk-bv">변화 후, 균형가격은 변화 전보다 9,000원 상승하였다.</span></p><p><span>ㄷ.</span><span class="dk-bv">변화 후에도 상품의 시장가격이 변화 전 균형가격으로 유지된다면, 이때 초과수요량은 180개다.</span></p></div>
+                <ol class="dk-choices dk-choices--3 dk-choices--sm"><li><span>①</span>ㄱ</li><li><span>②</span>ㄴ</li><li><span>③</span>ㄱ, ㄴ</li><li><span>④</span>ㄱ, ㄷ</li><li><span>⑤</span>ㄱ, ㄴ, ㄷ</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--long">
+                <p class="dk-qno">11</p>
+                <p class="dk-stem">어느 공장에서 상품 A를 <i>x</i>개, 상품 B를 <i>y</i>개 생산하려고 한다. 두 상품의 하루 생산량에 대한 제약 조건은 다음과 같다.</p>
+                <div class="dk-pbox dk-bogi dk-bogi--cond"><p><span>[조건1]</span>두 상품의 하루 총생산량은 50개를 넘지 않는다.</p><p><span>[조건2]</span>상품 A 한 개를 생산하는 데는 2시간, 상품 B 한 개를 생산하는 데는 1시간이 필요하다.</p><p><span>[조건3]</span>하루에 사용할 수 있는 총 작업시간은 70시간이다.</p></div>
+                <p class="dk-stem">상품 A 한 개당 이익은 6,000원으로 일정하고, 상품 B 한 개당 이익은 <i>p</i>원이다. 하루 총이익의 최댓값이 285,000원일 때, <i>p</i>의 값은? (단, <i>p</i> &gt; 0이고, <i>x</i>, <i>y</i>는 음이 아닌 정수이다.)</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>5,500</li><li><span>②</span>6,000</li><li><span>③</span>6,500</li><li><span>④</span>7,000</li><li><span>⑤</span>7,500</li></ol>
+              </div>`
           }
         ]
       }

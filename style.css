@@ -2855,3 +2855,31 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
   .slide-card--deck .dk-lpc .dk-sgraph{ width:calc(var(--u) * 44); max-width:100%; }
   .slide-card--deck .dk-list--2c{ grid-template-columns:1fr; }
 }
+
+/* ===== 2단원 마무리 문제(20차시) ===== */
+.slide-card--deck .dk-ugraph{ width:calc(var(--u) * 30); margin:calc(var(--u) * .6) auto; }
+.slide-card--deck .dk-sgraph .g-ivB{ fill:#2563EB; }
+.slide-card--deck .dk-sgraph .g-ivG{ fill:#15803D; }
+.slide-card--deck .dk-uformula{ text-align:center; font-family:'Times New Roman', serif; font-size:1.15em; margin:calc(var(--u) * .6) 0 !important; }
+.slide-card--deck .dk-talk{ display:grid; gap:calc(var(--u) * 1.2); margin:calc(var(--u) * 1.2) 0; }
+.slide-card--deck .dk-talk p{ display:grid; grid-template-columns:calc(var(--u) * 9) 1fr; align-items:center; gap:calc(var(--u) * 1.5); margin:0 !important; }
+.slide-card--deck .dk-talk-who{ display:flex; flex-direction:column; align-items:center; font-weight:800; }
+.slide-card--deck .dk-talk-who span{ font-size:2em; line-height:1.1; }
+.slide-card--deck .dk-talk p > span:last-child{ background:#F1F4FB; border:1px solid #C9D3EA; border-radius:calc(var(--u) * 1.2); padding:calc(var(--u) * 1) calc(var(--u) * 1.6); }
+.slide-card--deck .dk-ptitle{ display:block; font-weight:800; margin-bottom:calc(var(--u) * .4); }
+.slide-card--deck .dk-dotu{ text-decoration:underline dotted; text-underline-offset:.2em; }
+.slide-card--deck .dk-bogi--cond p{ grid-template-columns:4.2em 1fr; }
+.slide-card--deck .dk-exam--gr .dk-ugraph{ width:calc(var(--u) * 26); }
+@media (max-width:1024px){
+  .slide-card--deck .dk-ugraph, .slide-card--deck .dk-exam--gr .dk-ugraph{ width:calc(var(--u) * 34); max-width:100%; }
+  .slide-card--deck .dk-talk p{ grid-template-columns:calc(var(--u) * 7) 1fr; }
+}
+.slide-card--deck .dk-bogi p span.dk-bv{ font-weight:inherit; color:inherit; }
+.slide-card--deck .dk-exam--gr6 .dk-ugraph{ width:calc(var(--u) * 36); }
+@media (min-width:1025px){
+  .slide-card--deck .dk-exam--xl{ font-size:calc(var(--u) * 1.95); padding-top:calc(var(--u) * 1.2); }
+  .slide-card--deck .dk-exam--xl .dk-qno{ margin-bottom:0 !important; }
+  .slide-card--deck .dk-exam--tbl .dk-ptable th, .slide-card--deck .dk-exam--tbl .dk-ptable td{ padding:calc(var(--u) * .35) calc(var(--u) * 2); }
+  .slide-card--deck .dk-exam--tbl table.dk-ptable{ margin:calc(var(--u) * .6) auto; min-width:50%; }
+  .slide-card--deck .dk-exam--xl .dk-pbox{ padding-top:calc(var(--u) * .8); padding-bottom:calc(var(--u) * .8); }
+}
