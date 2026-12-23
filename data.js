@@ -3294,9 +3294,225 @@ const CURRICULUM = [
       {
         title: '부등식의 영역과 최대 최소 문제 2',
         slides: [
+          // ---- 19차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로, 영역 그래프는 SVG로 다시 그림) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHUpqDIufk/U1PdAXkezDcKmdEYBauW8Q/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">19차시</p>
+                <p class="dk-cover-title">부등식의 영역과<br>최대 최소의 문제 2</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>이변수함수의 최대 최소 해결 방법</li>
+                <li><span>02</span>부등식의 영역과 최적화 문제</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이변수함수의 최대 최소 해결 방법</h2>
+              <p class="dk-sub">최적화 문제 푸는 방법 설명</p>
+              <p class="dk-para dk-para--19">어느 동아리가 플리마켓에서 에코백과 키링을 만들어서 팔려고 한다. 부스에 진열할 수 있는 전체 상품의 개수는 40개를 넘을 수 없다. 키링 1개를 만드는 데는 장식용 비즈 3개가 필요하고 에코백 1개를 만드는 데는 비즈 1개가 필요한데, 동아리가 준비한 비즈는 총 90개뿐이다. 에코백 1개를 팔면 2,000원, 키링 1개를 팔면 3,000원의 이익이 남는다. 이때 주어진 조건을 만족하면서 하루 최대 이익을 구하기 위한 에코백과 키링의 개수를 각각 구하시오.</p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이변수함수의 최대 최소 해결 방법</h2>
+              <p class="dk-sub">최적화 문제 푸는 방법 설명</p>
+              <p class="dk-step19">(1) 문제에 제시된 두 수량을 <i>x</i>, <i>y</i>로 나타낸다.</p>
+              <ul class="dk-list dk-list--19">
+                <li>소재 1 : 에코백 <span class="blank-answer dk-w3 dk-m19"><i>x</i></span></li>
+                <li>소재 2 : 키링 <span class="blank-answer dk-w3 dk-m19"><i>y</i></span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이변수함수의 최대 최소 해결 방법</h2>
+              <p class="dk-sub">최적화 문제 푸는 방법 설명</p>
+              <p class="dk-step19">(2) 각 조건에 따라 부등식을 하나씩 세운다.</p>
+              <ul class="dk-list dk-list--19">
+                <li>조건 1 : 부스에 진열할 수 있는 전체 상품의 개수 <span class="blank-answer dk-w4 dk-m19"><i>x</i> + <i>y</i> ≤ 40</span></li>
+                <li>조건 2 : 장식용 비즈의 개수 <span class="blank-answer dk-w4 dk-m19">3<i>x</i> + <i>y</i> ≤ 90</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이변수함수의 최대 최소 해결 방법</h2>
+              <p class="dk-sub">최적화 문제 푸는 방법 설명</p>
+              <p class="dk-step19">(3) 목적인 이변수함수 <span class="dk-m19 dk-m19--k"><i>f</i>(<i>x</i>, <i>y</i>) = <i>k</i></span>를 세운다.</p>
+              <ul class="dk-list dk-list--19">
+                <li>목적 : 하루 최대 이익 <span class="blank-answer dk-w6 dk-m19">2,000<i>x</i> + 3,000<i>y</i> = <i>k</i></span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이변수함수의 최대 최소 해결 방법</h2>
+              <p class="dk-sub">최적화 문제 푸는 방법 설명</p>
+              <div class="dk-lp">
+                <div>
+              <p class="dk-step19">(4) 연립부등식의 영역을 좌표평면에 그린다.</p>
+                </div>
+                <div class="dk-sgraph dk-lpg" aria-hidden="true"><svg viewBox="0 0 110 100"><defs><clipPath id="g19c1"><rect x="16" y="6" width="86" height="80"/></clipPath></defs><path d="M16.0 86.0 L16.0 19.9 L76.3 61.2 L88.4 86.0 Z" fill="#DCEFE2" stroke="#333" stroke-width=".8"/><path d="M16 61.2 H76.3 V86" fill="none" stroke="#333" stroke-width=".5" stroke-dasharray="1 1"/><g clip-path="url(#g19c1)" stroke="#2563EB" stroke-width=".7" fill="none"><line x1="7.8" y1="16.2" x2="110.3" y2="63.0"/><line x1="7.8" y1="29.9" x2="110.3" y2="76.7"/><line x1="7.8" y1="49.2" x2="110.3" y2="96.0"/></g><path d="M16 86 H104 M16 86 V4" stroke="#222" stroke-width=".7" fill="none"/><path d="M102 84 L106 86 L102 88 Z M14 7 L16 3 L18 7 Z" fill="#222"/><text x="104" y="93" class="g-iv">x</text><text x="9" y="8" class="g-iv">y</text><text x="10" y="92" class="g-io">O</text><text x="76.3" y="92" class="g-io" text-anchor="middle">25</text><text x="88.4" y="92" class="g-io" text-anchor="middle">30</text><text x="14.5" y="63.0" class="g-io" text-anchor="end">15</text><text x="14.5" y="21.7" class="g-io" text-anchor="end">40</text></svg></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이변수함수의 최대 최소 해결 방법</h2>
+              <p class="dk-sub">최적화 문제 푸는 방법 설명</p>
+              <div class="dk-lp">
+                <div>
+              <p class="dk-step19">(5) 영역 경계의 <span class="blank-answer dk-w3 dk-m19" data-order="1">꼭짓점</span>을 모두 구한다.</p>
+              <ul class="dk-list dk-list--19">
+                <li>경계의 <span class="blank-answer dk-w3 dk-m19" data-order="2">꼭짓점</span> : <span class="blank-answer dk-w2 dk-m19" data-order="3">(0, 40)</span> <span class="blank-answer dk-w2 dk-m19" data-order="4">(25, 15)</span> <span class="blank-answer dk-w2 dk-m19" data-order="5">(30, 0)</span></li>
+              </ul>
+                </div>
+                <div class="dk-sgraph dk-lpg" aria-hidden="true"><svg viewBox="0 0 110 100"><defs><clipPath id="g19c1"><rect x="16" y="6" width="86" height="80"/></clipPath></defs><path d="M16.0 86.0 L16.0 19.9 L76.3 61.2 L88.4 86.0 Z" fill="#DCEFE2" stroke="#333" stroke-width=".8"/><path d="M16 61.2 H76.3 V86" fill="none" stroke="#333" stroke-width=".5" stroke-dasharray="1 1"/><g clip-path="url(#g19c1)" stroke="#2563EB" stroke-width=".7" fill="none"><line x1="7.8" y1="16.2" x2="110.3" y2="63.0"/><line x1="7.8" y1="29.9" x2="110.3" y2="76.7"/><line x1="7.8" y1="49.2" x2="110.3" y2="96.0"/></g><path d="M16 86 H104 M16 86 V4" stroke="#222" stroke-width=".7" fill="none"/><path d="M102 84 L106 86 L102 88 Z M14 7 L16 3 L18 7 Z" fill="#222"/><text x="104" y="93" class="g-iv">x</text><text x="9" y="8" class="g-iv">y</text><text x="10" y="92" class="g-io">O</text><text x="76.3" y="92" class="g-io" text-anchor="middle">25</text><text x="88.4" y="92" class="g-io" text-anchor="middle">30</text><text x="14.5" y="63.0" class="g-io" text-anchor="end">15</text><text x="14.5" y="21.7" class="g-io" text-anchor="end">40</text></svg></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이변수함수의 최대 최소 해결 방법</h2>
+              <p class="dk-sub">최적화 문제 푸는 방법 설명</p>
+              <p class="dk-step19">(6) 최댓값 또는 최솟값 <i>k</i>를 찾는다.</p>
+              <ul class="dk-list dk-list--19 dk-list--2c">
+                <li>이익의 최댓값 : <span class="blank-answer dk-w4 dk-m19">120,000원</span></li>
+                <li>에코백의 개수 : <span class="blank-answer dk-w3 dk-m19">0개</span></li>
+                <li>키링의 개수 : <span class="blank-answer dk-w3 dk-m19">40개</span></li>
+              </ul>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">부등식의 영역과 최적화 문제</h2>
+              <p class="dk-sub">[상황 1]</p>
+              <p class="dk-step19">(1) 소재</p>
+              <ul class="dk-list dk-list--19">
+                <li>떡볶이 <span class="blank-answer dk-w3 dk-m19"><i>x</i></span></li>
+                <li>순대 <span class="blank-answer dk-w3 dk-m19"><i>y</i></span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">부등식의 영역과 최적화 문제</h2>
+              <p class="dk-sub">[상황 1]</p>
+              <p class="dk-step19">(2) 조건</p>
+              <ul class="dk-list dk-list--19">
+                <li>조건 1 : <span class="blank-answer dk-w4 dk-m19">5<i>x</i> + 10<i>y</i> ≤ 300</span></li>
+                <li>조건 2 : <span class="blank-answer dk-w4 dk-m19">3<i>x</i> + <i>y</i> ≤ 90</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">부등식의 영역과 최적화 문제</h2>
+              <p class="dk-sub">[상황 1]</p>
+              <p class="dk-step19">(3) 목적</p>
+              <ul class="dk-list dk-list--19">
+                <li>목적 : <span class="blank-answer dk-w6 dk-m19">2,000<i>x</i> + 2,500<i>y</i> 최댓값</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">부등식의 영역과 최적화 문제</h2>
+              <p class="dk-sub">[상황 1]</p>
+              <div class="dk-lp">
+                <div>
+              <p class="dk-step19">(4) 영역</p>
+                </div>
+                <div class="dk-sgraph dk-lpg" aria-hidden="true"><svg viewBox="0 0 110 100"><defs><clipPath id="g19c2"><rect x="16" y="6" width="86" height="80"/></clipPath></defs><path d="M16.0 86.0 L16.0 18.9 L73.9 45.8 L88.4 86.0 Z" fill="#DCEFE2" stroke="#333" stroke-width=".8"/><path d="M16 45.8 H73.9 V86" fill="none" stroke="#333" stroke-width=".5" stroke-dasharray="1 1"/><g clip-path="url(#g19c2)" stroke="#2563EB" stroke-width=".7" fill="none"><line x1="7.8" y1="-3.2" x2="110.3" y2="72.8"/><line x1="7.8" y1="12.9" x2="110.3" y2="88.9"/><line x1="7.8" y1="26.3" x2="110.3" y2="102.3"/></g><path d="M16 86 H104 M16 86 V4" stroke="#222" stroke-width=".7" fill="none"/><path d="M102 84 L106 86 L102 88 Z M14 7 L16 3 L18 7 Z" fill="#222"/><text x="104" y="93" class="g-iv">x</text><text x="9" y="8" class="g-iv">y</text><text x="10" y="92" class="g-io">O</text><text x="73.9" y="92" class="g-io" text-anchor="middle">24</text><text x="88.4" y="92" class="g-io" text-anchor="middle">30</text><text x="14.5" y="47.6" class="g-io" text-anchor="end">18</text><text x="14.5" y="20.7" class="g-io" text-anchor="end">30</text></svg></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">부등식의 영역과 최적화 문제</h2>
+              <p class="dk-sub">[상황 1]</p>
+              <div class="dk-lp">
+                <div>
+              <p class="dk-step19">(5) 경계</p>
+              <ul class="dk-list dk-list--19">
+                <li>경계의 꼭짓점 : <span class="blank-answer dk-w2 dk-m19">(30, 0)</span> <span class="blank-answer dk-w2 dk-m19">(24, 18)</span> <span class="blank-answer dk-w2 dk-m19">(0, 30)</span></li>
+              </ul>
+                </div>
+                <div class="dk-sgraph dk-lpg" aria-hidden="true"><svg viewBox="0 0 110 100"><defs><clipPath id="g19c2"><rect x="16" y="6" width="86" height="80"/></clipPath></defs><path d="M16.0 86.0 L16.0 18.9 L73.9 45.8 L88.4 86.0 Z" fill="#DCEFE2" stroke="#333" stroke-width=".8"/><path d="M16 45.8 H73.9 V86" fill="none" stroke="#333" stroke-width=".5" stroke-dasharray="1 1"/><g clip-path="url(#g19c2)" stroke="#2563EB" stroke-width=".7" fill="none"><line x1="7.8" y1="-3.2" x2="110.3" y2="72.8"/><line x1="7.8" y1="12.9" x2="110.3" y2="88.9"/><line x1="7.8" y1="26.3" x2="110.3" y2="102.3"/></g><path d="M16 86 H104 M16 86 V4" stroke="#222" stroke-width=".7" fill="none"/><path d="M102 84 L106 86 L102 88 Z M14 7 L16 3 L18 7 Z" fill="#222"/><text x="104" y="93" class="g-iv">x</text><text x="9" y="8" class="g-iv">y</text><text x="10" y="92" class="g-io">O</text><text x="73.9" y="92" class="g-io" text-anchor="middle">24</text><text x="88.4" y="92" class="g-io" text-anchor="middle">30</text><text x="14.5" y="47.6" class="g-io" text-anchor="end">18</text><text x="14.5" y="20.7" class="g-io" text-anchor="end">30</text></svg></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">부등식의 영역과 최적화 문제</h2>
+              <p class="dk-sub">[상황 1]</p>
+              <div class="dk-lp">
+                <div>
+              <p class="dk-step19">(6) 답</p>
+              <ul class="dk-list dk-list--19">
+                <li>떡볶이 : <span class="blank-answer dk-w3 dk-m19">24 인분</span></li>
+                <li>순대 : <span class="blank-answer dk-w3 dk-m19">18 인분</span></li>
+                <li>하루 최대 이익 : <span class="blank-answer dk-w4 dk-m19">93,000 원</span></li>
+              </ul>
+                </div>
+                <div class="dk-sgraph dk-lpg" aria-hidden="true"><svg viewBox="0 0 110 100"><defs><clipPath id="g19c2"><rect x="16" y="6" width="86" height="80"/></clipPath></defs><path d="M16.0 86.0 L16.0 18.9 L73.9 45.8 L88.4 86.0 Z" fill="#DCEFE2" stroke="#333" stroke-width=".8"/><path d="M16 45.8 H73.9 V86" fill="none" stroke="#333" stroke-width=".5" stroke-dasharray="1 1"/><g clip-path="url(#g19c2)" stroke="#2563EB" stroke-width=".7" fill="none"><line x1="7.8" y1="-3.2" x2="110.3" y2="72.8"/><line x1="7.8" y1="12.9" x2="110.3" y2="88.9"/><line x1="7.8" y1="26.3" x2="110.3" y2="102.3"/></g><path d="M16 86 H104 M16 86 V4" stroke="#222" stroke-width=".7" fill="none"/><path d="M102 84 L106 86 L102 88 Z M14 7 L16 3 L18 7 Z" fill="#222"/><text x="104" y="93" class="g-iv">x</text><text x="9" y="8" class="g-iv">y</text><text x="10" y="92" class="g-io">O</text><text x="73.9" y="92" class="g-io" text-anchor="middle">24</text><text x="88.4" y="92" class="g-io" text-anchor="middle">30</text><text x="14.5" y="47.6" class="g-io" text-anchor="end">18</text><text x="14.5" y="20.7" class="g-io" text-anchor="end">30</text></svg></div>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">2p [상황 2]</h2>
+              <div class="dk-lpc"><div class="dk-sgraph dk-lpg" aria-hidden="true"><svg viewBox="0 0 110 100"><defs><clipPath id="g19c3"><rect x="16" y="6" width="86" height="80"/></clipPath></defs><path d="M16.0 10.0 L16.0 30.1 L33.8 52.5 L87.3 86.0 L98.0 86.0 L102 86 L102 6 L16 6 Z" fill="#DCEFE2" stroke="none"/><path d="M16.0 10.0 L16.0 30.1 L33.8 52.5 L87.3 86.0 L98.0 86.0" fill="none" stroke="#333" stroke-width=".8"/><path d="M16 52.5 H33.8 V86" fill="none" stroke="#333" stroke-width=".5" stroke-dasharray="1 1"/><g clip-path="url(#g19c3)" stroke="#2563EB" stroke-width=".7" fill="none"><line x1="7.8" y1="28.0" x2="110.3" y2="124.4"/><line x1="7.8" y1="24.6" x2="110.3" y2="121.0"/><line x1="7.8" y1="11.2" x2="110.3" y2="107.6"/></g><path d="M16 86 H104 M16 86 V4" stroke="#222" stroke-width=".7" fill="none"/><path d="M102 84 L106 86 L102 88 Z M14 7 L16 3 L18 7 Z" fill="#222"/><text x="104" y="93" class="g-iv">x</text><text x="9" y="8" class="g-iv">y</text><text x="10" y="92" class="g-io">O</text><text x="33.8" y="92" class="g-io" text-anchor="middle">10</text><text x="87.3" y="92" class="g-io" text-anchor="middle">40</text><text x="14.5" y="54.3" class="g-io" text-anchor="end">15</text><text x="14.5" y="31.9" class="g-io" text-anchor="end">25</text></svg></div></div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">3p [문제 1]</h2>
+              <div class="dk-lpc"><div class="dk-sgraph dk-lpg" aria-hidden="true"><svg viewBox="0 0 110 100"><defs><clipPath id="g19c4"><rect x="16" y="6" width="86" height="80"/></clipPath></defs><path d="M16.0 86.0 L16.0 22.7 L59.9 43.8 L89.2 86.0 Z" fill="#DCEFE2" stroke="#333" stroke-width=".8"/><path d="M16 43.8 H59.9 V86" fill="none" stroke="#333" stroke-width=".5" stroke-dasharray="1 1"/><path d="M16 86 H104 M16 86 V4" stroke="#222" stroke-width=".7" fill="none"/><path d="M102 84 L106 86 L102 88 Z M14 7 L16 3 L18 7 Z" fill="#222"/><text x="104" y="93" class="g-iv">x</text><text x="9" y="8" class="g-iv">y</text><text x="10" y="92" class="g-io">O</text><text x="59.9" y="92" class="g-io" text-anchor="middle">30</text><text x="89.2" y="92" class="g-io" text-anchor="middle">50</text><text x="14.5" y="45.6" class="g-io" text-anchor="end">20</text><text x="14.5" y="24.5" class="g-io" text-anchor="end">30</text></svg></div></div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">3p [문제 2]</h2>
+              <div class="dk-lpc"><div class="dk-sgraph dk-lpg" aria-hidden="true"><svg viewBox="0 0 110 100"><defs><clipPath id="g19c5"><rect x="16" y="6" width="86" height="80"/></clipPath></defs><path d="M16.0 10.0 L16.0 19.9 L57.0 79.4 L84.3 86.0 L98.0 86.0 L102 86 L102 6 L16 6 Z" fill="#DCEFE2" stroke="none"/><path d="M16.0 10.0 L16.0 19.9 L57.0 79.4 L84.3 86.0 L98.0 86.0" fill="none" stroke="#333" stroke-width=".8"/><path d="M16 79.4 H57.0 V86" fill="none" stroke="#333" stroke-width=".5" stroke-dasharray="1 1"/><path d="M16 86 H104 M16 86 V4" stroke="#222" stroke-width=".7" fill="none"/><path d="M102 84 L106 86 L102 88 Z M14 7 L16 3 L18 7 Z" fill="#222"/><text x="104" y="93" class="g-iv">x</text><text x="9" y="8" class="g-iv">y</text><text x="10" y="92" class="g-io">O</text><text x="57.0" y="92" class="g-io" text-anchor="middle">18</text><text x="84.3" y="92" class="g-io" text-anchor="middle">30</text><text x="14.5" y="81.2" class="g-io" text-anchor="end">4</text><text x="14.5" y="21.7" class="g-io" text-anchor="end">40</text></svg></div></div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">3p [문제 3]</h2>
+              <div class="dk-lpc"><div class="dk-sgraph dk-lpg" aria-hidden="true"><svg viewBox="0 0 110 100"><defs><clipPath id="g19c6"><rect x="16" y="6" width="86" height="80"/></clipPath></defs><path d="M16.0 86.0 L16.0 19.9 L51.7 36.4 L87.3 86.0 Z" fill="#DCEFE2" stroke="#333" stroke-width=".8"/><path d="M16 36.4 H51.7 V86" fill="none" stroke="#333" stroke-width=".5" stroke-dasharray="1 1"/><path d="M16 86 H104 M16 86 V4" stroke="#222" stroke-width=".7" fill="none"/><path d="M102 84 L106 86 L102 88 Z M14 7 L16 3 L18 7 Z" fill="#222"/><text x="104" y="93" class="g-iv">x</text><text x="9" y="8" class="g-iv">y</text><text x="10" y="92" class="g-io">O</text><text x="51.7" y="92" class="g-io" text-anchor="middle">20</text><text x="87.3" y="92" class="g-io" text-anchor="middle">40</text><text x="14.5" y="38.2" class="g-io" text-anchor="end">30</text><text x="14.5" y="21.7" class="g-io" text-anchor="end">40</text></svg></div></div>`
           }
         ]
       },

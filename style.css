@@ -2833,3 +2833,25 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
   .slide-card--deck .dk-ineq-h{ font-size:calc(var(--u) * 3); }
   .slide-card--deck .dk-syss{ font-size:calc(var(--u) * 2.6); }
 }
+
+/* ===== 19차시: 부등식의 영역과 최대 최소의 문제 2 ===== */
+.slide-card--deck .dk-para--19{ margin-top:calc(var(--u) * 3) !important; font-size:calc(var(--u) * 2.4); font-weight:600; line-height:1.9; word-break:keep-all; }
+.slide-card--deck .dk-step19{ font-size:calc(var(--u) * 2.6); font-weight:800; margin-top:calc(var(--u) * 3.6); }
+.slide-card--deck .dk-list--19{ margin-top:calc(var(--u) * 2); }
+.slide-card--deck .dk-list--19 > li{ font-size:calc(var(--u) * 2.5); margin-bottom:calc(var(--u) * 2.2); line-height:1.7; }
+.slide-card--deck .dk-list--2c{ display:grid; grid-template-columns:auto auto; justify-content:start; column-gap:calc(var(--u) * 8); }
+.slide-card--deck .dk-list--2c > li:first-child{ grid-column:1 / -1; }
+.slide-card--deck .dk-m19{ font-family:'Times New Roman', serif; font-size:1.15em; }
+.slide-card--deck .dk-m19--k{ font-size:1.05em; font-weight:400; }
+.slide-card--deck .dk-lp{ display:grid; grid-template-columns:minmax(0, 1fr) calc(var(--u) * 34); gap:calc(var(--u) * 3); align-items:start; }
+.slide-card--deck .dk-lp .dk-sgraph, .slide-card--deck .dk-lpc .dk-sgraph{ margin-top:calc(var(--u) * 1.5); }
+.slide-card--deck .dk-lpc{ display:flex; justify-content:center; }
+.slide-card--deck .dk-lpc .dk-sgraph{ width:calc(var(--u) * 48); }
+.slide-card--deck .dk-lpg .g-iv{ font:italic 6px 'Times New Roman', serif; fill:#222; }
+.slide-card--deck .dk-lpg .g-io{ font:5.5px 'Times New Roman', serif; fill:#222; }
+@media (max-width:1024px){
+  .slide-card--deck .dk-lp{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-lp .dk-sgraph{ width:calc(var(--u) * 36); max-width:100%; margin:calc(var(--u) * 1) auto 0; }
+  .slide-card--deck .dk-lpc .dk-sgraph{ width:calc(var(--u) * 44); max-width:100%; }
+  .slide-card--deck .dk-list--2c{ grid-template-columns:1fr; }
+}
