@@ -3116,9 +3116,177 @@ const CURRICULUM = [
       {
         title: '부등식의 영역과 최대 최소 문제 1',
         slides: [
+          // ---- 18차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로, 그래프·입체 그림은 SVG로 다시 그림) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHUpnJ5BZM/sPy7QuZK4e76EmKrUDPkzw/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">18차시</p>
+                <p class="dk-cover-title">부등식의 영역과<br>최대 최소의 문제 1</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>부등식의 영역</li>
+                <li><span>02</span>연립부등식의 영역</li>
+                <li><span>03</span>이변수함수와 최적화</li>
+                <li><span>04</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">부등식의 영역</h2>
+              <p class="dk-sub">부등식의 영역을 좌표평면에 나타내는 방법</p>
+              <div class="dk-ineqs">
+                <div><p class="dk-ineq-h"><i>y</i> &gt; <i>f</i>(<i>x</i>)</p><span class="blank-answer dk-ineq" data-order="1"><svg viewBox="0 0 100 100"><defs><clipPath id="ic1a"><rect x="7" y="8" width="86" height="84"/></clipPath></defs><g clip-path="url(#ic1a)"><path d="M7 8 L7.2 89.4 L8.7 82.0 L10.1 75.2 L11.5 68.9 L13.0 63.3 L14.4 58.2 L15.8 53.7 L17.2 49.6 L18.7 46.1 L20.1 43.0 L21.5 40.4 L22.9 38.3 L24.3 36.5 L25.8 35.1 L27.2 34.1 L28.6 33.4 L30.1 33.1 L31.5 33.0 L32.9 33.2 L34.3 33.7 L35.8 34.5 L37.2 35.4 L38.6 36.5 L40.0 37.8 L41.5 39.3 L42.9 40.9 L44.3 42.6 L45.7 44.4 L47.1 46.2 L48.6 48.1 L50.0 50.0 L51.4 51.9 L52.9 53.8 L54.3 55.6 L55.7 57.4 L57.1 59.1 L58.6 60.7 L60.0 62.2 L61.4 63.5 L62.8 64.6 L64.2 65.5 L65.7 66.3 L67.1 66.8 L68.5 67.0 L69.9 66.9 L71.4 66.6 L72.8 65.9 L74.2 64.9 L75.7 63.5 L77.1 61.7 L78.5 59.6 L79.9 57.0 L81.3 53.9 L82.8 50.4 L84.2 46.3 L85.6 41.8 L87.1 36.7 L88.5 31.1 L89.9 24.8 L91.3 18.0 L92.8 10.6 L93 8 Z" fill="#DCEFE2" stroke="none"/><path d="M7.2 89.4 L8.7 82.0 L10.1 75.2 L11.5 68.9 L13.0 63.3 L14.4 58.2 L15.8 53.7 L17.2 49.6 L18.7 46.1 L20.1 43.0 L21.5 40.4 L22.9 38.3 L24.3 36.5 L25.8 35.1 L27.2 34.1 L28.6 33.4 L30.1 33.1 L31.5 33.0 L32.9 33.2 L34.3 33.7 L35.8 34.5 L37.2 35.4 L38.6 36.5 L40.0 37.8 L41.5 39.3 L42.9 40.9 L44.3 42.6 L45.7 44.4 L47.1 46.2 L48.6 48.1 L50.0 50.0 L51.4 51.9 L52.9 53.8 L54.3 55.6 L55.7 57.4 L57.1 59.1 L58.6 60.7 L60.0 62.2 L61.4 63.5 L62.8 64.6 L64.2 65.5 L65.7 66.3 L67.1 66.8 L68.5 67.0 L69.9 66.9 L71.4 66.6 L72.8 65.9 L74.2 64.9 L75.7 63.5 L77.1 61.7 L78.5 59.6 L79.9 57.0 L81.3 53.9 L82.8 50.4 L84.2 46.3 L85.6 41.8 L87.1 36.7 L88.5 31.1 L89.9 24.8 L91.3 18.0 L92.8 10.6" fill="none" stroke="#15803D" stroke-width="1.4" stroke-dasharray="3 2"/></g><path d="M7 50 H95 M50 92 V6" stroke="#222" stroke-width=".8" fill="none"/><path d="M92 48 L96 50 L92 52 Z M48 9 L50 5 L52 9 Z" fill="#222"/><text x="94" y="57" class="g-iv">x</text><text x="54" y="9" class="g-iv">y</text><text x="44" y="57" class="g-io">O</text></svg></span></div>
+                <div><p class="dk-ineq-h"><i>y</i> ≥ <i>f</i>(<i>x</i>)</p><span class="blank-answer dk-ineq" data-order="2"><svg viewBox="0 0 100 100"><defs><clipPath id="ic1b"><rect x="7" y="8" width="86" height="84"/></clipPath></defs><g clip-path="url(#ic1b)"><path d="M7 8 L7.2 89.4 L8.7 82.0 L10.1 75.2 L11.5 68.9 L13.0 63.3 L14.4 58.2 L15.8 53.7 L17.2 49.6 L18.7 46.1 L20.1 43.0 L21.5 40.4 L22.9 38.3 L24.3 36.5 L25.8 35.1 L27.2 34.1 L28.6 33.4 L30.1 33.1 L31.5 33.0 L32.9 33.2 L34.3 33.7 L35.8 34.5 L37.2 35.4 L38.6 36.5 L40.0 37.8 L41.5 39.3 L42.9 40.9 L44.3 42.6 L45.7 44.4 L47.1 46.2 L48.6 48.1 L50.0 50.0 L51.4 51.9 L52.9 53.8 L54.3 55.6 L55.7 57.4 L57.1 59.1 L58.6 60.7 L60.0 62.2 L61.4 63.5 L62.8 64.6 L64.2 65.5 L65.7 66.3 L67.1 66.8 L68.5 67.0 L69.9 66.9 L71.4 66.6 L72.8 65.9 L74.2 64.9 L75.7 63.5 L77.1 61.7 L78.5 59.6 L79.9 57.0 L81.3 53.9 L82.8 50.4 L84.2 46.3 L85.6 41.8 L87.1 36.7 L88.5 31.1 L89.9 24.8 L91.3 18.0 L92.8 10.6 L93 8 Z" fill="#DCEFE2" stroke="none"/><path d="M7.2 89.4 L8.7 82.0 L10.1 75.2 L11.5 68.9 L13.0 63.3 L14.4 58.2 L15.8 53.7 L17.2 49.6 L18.7 46.1 L20.1 43.0 L21.5 40.4 L22.9 38.3 L24.3 36.5 L25.8 35.1 L27.2 34.1 L28.6 33.4 L30.1 33.1 L31.5 33.0 L32.9 33.2 L34.3 33.7 L35.8 34.5 L37.2 35.4 L38.6 36.5 L40.0 37.8 L41.5 39.3 L42.9 40.9 L44.3 42.6 L45.7 44.4 L47.1 46.2 L48.6 48.1 L50.0 50.0 L51.4 51.9 L52.9 53.8 L54.3 55.6 L55.7 57.4 L57.1 59.1 L58.6 60.7 L60.0 62.2 L61.4 63.5 L62.8 64.6 L64.2 65.5 L65.7 66.3 L67.1 66.8 L68.5 67.0 L69.9 66.9 L71.4 66.6 L72.8 65.9 L74.2 64.9 L75.7 63.5 L77.1 61.7 L78.5 59.6 L79.9 57.0 L81.3 53.9 L82.8 50.4 L84.2 46.3 L85.6 41.8 L87.1 36.7 L88.5 31.1 L89.9 24.8 L91.3 18.0 L92.8 10.6" fill="none" stroke="#15803D" stroke-width="1.4"/></g><path d="M7 50 H95 M50 92 V6" stroke="#222" stroke-width=".8" fill="none"/><path d="M92 48 L96 50 L92 52 Z M48 9 L50 5 L52 9 Z" fill="#222"/><text x="94" y="57" class="g-iv">x</text><text x="54" y="9" class="g-iv">y</text><text x="44" y="57" class="g-io">O</text></svg></span></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">부등식의 영역</h2>
+              <p class="dk-sub">부등식의 영역을 좌표평면에 나타내는 방법</p>
+              <div class="dk-ineqs">
+                <div><p class="dk-ineq-h"><i>y</i> &lt; <i>f</i>(<i>x</i>)</p><span class="blank-answer dk-ineq" data-order="1"><svg viewBox="0 0 100 100"><defs><clipPath id="ic2a"><rect x="7" y="8" width="86" height="84"/></clipPath></defs><g clip-path="url(#ic2a)"><path d="M7 92 L7.2 89.4 L8.7 82.0 L10.1 75.2 L11.5 68.9 L13.0 63.3 L14.4 58.2 L15.8 53.7 L17.2 49.6 L18.7 46.1 L20.1 43.0 L21.5 40.4 L22.9 38.3 L24.3 36.5 L25.8 35.1 L27.2 34.1 L28.6 33.4 L30.1 33.1 L31.5 33.0 L32.9 33.2 L34.3 33.7 L35.8 34.5 L37.2 35.4 L38.6 36.5 L40.0 37.8 L41.5 39.3 L42.9 40.9 L44.3 42.6 L45.7 44.4 L47.1 46.2 L48.6 48.1 L50.0 50.0 L51.4 51.9 L52.9 53.8 L54.3 55.6 L55.7 57.4 L57.1 59.1 L58.6 60.7 L60.0 62.2 L61.4 63.5 L62.8 64.6 L64.2 65.5 L65.7 66.3 L67.1 66.8 L68.5 67.0 L69.9 66.9 L71.4 66.6 L72.8 65.9 L74.2 64.9 L75.7 63.5 L77.1 61.7 L78.5 59.6 L79.9 57.0 L81.3 53.9 L82.8 50.4 L84.2 46.3 L85.6 41.8 L87.1 36.7 L88.5 31.1 L89.9 24.8 L91.3 18.0 L92.8 10.6 L93 92 Z" fill="#DCEFE2" stroke="none"/><path d="M7.2 89.4 L8.7 82.0 L10.1 75.2 L11.5 68.9 L13.0 63.3 L14.4 58.2 L15.8 53.7 L17.2 49.6 L18.7 46.1 L20.1 43.0 L21.5 40.4 L22.9 38.3 L24.3 36.5 L25.8 35.1 L27.2 34.1 L28.6 33.4 L30.1 33.1 L31.5 33.0 L32.9 33.2 L34.3 33.7 L35.8 34.5 L37.2 35.4 L38.6 36.5 L40.0 37.8 L41.5 39.3 L42.9 40.9 L44.3 42.6 L45.7 44.4 L47.1 46.2 L48.6 48.1 L50.0 50.0 L51.4 51.9 L52.9 53.8 L54.3 55.6 L55.7 57.4 L57.1 59.1 L58.6 60.7 L60.0 62.2 L61.4 63.5 L62.8 64.6 L64.2 65.5 L65.7 66.3 L67.1 66.8 L68.5 67.0 L69.9 66.9 L71.4 66.6 L72.8 65.9 L74.2 64.9 L75.7 63.5 L77.1 61.7 L78.5 59.6 L79.9 57.0 L81.3 53.9 L82.8 50.4 L84.2 46.3 L85.6 41.8 L87.1 36.7 L88.5 31.1 L89.9 24.8 L91.3 18.0 L92.8 10.6" fill="none" stroke="#15803D" stroke-width="1.4" stroke-dasharray="3 2"/></g><path d="M7 50 H95 M50 92 V6" stroke="#222" stroke-width=".8" fill="none"/><path d="M92 48 L96 50 L92 52 Z M48 9 L50 5 L52 9 Z" fill="#222"/><text x="94" y="57" class="g-iv">x</text><text x="54" y="9" class="g-iv">y</text><text x="44" y="57" class="g-io">O</text></svg></span></div>
+                <div><p class="dk-ineq-h"><i>y</i> ≤ <i>f</i>(<i>x</i>)</p><span class="blank-answer dk-ineq" data-order="2"><svg viewBox="0 0 100 100"><defs><clipPath id="ic2b"><rect x="7" y="8" width="86" height="84"/></clipPath></defs><g clip-path="url(#ic2b)"><path d="M7 92 L7.2 89.4 L8.7 82.0 L10.1 75.2 L11.5 68.9 L13.0 63.3 L14.4 58.2 L15.8 53.7 L17.2 49.6 L18.7 46.1 L20.1 43.0 L21.5 40.4 L22.9 38.3 L24.3 36.5 L25.8 35.1 L27.2 34.1 L28.6 33.4 L30.1 33.1 L31.5 33.0 L32.9 33.2 L34.3 33.7 L35.8 34.5 L37.2 35.4 L38.6 36.5 L40.0 37.8 L41.5 39.3 L42.9 40.9 L44.3 42.6 L45.7 44.4 L47.1 46.2 L48.6 48.1 L50.0 50.0 L51.4 51.9 L52.9 53.8 L54.3 55.6 L55.7 57.4 L57.1 59.1 L58.6 60.7 L60.0 62.2 L61.4 63.5 L62.8 64.6 L64.2 65.5 L65.7 66.3 L67.1 66.8 L68.5 67.0 L69.9 66.9 L71.4 66.6 L72.8 65.9 L74.2 64.9 L75.7 63.5 L77.1 61.7 L78.5 59.6 L79.9 57.0 L81.3 53.9 L82.8 50.4 L84.2 46.3 L85.6 41.8 L87.1 36.7 L88.5 31.1 L89.9 24.8 L91.3 18.0 L92.8 10.6 L93 92 Z" fill="#DCEFE2" stroke="none"/><path d="M7.2 89.4 L8.7 82.0 L10.1 75.2 L11.5 68.9 L13.0 63.3 L14.4 58.2 L15.8 53.7 L17.2 49.6 L18.7 46.1 L20.1 43.0 L21.5 40.4 L22.9 38.3 L24.3 36.5 L25.8 35.1 L27.2 34.1 L28.6 33.4 L30.1 33.1 L31.5 33.0 L32.9 33.2 L34.3 33.7 L35.8 34.5 L37.2 35.4 L38.6 36.5 L40.0 37.8 L41.5 39.3 L42.9 40.9 L44.3 42.6 L45.7 44.4 L47.1 46.2 L48.6 48.1 L50.0 50.0 L51.4 51.9 L52.9 53.8 L54.3 55.6 L55.7 57.4 L57.1 59.1 L58.6 60.7 L60.0 62.2 L61.4 63.5 L62.8 64.6 L64.2 65.5 L65.7 66.3 L67.1 66.8 L68.5 67.0 L69.9 66.9 L71.4 66.6 L72.8 65.9 L74.2 64.9 L75.7 63.5 L77.1 61.7 L78.5 59.6 L79.9 57.0 L81.3 53.9 L82.8 50.4 L84.2 46.3 L85.6 41.8 L87.1 36.7 L88.5 31.1 L89.9 24.8 L91.3 18.0 L92.8 10.6" fill="none" stroke="#15803D" stroke-width="1.4"/></g><path d="M7 50 H95 M50 92 V6" stroke="#222" stroke-width=".8" fill="none"/><path d="M92 48 L96 50 L92 52 Z M48 9 L50 5 L52 9 Z" fill="#222"/><text x="94" y="57" class="g-iv">x</text><text x="54" y="9" class="g-iv">y</text><text x="44" y="57" class="g-io">O</text></svg></span></div>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립부등식의 영역</h2>
+              <p class="dk-sub">연립부등식의 영역</p>
+              <ul class="dk-list dk-list--18">
+                <li>두 개 이상의 부등식을 <u>동시에 만족시키는 점</u>들의 집합</li>
+                <li>동시에 만족해야 하므로 <span class="blank-answer dk-w6">두 영역의 공통부분</span>을 나타내면 된다.</li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립부등식의 영역</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제]</b> 다음 연립부등식의 영역을 좌표평면 위에 나타내시오.</p>
+              </div>
+              <div class="dk-syss">
+                <span class="dk-sys"><span class="dk-sys-n">(1)</span><span class="dk-sys-b"><span><i>y</i> ≤ −<i>x</i> + 4</span><span><i>y</i> ≥ <i>x</i> − 2</span></span></span>
+                <span class="dk-sys"><span class="dk-sys-n">(2)</span><span class="dk-sys-b"><span><i>y</i> &lt; <i>x</i></span><span><i>x</i> ≤ 3</span></span></span>
+                <span class="dk-sys"><span class="dk-sys-n">(3)</span><span class="dk-sys-b"><span><i>y</i> &lt; <i>x</i> + 1</span><span><i>y</i> &gt; <i>x</i><sup>2</sup> − 1</span></span></span>
+                <span class="dk-sys"><span class="dk-sys-n">(4)</span><span class="dk-sys-b"><span><i>y</i> ≥ <i>x</i><sup>2</sup> − 2<i>x</i></span><span><i>y</i> &lt; 3</span></span></span>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이변수함수와 최적화</h2>
+              <p class="dk-sub">이변수함수의 뜻</p>
+              <div class="dk-fn dk-fn--3d">
+                <ul class="dk-list dk-list--18">
+                  <li>표기법 : <span class="blank-answer dk-w6 dk-mu" data-order="1"><i>z</i> = <i>f</i>(<i>x</i>, <i>y</i>)</span></li>
+                  <li>정의역 : <span class="blank-answer dk-w4" data-order="2">좌표평면</span> 내의 영역</li>
+                  <li>그래프 : <span class="blank-answer dk-w4" data-order="3">좌표공간</span> 내의 <span class="blank-answer dk-w3" data-order="4">곡면</span></li>
+                </ul>
+                <div class="dk-sgraph dk-3d" aria-hidden="true"><svg viewBox="0 0 120 110">
+  <ellipse cx="58" cy="88" rx="26" ry="12" fill="#E9F6EE" stroke="#16A34A" stroke-width=".8"/>
+  <text x="78" y="94" class="g-iv g-ivD">D</text>
+  <path d="M32 50 L32 88 M84 32 L84 88" stroke="#888" stroke-width=".35" fill="none"/>
+  <path d="M32 46 C34 36 46 34 54 36 C64 37 74 33 85 28 C80 36 70 44 56 52 C48 57 40 58 36 56 C33 54 31 51 32 46 Z" fill="#7DB7F5" stroke="#2563EB" stroke-width=".7"/>
+  <path d="M40 38 C42 46 45 52 46 56 M52 36 C54 44 56 50 56 52 M64 35 C64 40 66 44 66 46 M76 31 C74 36 74 39 74 40 M33 47 C46 46 66 40 84 29" stroke="#1E3A8A" stroke-width=".35" fill="none"/>
+  <text x="84" y="25" class="g-iv g-ivS">S</text>
+  <path d="M50 70 V6 M50 70 L14 98 M50 70 L114 90" stroke="#222" stroke-width=".7" fill="none"/>
+  <path d="M50 70 V40" stroke="#222" stroke-width=".5" stroke-dasharray="1.5 1" fill="none"/>
+  <path d="M48 9 L50 4 L52 9 Z M17.4 94 L13 99 L19.3 97.2 Z M110 87.6 L115 90.3 L109.3 91.3 Z" fill="#222"/>
+  <text x="44" y="9" class="g-iv">z</text><text x="14" y="106" class="g-iv">x</text><text x="112" y="100" class="g-iv">y</text><text x="50" y="78" class="g-io">O</text>
+</svg></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이변수함수와 최적화</h2>
+              <p class="dk-sub">최적화</p>
+              <div class="dk-fn dk-fn--3d">
+                <ul class="dk-list dk-list--18">
+                  <li>주어진 조건 하에서 최댓값 또는 최솟값을 찾는<br>수학적 문제 해결 과정</li>
+                </ul>
+                <div class="dk-sgraph dk-3d" aria-hidden="true"><svg viewBox="0 0 120 110">
+  <ellipse cx="58" cy="88" rx="26" ry="12" fill="#E9F6EE" stroke="#16A34A" stroke-width=".8"/>
+  <text x="78" y="94" class="g-iv g-ivD">D</text>
+  <path d="M32 50 L32 88 M84 32 L84 88" stroke="#888" stroke-width=".35" fill="none"/>
+  <path d="M32 46 C34 36 46 34 54 36 C64 37 74 33 85 28 C80 36 70 44 56 52 C48 57 40 58 36 56 C33 54 31 51 32 46 Z" fill="#7DB7F5" stroke="#2563EB" stroke-width=".7"/>
+  <path d="M40 38 C42 46 45 52 46 56 M52 36 C54 44 56 50 56 52 M64 35 C64 40 66 44 66 46 M76 31 C74 36 74 39 74 40 M33 47 C46 46 66 40 84 29" stroke="#1E3A8A" stroke-width=".35" fill="none"/>
+  <text x="84" y="25" class="g-iv g-ivS">S</text>
+  <path d="M50 70 V6 M50 70 L14 98 M50 70 L114 90" stroke="#222" stroke-width=".7" fill="none"/>
+  <path d="M50 70 V40" stroke="#222" stroke-width=".5" stroke-dasharray="1.5 1" fill="none"/>
+  <path d="M48 9 L50 4 L52 9 Z M17.4 94 L13 99 L19.3 97.2 Z M110 87.6 L115 90.3 L109.3 91.3 Z" fill="#222"/>
+  <text x="44" y="9" class="g-iv">z</text><text x="14" y="106" class="g-iv">x</text><text x="112" y="100" class="g-iv">y</text><text x="50" y="78" class="g-io">O</text>
+</svg></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이변수함수와 최적화</h2>
+              <p class="dk-sub">최적화</p>
+              <div class="dk-fn dk-fn--opt">
+                <ol class="dk-steps2">
+                  <li><b>[과정 1]</b> 주어진 부등식의 영역 <i>D</i>를 좌표평면에 나타낸다.</li>
+                  <li><b>[과정 2]</b> <span class="blank-answer dk-w6 dk-mu" data-order="1"><i>ax</i> + <i>by</i> + <i>c</i> = <i>k</i></span>로 놓는다.</li>
+                  <li><b>[과정 3]</b> <i>y</i>=<i>g</i>(<i>x</i>)로 변형한 뒤, 그 그래프를 부등식의 영역 내에서 움직여 본다.</li>
+                  <li><b>[과정 4]</b> <i>k</i>의 최댓값 또는 최솟값 : <span class="blank-answer dk-w4" data-order="2">영역의 경계</span> 발생<br><span class="dk-steps2-in">최댓값 또는 최솟값은 <span class="blank-answer dk-w3" data-order="3"><i>y</i>절편</span>의 위치로 찾음</span></li>
+                </ol>
+                <div class="dk-sgraph dk-optg" aria-hidden="true"><svg viewBox="0 0 110 90">
+  <defs><clipPath id="optc"><rect x="4" y="4" width="102" height="82"/></clipPath></defs>
+  <path d="M12 80 L12 48 L52 36 L70 80 Z" fill="#E9F6EE" stroke="#222" stroke-width=".7"/>
+  <g clip-path="url(#optc)" stroke="#E03131" stroke-width=".55" stroke-dasharray="1.6 1.1" fill="none">
+    <line x1="2" y1="16" x2="108" y2="64"/><line x1="2" y1="34" x2="108" y2="82"/><line x1="2" y1="52" x2="108" y2="100"/>
+  </g>
+  <text x="38" y="62" class="g-iv g-ivD">D</text>
+  <text x="62" y="20" class="g-ik">f(x, y) = k</text>
+  <path d="M12 80 H104 M12 80 V5" stroke="#222" stroke-width=".7" fill="none"/>
+  <path d="M101 78 L105 80 L101 82 Z M10 8 L12 4 L14 8 Z" fill="#222"/>
+  <text x="104" y="88" class="g-iv">x</text><text x="6" y="8" class="g-iv">y</text><text x="5" y="86" class="g-io">O</text>
+</svg></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">이변수함수와 최적화</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probs2">
+                <p><b class="dk-qtag">[문제 1]</b> 두 실수 <i>x</i>, <i>y</i>가 <span class="nw"><i>x</i> ≥ 0,</span> <span class="nw"><i>y</i> ≥ 0,</span> <span class="nw"><i>x</i> + <i>y</i> ≤ 6,</span> <span class="nw">2<i>x</i> + <i>y</i> ≤ 10</span>을 동시에 만족할 때, <span class="nw">3<i>x</i> + 2<i>y</i></span>의 최댓값은?</p>
+                <p><b class="dk-qtag">[문제 2]</b> 두 실수 <i>x</i>, <i>y</i>가 <span class="nw"><i>x</i> ≥ 0,</span> <span class="nw"><i>y</i> ≥ 0,</span> <span class="nw"><i>x</i> + 2<i>y</i> ≥ 8,</span> <span class="nw">3<i>x</i> + <i>y</i> ≥ 9</span>를 동시에 만족할 때, <span class="nw"><i>x</i> + <i>y</i></span>의 최솟값은?</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
