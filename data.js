@@ -2781,10 +2781,169 @@ const CURRICULUM = [
       {
         title: '균형가격의 결정',
         slides: [
+          // ---- 16차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로, 공급곡선은 주황 대신 초록) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHUpnVA6D4/udeZ6n92-EQcMP-g8uTr7A/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">16차시</p>
+                <p class="dk-cover-title">균형가격의 결정</p>
+                <p class="dk-cover-sub">2022 개정 교육과정 - 경제수학</p>
+              </div>`
           },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>균형가격과 균형거래량</li>
+                <li><span>02</span>초과수요와 초과공급</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">균형가격과 균형거래량</h2>
+              <p class="dk-sub">균형</p>
+              <p class="dk-para dk-para--eq">상반된 힘이 서로 상쇄되어 새로운 교란 요인이 없는 한<br><b class="dk-red">현재 상태를 유지하려는 경향</b>이 있을 때 그 상태를 의미</p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">균형가격과 균형거래량</h2>
+              <p class="dk-sub">균형가격과 균형거래량의 뜻</p>
+              <p class="dk-eqline">수요함수 <i>Q</i>=<i>d</i>(<i>P</i>), 공급함수 <i>Q</i>=<i>s</i>(<i>P</i>)에 대해 <span class="blank-answer dk-w6 dk-mu" data-order="1"><i>d</i>(<i>P</i>) = <i>s</i>(<i>P</i>)</span>이면, 균형을 이루었다 함.</p>
+              <div class="dk-fn dk-fn--eq">
+                <ul class="dk-list dk-list--plain dk-fn-list">
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="2">균형점</span> :</span><span class="dk-term-v">수요곡선과 공급곡선이 만나는 점</span></li>
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="3">균형가격</span> :</span><span class="dk-term-v">균형을 이루었을 때의 가격</span></li>
+                  <li class="dk-term"><span class="dk-term-k"><span class="blank-answer dk-w4" data-order="4">균형거래량</span> :</span><span class="dk-term-v">균형을 이루었을 때의 거래량<br>(수요량=공급량)</span></li>
+                </ul>
+                <div class="dk-sgraph dk-sdgraph" aria-hidden="true"><svg viewBox="0 0 130 100"><path class="g-ax" d="M16 88 H124 M16 88 V5"/><path class="g-head" d="M121 86 L125 88 L121 90 Z M14 8 L16 4 L18 8 Z"/><text class="g-o" x="7.0" y="96.0" text-anchor="middle">O</text><line class="g-line" x1="24" y1="12" x2="100" y2="84" stroke="#2563EB"/><line class="g-line" x1="20" y1="84" x2="104" y2="10" stroke="#16A34A"/><text class="g-v" x="9.0" y="8.0" text-anchor="middle">P</text><text class="g-v" x="122.0" y="97.0" text-anchor="middle">Q</text><text class="g-v2" x="33.0" y="9.0" text-anchor="middle">Q=d(P)</text><text class="g-v2" x="100.0" y="7.0" text-anchor="middle">Q=s(P)</text><path class="g-dash" d="M16 47.5 H61.5 M61.5 47.5 V88"/><circle cx="61.5" cy="47.5" r="1.5" fill="#E03131"/></svg></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">균형가격과 균형거래량</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 다음은 어느 편의점에서 판매하는 삼각김밥의 가격에 따른 하루 수요량과 공급량을 조사하여 나타낸 표이다.</p>
+              </div>
+              <table class="dk-ptable dk-ptable--eq">
+                <tbody>
+                  <tr><th>가격(원)</th><td>800</td><td>900</td><td>1,000</td><td>1,100</td><td>1,200</td></tr>
+                  <tr><th>수요량(개)</th><td>140</td><td>120</td><td>100</td><td>80</td><td>60</td></tr>
+                  <tr><th>공급량(개)</th><td>60</td><td>80</td><td>100</td><td>120</td><td>140</td></tr>
+                </tbody>
+              </table>
+              <p class="dk-probnote">이 삼각김밥의 균형가격과 균형거래량을 각각 구하시오.</p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">균형가격과 균형거래량</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 어느 카페에서 판매하는 아이스 아메리카노 한 잔의 가격 <i>P</i>(원)에 대한 수요함수와 공급함수가 각각</p>
+                <p class="dk-pformula"><i>d</i>(<i>P</i>) = −<i>P</i> + 5,000,&nbsp;&nbsp; <i>s</i>(<i>P</i>) = 2<i>P</i> − 1,000</p>
+                <p class="dk-plain">이라고 한다. 이 아이스 아메리카노의 균형가격과 균형거래량을 각각 구하시오.</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">균형가격과 균형거래량</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 3]</b> 어느 서점에서 판매하는 베스트셀러 도서 한 권의 균형가격은 15,000원이고 균형거래량은 800권이라고 한다. 이 도서의 가격 <i>P</i>원에 대한 수요함수와 공급함수가 각각 다음과 같을 때,</p>
+                <p class="dk-pformula"><i>d</i>(<i>P</i>) = −<span class="dk-mfrac"><span>1</span><span>10</span></span><i>P</i> + <i>a</i>,&nbsp;&nbsp; <i>s</i>(<i>P</i>) = <span class="dk-mfrac"><span>1</span><span>20</span></span><i>P</i> + <i>b</i></p>
+                <p class="dk-plain">상수 <i>a</i>, <i>b</i>의 값을 각각 구하시오.</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">초과수요와 초과공급</h2>
+              <p class="dk-sub">초과수요</p>
+              <div class="dk-excess">
+                <div class="dk-sgraph dk-sdgraph" aria-hidden="true"><svg viewBox="0 0 130 100"><path class="g-ax" d="M16 88 H124 M16 88 V5"/><path class="g-head" d="M121 86 L125 88 L121 90 Z M14 8 L16 4 L18 8 Z"/><text class="g-o" x="7.0" y="96.0" text-anchor="middle">O</text><line class="g-line" x1="24" y1="12" x2="100" y2="84" stroke="#2563EB"/><line class="g-line" x1="20" y1="84" x2="104" y2="10" stroke="#16A34A"/><text class="g-v" x="9.0" y="7.0" text-anchor="middle"><tspan class="g-v">P</tspan></text><text class="g-k2" x="8.0" y="13.0" text-anchor="middle">(가격)</text><text class="g-v" x="118.0" y="97.0" text-anchor="middle"><tspan class="g-v">Q</tspan><tspan class="g-k2">(수량)</tspan></text><text class="g-v" x="30.0" y="12.0" text-anchor="middle">d</text><text class="g-v" x="102.0" y="10.0" text-anchor="middle">s</text><path class="g-dash" d="M16 47.5 H61.5 M61.5 47.5 V88 M16 61.5 H45.6 M45.6 61.5 V88 M76.2 61.5 V88"/><line x1="47.8" y1="61.5" x2="74.0" y2="61.5" stroke="#E03131" stroke-width="0.7"/><polygon points="76.2,61.5 74.0,62.6 74.0,60.4" fill="#E03131"/><polygon points="45.6,61.5 47.8,60.4 47.8,62.6" fill="#E03131"/><text class="g-k2 g-kb" x="60.9" y="67.0" text-anchor="middle">초과 수요</text><line x1="61.5" y1="60.5" x2="61.5" y2="52.2" stroke="#1E3A8A" stroke-width="0.6"/><polygon points="61.5,50.0 62.6,52.2 60.4,52.2" fill="#1E3A8A"/><line x1="53.5" y1="55.5" x2="56.6" y2="52.5" stroke="#1E3A8A" stroke-width="0.6"/><polygon points="58.3,51.0 57.4,53.3 55.9,51.7" fill="#1E3A8A"/><line x1="69.5" y1="55.5" x2="66.3" y2="52.5" stroke="#1E3A8A" stroke-width="0.6"/><polygon points="64.7,51.0 67.0,51.7 65.5,53.3" fill="#1E3A8A"/><text class="g-v" x="11.0" y="49.0" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="11.0" y="63.0" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-o" x="61.5" y="44.5" text-anchor="middle">E</text><circle cx="61.5" cy="47.5" r="1.5" fill="#E03131"/><text class="g-v" x="45.6" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="61.5" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="76.2" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">2</tspan></text></svg></div>
+                <div class="dk-flow2">
+                  <p>제품가격 <span class="blank-answer dk-w2 dk-cmp">&lt;</span> 균형가격</p>
+                  <p class="dk-flow2-ar">⬇</p>
+                  <p>수요량 <span class="blank-answer dk-w2 dk-cmp">&gt;</span> 공급량</p>
+                  <p class="dk-flow2-ar">⬇</p>
+                  <p>제품가격 <span class="blank-answer dk-w3">상승</span></p>
+                  <p class="dk-flow2-ar">⬇</p>
+                  <p>수요량 <span class="blank-answer dk-w3">감소</span>, 공급량 <span class="blank-answer dk-w3">증가</span></p>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">초과수요와 초과공급</h2>
+              <p class="dk-sub">초과공급</p>
+              <div class="dk-excess">
+                <div class="dk-sgraph dk-sdgraph" aria-hidden="true"><svg viewBox="0 0 130 100"><path class="g-ax" d="M16 88 H124 M16 88 V5"/><path class="g-head" d="M121 86 L125 88 L121 90 Z M14 8 L16 4 L18 8 Z"/><text class="g-o" x="7.0" y="96.0" text-anchor="middle">O</text><line class="g-line" x1="24" y1="12" x2="100" y2="84" stroke="#2563EB"/><line class="g-line" x1="20" y1="84" x2="104" y2="10" stroke="#16A34A"/><text class="g-v" x="9.0" y="7.0" text-anchor="middle"><tspan class="g-v">P</tspan></text><text class="g-k2" x="8.0" y="13.0" text-anchor="middle">(가격)</text><text class="g-v" x="118.0" y="97.0" text-anchor="middle"><tspan class="g-v">Q</tspan><tspan class="g-k2">(수량)</tspan></text><text class="g-v" x="30.0" y="12.0" text-anchor="middle">d</text><text class="g-v" x="102.0" y="10.0" text-anchor="middle">s</text><path class="g-dash" d="M16 47.5 H61.5 M61.5 47.5 V88 M16 33.5 H46.7 M46.7 33.5 V88 M77.3 33.5 V88"/><line x1="48.9" y1="33.5" x2="75.1" y2="33.5" stroke="#E03131" stroke-width="0.7"/><polygon points="77.3,33.5 75.1,34.6 75.1,32.4" fill="#E03131"/><polygon points="46.7,33.5 48.9,32.4 48.9,34.6" fill="#E03131"/><text class="g-k2 g-kb" x="62.0" y="31.0" text-anchor="middle">초과 공급</text><line x1="61.5" y1="34.5" x2="61.5" y2="42.8" stroke="#1E3A8A" stroke-width="0.6"/><polygon points="61.5,45.0 60.4,42.8 62.6,42.8" fill="#1E3A8A"/><line x1="53.5" y1="39.5" x2="56.6" y2="42.5" stroke="#1E3A8A" stroke-width="0.6"/><polygon points="58.3,44.0 55.9,43.3 57.4,41.7" fill="#1E3A8A"/><line x1="69.5" y1="39.5" x2="66.3" y2="42.5" stroke="#1E3A8A" stroke-width="0.6"/><polygon points="64.7,44.0 65.5,41.7 67.0,43.3" fill="#1E3A8A"/><text class="g-v" x="11.0" y="49.0" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="11.0" y="35.0" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><text class="g-o" x="61.5" y="53.5" text-anchor="middle">E</text><circle cx="61.5" cy="47.5" r="1.5" fill="#E03131"/><text class="g-v" x="46.7" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="61.5" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="77.3" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">2</tspan></text></svg></div>
+                <div class="dk-flow2">
+                  <p>제품가격 <span class="blank-answer dk-w2 dk-cmp">&gt;</span> 균형가격</p>
+                  <p class="dk-flow2-ar">⬇</p>
+                  <p>수요량 <span class="blank-answer dk-w2 dk-cmp">&lt;</span> 공급량</p>
+                  <p class="dk-flow2-ar">⬇</p>
+                  <p>제품가격 <span class="blank-answer dk-w3">하락</span></p>
+                  <p class="dk-flow2-ar">⬇</p>
+                  <p>수요량 <span class="blank-answer dk-w3">증가</span>, 공급량 <span class="blank-answer dk-w3">감소</span></p>
+                </div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">초과수요와 초과공급</h2>
+              <p class="dk-sub">초과수요량, 초과공급량</p>
+              <div class="dk-excess2">
+                <div><div class="dk-sgraph dk-sdgraph dk-sdgraph--sm" aria-hidden="true"><svg viewBox="0 0 130 100"><path class="g-ax" d="M16 88 H124 M16 88 V5"/><path class="g-head" d="M121 86 L125 88 L121 90 Z M14 8 L16 4 L18 8 Z"/><text class="g-o" x="7.0" y="96.0" text-anchor="middle">O</text><line class="g-line" x1="24" y1="12" x2="100" y2="84" stroke="#2563EB"/><line class="g-line" x1="20" y1="84" x2="104" y2="10" stroke="#16A34A"/><text class="g-v" x="9.0" y="7.0" text-anchor="middle"><tspan class="g-v">P</tspan></text><text class="g-k2" x="8.0" y="13.0" text-anchor="middle">(가격)</text><text class="g-v" x="118.0" y="97.0" text-anchor="middle"><tspan class="g-v">Q</tspan><tspan class="g-k2">(수량)</tspan></text><text class="g-v" x="30.0" y="12.0" text-anchor="middle">d</text><text class="g-v" x="102.0" y="10.0" text-anchor="middle">s</text><path class="g-dash" d="M16 47.5 H61.5 M61.5 47.5 V88 M16 61.5 H45.6 M45.6 61.5 V88 M76.2 61.5 V88"/><line x1="47.8" y1="61.5" x2="74.0" y2="61.5" stroke="#E03131" stroke-width="0.7"/><polygon points="76.2,61.5 74.0,62.6 74.0,60.4" fill="#E03131"/><polygon points="45.6,61.5 47.8,60.4 47.8,62.6" fill="#E03131"/><text class="g-k2 g-kb" x="60.9" y="67.0" text-anchor="middle">초과 수요</text><line x1="61.5" y1="60.5" x2="61.5" y2="52.2" stroke="#1E3A8A" stroke-width="0.6"/><polygon points="61.5,50.0 62.6,52.2 60.4,52.2" fill="#1E3A8A"/><line x1="53.5" y1="55.5" x2="56.6" y2="52.5" stroke="#1E3A8A" stroke-width="0.6"/><polygon points="58.3,51.0 57.4,53.3 55.9,51.7" fill="#1E3A8A"/><line x1="69.5" y1="55.5" x2="66.3" y2="52.5" stroke="#1E3A8A" stroke-width="0.6"/><polygon points="64.7,51.0 67.0,51.7 65.5,53.3" fill="#1E3A8A"/><text class="g-v" x="11.0" y="49.0" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="11.0" y="63.0" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-o" x="61.5" y="44.5" text-anchor="middle">E</text><circle cx="61.5" cy="47.5" r="1.5" fill="#E03131"/><text class="g-v" x="45.6" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="61.5" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="76.2" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">2</tspan></text></svg></div><p class="dk-ex-f">(수요량) − (공급량)</p><p><span class="blank-answer dk-w6">초과수요량</span></p></div>
+                <div><div class="dk-sgraph dk-sdgraph dk-sdgraph--sm" aria-hidden="true"><svg viewBox="0 0 130 100"><path class="g-ax" d="M16 88 H124 M16 88 V5"/><path class="g-head" d="M121 86 L125 88 L121 90 Z M14 8 L16 4 L18 8 Z"/><text class="g-o" x="7.0" y="96.0" text-anchor="middle">O</text><line class="g-line" x1="24" y1="12" x2="100" y2="84" stroke="#2563EB"/><line class="g-line" x1="20" y1="84" x2="104" y2="10" stroke="#16A34A"/><text class="g-v" x="9.0" y="7.0" text-anchor="middle"><tspan class="g-v">P</tspan></text><text class="g-k2" x="8.0" y="13.0" text-anchor="middle">(가격)</text><text class="g-v" x="118.0" y="97.0" text-anchor="middle"><tspan class="g-v">Q</tspan><tspan class="g-k2">(수량)</tspan></text><text class="g-v" x="30.0" y="12.0" text-anchor="middle">d</text><text class="g-v" x="102.0" y="10.0" text-anchor="middle">s</text><path class="g-dash" d="M16 47.5 H61.5 M61.5 47.5 V88 M16 33.5 H46.7 M46.7 33.5 V88 M77.3 33.5 V88"/><line x1="48.9" y1="33.5" x2="75.1" y2="33.5" stroke="#E03131" stroke-width="0.7"/><polygon points="77.3,33.5 75.1,34.6 75.1,32.4" fill="#E03131"/><polygon points="46.7,33.5 48.9,32.4 48.9,34.6" fill="#E03131"/><text class="g-k2 g-kb" x="62.0" y="31.0" text-anchor="middle">초과 공급</text><line x1="61.5" y1="34.5" x2="61.5" y2="42.8" stroke="#1E3A8A" stroke-width="0.6"/><polygon points="61.5,45.0 60.4,42.8 62.6,42.8" fill="#1E3A8A"/><line x1="53.5" y1="39.5" x2="56.6" y2="42.5" stroke="#1E3A8A" stroke-width="0.6"/><polygon points="58.3,44.0 55.9,43.3 57.4,41.7" fill="#1E3A8A"/><line x1="69.5" y1="39.5" x2="66.3" y2="42.5" stroke="#1E3A8A" stroke-width="0.6"/><polygon points="64.7,44.0 65.5,41.7 67.0,43.3" fill="#1E3A8A"/><text class="g-v" x="11.0" y="49.0" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="11.0" y="35.0" text-anchor="middle"><tspan>P</tspan><tspan class="g-sub" dy="1.5">2</tspan></text><text class="g-o" x="61.5" y="53.5" text-anchor="middle">E</text><circle cx="61.5" cy="47.5" r="1.5" fill="#E03131"/><text class="g-v" x="46.7" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">1</tspan></text><text class="g-v" x="61.5" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">0</tspan></text><text class="g-v" x="77.3" y="96.0" text-anchor="middle"><tspan>Q</tspan><tspan class="g-sub" dy="1.5">2</tspan></text></svg></div><p class="dk-ex-f">(공급량) − (수요량)</p><p><span class="blank-answer dk-w6">초과공급량</span></p></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">초과수요와 초과공급</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset dk-probset--sm">
+                <p><b class="dk-qtag">[문제]</b> 어느 놀이공원에서 판매하는 입장권 한 장의 가격 <i>P</i>원에 대한 수요함수와 공급함수가 각각</p>
+                <p class="dk-pformula"><i>d</i>(<i>P</i>) = −<span class="dk-mfrac"><span>1</span><span>50</span></span><i>P</i> + 800,&nbsp;&nbsp; <i>s</i>(<i>P</i>) = <span class="dk-mfrac"><span>1</span><span>100</span></span><i>P</i> + 200</p>
+                <p class="dk-plain">일 때, 다음 물음에 답하시오.</p>
+                <p class="dk-plain">(1) 이 입장권의 균형가격과 균형거래량을 각각 구하시오.</p>
+                <p class="dk-plain">(2) 입장권 가격이 15,000원일 때, 초과수요와 초과공급 중 어느 것이 발생하는지 쓰고 그 양을 구하시오.</p>
+                <p class="dk-plain">(3) 입장권 가격이 25,000원일 때, 초과수요와 초과공급 중 어느 것이 발생하는지 쓰고 그 양을 구하시오.</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
+          },
+
           {
             type: 'video',
             title: '경매 현장',
