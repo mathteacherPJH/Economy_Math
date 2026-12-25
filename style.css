@@ -2867,7 +2867,6 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-talk-who span{ font-size:2em; line-height:1.1; }
 .slide-card--deck .dk-talk p > span:last-child{ background:#F1F4FB; border:1px solid #C9D3EA; border-radius:calc(var(--u) * 1.2); padding:calc(var(--u) * 1) calc(var(--u) * 1.6); }
 .slide-card--deck .dk-ptitle{ display:block; font-weight:800; margin-bottom:calc(var(--u) * .4); }
-.slide-card--deck .dk-dotu{ text-decoration:underline dotted; text-underline-offset:.2em; }
 .slide-card--deck .dk-bogi--cond p{ grid-template-columns:4.2em 1fr; }
 .slide-card--deck .dk-exam--gr .dk-ugraph{ width:calc(var(--u) * 26); }
 @media (max-width:1024px){

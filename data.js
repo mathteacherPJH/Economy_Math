@@ -3611,7 +3611,7 @@ const CURRICULUM = [
                 <p class="dk-stem">어느 카페에서 판매하는 음료 한 잔의 가격 <i>P</i>(백 원)에 대한 수요함수와 공급함수가 각각</p>
                 <p class="dk-uformula"><i>d</i>(<i>P</i>) = −<i>P</i> + 180,&nbsp;&nbsp; <i>s</i>(<i>P</i>) = 2<i>P</i> + 30</p>
                 <p class="dk-stem">이다. 이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p>
-                <div class="dk-pbox dk-bogi"><p><span>ㄱ.</span><span class="dk-bv">음료의 가격이 4,000원일 때 초과수요량은 30개다.</span></p><p><span>ㄴ.</span><span class="dk-bv">음료의 가격이 7,000원일 때 <u class="dk-dotu">초과공급량은</u> 60개다.</span></p><p><span>ㄷ.</span><span class="dk-bv">음료의 가격이 7,000원일 때 시장이 균형을 향해 조정된다면 가격은 하락할 것이다.</span></p></div>
+                <div class="dk-pbox dk-bogi"><p><span>ㄱ.</span><span class="dk-bv">음료의 가격이 4,000원일 때 초과수요량은 30개다.</span></p><p><span>ㄴ.</span><span class="dk-bv">음료의 가격이 7,000원일 때 초과공급량은 60개다.</span></p><p><span>ㄷ.</span><span class="dk-bv">음료의 가격이 7,000원일 때 시장이 균형을 향해 조정된다면 가격은 하락할 것이다.</span></p></div>
                 <ol class="dk-choices dk-choices--3"><li><span>①</span>ㄱ</li><li><span>②</span>ㄴ</li><li><span>③</span>ㄱ, ㄴ</li><li><span>④</span>ㄴ, ㄷ</li><li><span>⑤</span>ㄱ, ㄴ, ㄷ</li></ol>
               </div>`
           },
