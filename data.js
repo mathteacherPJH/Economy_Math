@@ -1182,7 +1182,7 @@ const CURRICULUM = [
               <ul class="dk-list dk-list--calc">
                 <li>원자재는 국제 상품시장에서 대부분 <span class="blank-answer dk-w3">달러</span> 표시 가격으로 거래된다.</li>
                 <li>특히 한국은 원자재가 거의 없어, <span class="blank-answer dk-w3">수입</span>에 의존하므로,<br>원/달러 환율이 오르면 원자잿값도 <span class="blank-answer dk-w4">오른다</span>.</li>
-                <li>(원자재 원화 환산 비용) = (원자재 국제 달러 가격) X (환율)</li>
+                <li><span class="dk-m">(원자재 원화 환산 비용) = (원자재 국제 달러 가격) X (환율)</span></li>
               </ul>`
           },
 
@@ -1815,7 +1815,7 @@ const CURRICULUM = [
               <div class="dk-probset">
                 <p><b class="dk-qtag">[문제 2]</b> 연 이자율이 5%일 때 다음 물음에 답하시오.</p>
                 <p>(1) 원금 50만 원을 단리로 계산하는 예금 상품에 예치할 때, 원리합계가 100만 원 이상이 되려면 최소 몇 년 예치해야 하는가?</p>
-                <p>(2) 원금 50만 원을 1년마다 복리로 계산하는 예금 상품에 예치할 때, 원리합계가 100만 원 이상이 되려면 최소 몇 년 예치해야 하는가? (단, log1.05 = 0.02, log2 = 0.3으로 계산한다.)</p>
+                <p>(2) 원금 50만 원을 1년마다 복리로 계산하는 예금 상품에 예치할 때, 원리합계가 100만 원 이상이 되려면 최소 몇 년 예치해야 하는가? (단, <span class="dk-m">log 1.05 = 0.02, log 2 = 0.3</span>으로 계산한다.)</p>
               </div>`
           },
 
@@ -4063,7 +4063,7 @@ const CURRICULUM = [
             body: `
               <h2 class="dk-h">역행렬의 뜻</h2>
               <p class="dk-sub">역행렬의 의미</p>
-              <p class="dk-mq">2 × 2 행렬 <i>A</i>에 대하여 <span class="dk-mt"><i>A</i><i>X</i> = <i>X</i><i>A</i> = <i>E</i></span>를 만족하는 행렬 <i>X</i>가 존재할 때,<br><i>X</i>를 <i>A</i>의 역행렬이라고 한다.</p>
+              <p class="dk-mq"><span class="dk-m">2 × 2</span> 행렬 <i>A</i>에 대하여 <span class="dk-mt"><i>A</i><i>X</i> = <i>X</i><i>A</i> = <i>E</i></span>를 만족하는 행렬 <i>X</i>가 존재할 때,<br><i>X</i>를 <i>A</i>의 역행렬이라고 한다.</p>
               <p class="dk-minvbig"><i>X</i> = <span class="dk-minvw"><span class="blank-answer dk-mb" data-order="1"><i>A</i><sup>−1</sup></span><span class="blank-answer dk-minv-note" data-order="2"><em>inverse</em></span></span></p>`
           },
 
@@ -4072,7 +4072,7 @@ const CURRICULUM = [
             body: `
               <h2 class="dk-h">역행렬의 뜻</h2>
               <p class="dk-sub">역행렬의 계산 방법</p>
-              <p class="dk-mq">2 × 2 행렬 <span class="dk-mt"><i>A</i> = <span class="dk-mat" style="--c:2"><span><i>a</i></span><span><i>b</i></span><span><i>c</i></span><span><i>d</i></span></span></span>에 대하여</p>
+              <p class="dk-mq"><span class="dk-m">2 × 2</span> 행렬 <span class="dk-mt"><i>A</i> = <span class="dk-mat" style="--c:2"><span><i>a</i></span><span><i>b</i></span><span><i>c</i></span><span><i>d</i></span></span></span>에 대하여</p>
               <ol class="dk-mrows dk-mrows--big dk-minv">
                 <li><span class="dk-mn">①</span><span class="dk-mx"><i>A</i>의 역행렬&ensp;<i>A</i><sup>−1</sup> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mf"><span>1</span><span><i>a</i><i>d</i> − <i>b</i><i>c</i></span></span> <span class="dk-mat" style="--c:2"><span><i>d</i></span><span>−<i>b</i></span><span>−<i>c</i></span><span><i>a</i></span></span></span></span></li>
                 <li><span class="dk-mn">②</span><span class="dk-mx"><i>A</i>의 행렬식&ensp;det(<i>A</i>) = <span class="blank-answer dk-mb"><i>a</i><i>d</i> − <i>b</i><i>c</i></span>&ensp;<span class="dk-mnt">( det(<i>A</i>) ≠ 0 일 때만 역행렬이 존재)</span></span></li>
@@ -4098,7 +4098,7 @@ const CURRICULUM = [
               <h2 class="dk-h">역행렬의 뜻</h2>
               <p class="dk-sub">개념 확인 문제</p>
               <div class="dk-probset">
-                <p><b class="dk-qtag">[문제 2]</b> 2 × 2 행렬 <i>A</i>, <i>B</i>, <i>X</i>가 <i>A</i><i>X</i> = <i>B</i>를 만족할 때, 행렬 <i>X</i>를 구하시오.</p>
+                <p><b class="dk-qtag">[문제 2]</b> <span class="dk-m">2 × 2</span> 행렬 <i>A</i>, <i>B</i>, <i>X</i>가 <i>A</i><i>X</i> = <i>B</i>를 만족할 때, 행렬 <i>X</i>를 구하시오.</p>
               </div>
               <div class="dk-mprobs dk-mprobs--2">
                 <p><span>(1)</span> <i>A</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>2</span><span>1</span><span>3</span></span>, <i>B</i> = <span class="dk-mat" style="--c:2"><span>4</span><span>5</span><span>5</span><span>7</span></span></p><p><span>(2)</span> <i>A</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>1</span><span>4</span><span>3</span></span>, <i>B</i> = <span class="dk-mat" style="--c:2"><span>−2</span><span>4</span><span>0</span><span>−6</span></span></p>
@@ -4149,7 +4149,7 @@ const CURRICULUM = [
               <h2 class="dk-h">역행렬의 성질</h2>
               <p class="dk-sub">개념 확인 문제</p>
               <div class="dk-probset">
-                <p><b class="dk-qtag">[문제 2]</b> 2 × 2 행렬 <i>A</i>, <i>B</i>에 대해 다음 물음에 답하시오.</p>
+                <p><b class="dk-qtag">[문제 2]</b> <span class="dk-m">2 × 2</span> 행렬 <i>A</i>, <i>B</i>에 대해 다음 물음에 답하시오.</p>
                 <p>(1) <span class="dk-mt"><i>A</i><i>B</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>1</span><span>1</span><span>1</span></span></span>일 때, 행렬 <i>B</i><sup>−1</sup><i>A</i><sup>−1</sup>를 구하시오.</p>
                 <p>(2) <span class="dk-mt"><i>A</i><sup>−1</sup> = <span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>−1</span><span>2</span></span></span>, <span class="dk-mt"><i>B</i><sup>−1</sup> = <span class="dk-mat" style="--c:2"><span>1</span><span>−2</span><span>0</span><span>1</span></span></span>일 때 행렬 <span class="dk-mt">(<i>A</i><i>B</i>)<sup>−1</sup></span>를 구하시오.</p>
               </div>`
@@ -4161,7 +4161,7 @@ const CURRICULUM = [
               <h2 class="dk-h">역행렬의 성질</h2>
               <p class="dk-sub">개념 확인 문제</p>
               <div class="dk-probset">
-                <p><b class="dk-qtag">[문제 3]</b> 2 × 2 행렬 <i>A</i>, <i>B</i>의 행렬식에 관한 설명으로 옳은 것은 O, 틀린 것은 X 표시하시오.</p>
+                <p><b class="dk-qtag">[문제 3]</b> <span class="dk-m">2 × 2</span> 행렬 <i>A</i>, <i>B</i>의 행렬식에 관한 설명으로 옳은 것은 O, 틀린 것은 X 표시하시오.</p>
                 <p>(1) det <i>A</i> = 2, det <i>B</i> = 3이면 det <i>A</i><i>B</i> = 6이다. (&emsp;&ensp;)</p>
                 <p>(2) <i>A</i>의 역행렬이 존재하지 않으면, <i>A</i><i>B</i>도 역행렬이 존재하지 않는다. (&emsp;&ensp;)</p>
                 <p>(3) det <i>A</i><i>B</i> = 0이면 행렬 <i>A</i>, <i>B</i> 중 역행렬이 존재하지 않는 행렬이 있다. (&emsp;&ensp;)</p>
@@ -4763,7 +4763,7 @@ const CURRICULUM = [
             body: `
               <div class="dk-exam dk-exam--mid dk-exam--big">
                 <p class="dk-qno">05</p>
-                <p class="dk-stem">2 × 2 행렬 <i>A</i>, <i>B</i>가 역행렬을 갖고</p>
+                <p class="dk-stem"><span class="dk-m">2 × 2</span> 행렬 <i>A</i>, <i>B</i>가 역행렬을 갖고</p>
                 <p class="dk-uformula">det <i>A</i> = 2,&emsp;det <i>B</i> = −4</p>
                 <p class="dk-stem">일 때, <span class="dk-mt">det((<i>A</i><i>B</i>)<sup>−1</sup><i>B</i><sup>2</sup>)</span>의 값은?</p>
                 <ol class="dk-choices dk-choices--3"><li><span>①</span>−8</li><li><span>②</span>−2</li><li><span>③</span>2</li><li><span>④</span>8</li><li><span>⑤</span>16</li></ol>

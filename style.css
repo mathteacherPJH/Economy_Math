@@ -55,6 +55,7 @@
   --font-body:'Pretendard','Pretendard Variable','맑은 고딕','Malgun Gothic','IBM Plex Sans KR',sans-serif;
   --font-mono:'IBM Plex Mono','Pretendard','Malgun Gothic',monospace;
   --font-gothic:'Pretendard','Pretendard Variable','맑은 고딕','Malgun Gothic','IBM Plex Sans KR',sans-serif;
+  --font-math:'Cambria','Cambria Math','STIX Two Text','STIX Two Math','Times New Roman','Pretendard','Pretendard Variable','맑은 고딕','Malgun Gothic','IBM Plex Sans KR',serif;
   --font-title:'Pretendard','Pretendard Variable','맑은 고딕','Malgun Gothic',sans-serif;
 
   --radius-lg:20px;
@@ -2386,9 +2387,9 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-arr::after{ content:''; position:absolute; right:-2px; bottom:calc(var(--u) * -.85); border-left:calc(var(--u) * 1.2) solid #333; border-top:calc(var(--u) * .75) solid transparent; border-bottom:calc(var(--u) * .75) solid transparent; }
 .slide-card--deck .dk-arr small{ display:block; font-size:calc(var(--u) * 1.6); color:#2563EB; font-weight:600; line-height:1.5; }
 /* 원리합계 공식 */
-.slide-card--deck .dk-formula{ margin-top:calc(var(--u) * 6) !important; text-align:center; font-size:calc(var(--u) * 4.6); font-family:'Times New Roman', serif; }
+.slide-card--deck .dk-formula{ margin-top:calc(var(--u) * 6) !important; text-align:center; font-size:calc(var(--u) * 4.6); font-family:var(--font-math); }
 .slide-card--deck .dk-formula .blank-answer{ min-width:calc(var(--u) * 26); font-family:inherit; }
-.slide-card--deck .dk-formula i, .slide-card--deck .dk-list i{ font-family:'Times New Roman', serif; font-style:italic; }
+.slide-card--deck .dk-formula i, .slide-card--deck .dk-list i{ font-family:var(--font-math); font-style:italic; }
 /* 긴 문제 묶음 */
 .slide-card--deck .dk-probset{ margin-top:calc(var(--u) * 2.4); }
 .slide-card--deck .dk-probset p{ font-size:calc(var(--u) * 2.2); font-weight:600; line-height:1.7; word-break:keep-all; margin-bottom:calc(var(--u) * 2.4) !important; padding-left:2em; text-indent:-2em; }
@@ -2422,7 +2423,7 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-pics{ display:flex; justify-content:space-around; align-items:center; margin-top:calc(var(--u) * 5); font-size:calc(var(--u) * 16); line-height:1; }
 /* 현재가치 공식 표 */
 .slide-card--deck .dk-table--pv .dk-th{ font-size:calc(var(--u) * 2.4); }
-.slide-card--deck .dk-formula-td{ font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3.8); }
+.slide-card--deck .dk-formula-td{ font-family:var(--font-math); font-size:calc(var(--u) * 3.8); }
 .slide-card--deck .dk-formula-td .blank-answer{ min-width:calc(var(--u) * 18); font-family:inherit; padding:calc(var(--u) * .8) calc(var(--u) * 1.6); }
 .slide-card--deck .dk-formula .blank-answer:has(.dk-mfrac), .slide-card--deck .dk-formula-td .blank-answer{ line-height:1.25; }
 /* (가)/(나) 제안 상자 */
@@ -2587,7 +2588,7 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-graph .dk-axis{ fill:none; stroke:#222; stroke-width:1.1; }
 .slide-card--deck .dk-graph .dk-axis-head{ fill:#222; }
 .slide-card--deck .dk-graph .blank-answer{ border:none !important; background:none !important; box-shadow:none !important; padding:0; margin:0; min-width:0; }
-.slide-card--deck .blank-answer.dk-glabel{ position:absolute; font-size:calc(var(--u) * 3); font-weight:900; font-family:'Times New Roman', serif; line-height:1; min-width:1.2em; text-align:center; }
+.slide-card--deck .blank-answer.dk-glabel{ position:absolute; font-size:calc(var(--u) * 3); font-weight:900; font-family:var(--font-math); line-height:1; min-width:1.2em; text-align:center; }
 .slide-card--deck .blank-answer.dk-glabel:not(.is-revealed){ outline:calc(var(--u) * .16) dashed rgba(45,106,79,.35); border-radius:.2em; }
 .slide-card--deck .dk-glabel--x{ right:-4%; top:94%; }
 .slide-card--deck .dk-glabel--y{ left:-9%; top:-3%; }
@@ -2600,7 +2601,7 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-cost-ex{ display:flex; justify-content:center; flex-wrap:wrap; gap:calc(var(--u) * 1.2); border-top:1px dashed #C9D6CE; }
 .slide-card--deck .dk-sqrt{ white-space:nowrap; }
 .slide-card--deck .dk-sqrt > span{ border-top:calc(var(--u) * .18) solid currentColor; padding:0 .1em; }
-.slide-card--deck .dk-pformula{ text-align:center; font-family:'Times New Roman', serif; font-size:calc(var(--u) * 2.8) !important; }
+.slide-card--deck .dk-pformula{ text-align:center; font-family:var(--font-math); font-size:calc(var(--u) * 2.8) !important; }
 .slide-card--deck table.dk-ptable--cost{ width:100%; table-layout:fixed; margin-top:0; font-size:calc(var(--u) * 1.9); }
 .slide-card--deck table.dk-ptable--cost th, .slide-card--deck table.dk-ptable--cost td{ padding:calc(var(--u) * .7) calc(var(--u) * .4); }
 .slide-card--deck .dk-probnote{ font-size:calc(var(--u) * 2.2); font-weight:600; margin-top:calc(var(--u) * 1.6) !important; }
@@ -2644,9 +2645,9 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .dk-sgraph .g-line{ stroke-width:1; }
 .dk-sgraph .g-line:not([stroke]){ stroke:#222; }
 .dk-sgraph .g-dash{ fill:none; stroke:#555; stroke-width:.35; stroke-dasharray:1.4 1; }
-.dk-sgraph .g-v{ font:italic 5.2px 'Times New Roman', serif; fill:#222; }
+.dk-sgraph .g-v{ font:italic 5.2px var(--font-math); fill:#222; }
 .dk-sgraph .g-sub{ font-size:3.4px; font-style:normal; }
-.dk-sgraph .g-o{ font:5px 'Times New Roman', serif; fill:#222; }
+.dk-sgraph .g-o{ font:5px var(--font-math); fill:#222; }
 .dk-sgraph .g-k{ font-size:4.2px; font-weight:700; }
 .slide-card--deck .dk-fn-axes b{ font-weight:900; }
 .slide-card--deck .dk-oxq{ font-size:calc(var(--u) * 2.6); font-weight:800; margin-top:calc(var(--u) * 3) !important; }
@@ -2705,7 +2706,7 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-survey li{ position:relative; padding-left:calc(var(--u) * 3.2); font-size:calc(var(--u) * 1.6); font-weight:600; line-height:1.3; }
 .slide-card--deck .dk-survey li::before{ content:''; position:absolute; left:0; top:50%; transform:translateY(-50%); width:calc(var(--u) * 2.2); height:calc(var(--u) * 2.2); border:1px solid #999; border-radius:50%; }
 .slide-card--deck .dk-list--mu > li{ margin-bottom:calc(var(--u) * 3.4); }
-.slide-card--deck .blank-answer.dk-mu{ font-family:'Times New Roman', serif; font-size:1.5em; min-width:6em; color:transparent; }
+.slide-card--deck .blank-answer.dk-mu{ font-family:var(--font-math); font-size:1.5em; min-width:6em; color:transparent; }
 .slide-card--deck .blank-answer.dk-mu.is-revealed{ color:#1E3A8A; }
 @media (max-width:640px){ .slide-card--deck .dk-survey{ width:100%; } }
 .slide-card--deck .dk-fn--low:not(.dk-fn--chg){ margin-top:calc(var(--u) * 1); }
@@ -2716,7 +2717,7 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-eqline .blank-answer.dk-mu{ font-size:1.3em; min-width:7em; }
 .slide-card--deck .dk-fn--eq{ grid-template-columns:minmax(0, 1fr) calc(var(--u) * 36); margin-top:calc(var(--u) * 1); align-items:center; }
 .slide-card--deck .dk-fn--eq .dk-fn-list{ margin-top:0; }
-.dk-sgraph .g-v2{ font:italic 4.2px 'Times New Roman', serif; fill:#222; }
+.dk-sgraph .g-v2{ font:italic 4.2px var(--font-math); fill:#222; }
 .dk-sgraph .g-k2{ font-size:3.6px; font-weight:600; fill:#222; font-style:normal; }
 .dk-sgraph .g-kb{ paint-order:stroke; stroke:#fff; stroke-width:1.4px; }
 .slide-card--deck .dk-excess{ display:grid; grid-template-columns:calc(var(--u) * 46) minmax(0, 1fr); gap:calc(var(--u) * 4); align-items:center; margin-top:calc(var(--u) * 1); }
@@ -2793,23 +2794,23 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-ineqs{ display:grid; grid-template-columns:1fr 1fr; margin-top:calc(var(--u) * 1.5); }
 .slide-card--deck .dk-ineqs > div{ display:flex; flex-direction:column; align-items:center; }
 .slide-card--deck .dk-ineqs > div + div{ border-left:calc(var(--u) * .2) solid #222; }
-.slide-card--deck .dk-ineq-h{ width:100%; text-align:center; font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3.4); padding-bottom:calc(var(--u) * .8); border-bottom:calc(var(--u) * .2) solid #222; }
+.slide-card--deck .dk-ineq-h{ width:100%; text-align:center; font-family:var(--font-math); font-size:calc(var(--u) * 3.4); padding-bottom:calc(var(--u) * .8); border-bottom:calc(var(--u) * .2) solid #222; }
 .slide-card--deck .blank-answer.dk-ineq{ position:relative; display:block; width:calc(var(--u) * 30); aspect-ratio:1; min-width:0; margin:calc(var(--u) * 1.5) 0 0; padding:0; background:none; }
 .slide-card--deck .blank-answer.dk-ineq svg{ position:absolute; inset:0; width:100%; height:100%; }
 .slide-card--deck .blank-answer.dk-ineq:not(.is-revealed) svg{ visibility:hidden; }
 .slide-card--deck .blank-answer.dk-ineq.is-revealed{ border-color:transparent; background:none; box-shadow:none; }
 .slide-card--deck .blank-answer.dk-ineq.is-revealed svg{ animation:dk-pop .4s ease; }
 @keyframes dk-pop{ from{ opacity:0; transform:scale(.96); } to{ opacity:1; transform:none; } }
-.slide-card--deck .dk-ineq .g-iv, .slide-card--deck .dk-sgraph .g-iv{ font:italic 6px 'Times New Roman', serif; fill:#222; }
-.slide-card--deck .dk-ineq .g-io, .slide-card--deck .dk-sgraph .g-io{ font:5.5px 'Times New Roman', serif; fill:#222; }
+.slide-card--deck .dk-ineq .g-iv, .slide-card--deck .dk-sgraph .g-iv{ font:italic 6px var(--font-math); fill:#222; }
+.slide-card--deck .dk-ineq .g-io, .slide-card--deck .dk-sgraph .g-io{ font:5.5px var(--font-math); fill:#222; }
 .slide-card--deck .dk-sgraph .g-ivD{ fill:#15803D; font-size:7px; }
 .slide-card--deck .dk-sgraph .g-ivS{ fill:#2563EB; font-size:7px; }
-.slide-card--deck .dk-sgraph .g-ik{ font:italic 5.4px 'Times New Roman', serif; fill:#E03131; }
+.slide-card--deck .dk-sgraph .g-ik{ font:italic 5.4px var(--font-math); fill:#E03131; }
 .slide-card--deck .dk-list--18{ margin-top:calc(var(--u) * 3); }
 .slide-card--deck .dk-list--18 > li{ font-size:calc(var(--u) * 2.6); margin-bottom:calc(var(--u) * 2.4); }
 .slide-card--deck .nw{ white-space:nowrap; }
 @media (min-width:1025px){ .slide-card--deck .dk-fn--3d .dk-list--18 > li{ white-space:nowrap; } }
-.slide-card--deck .dk-syss{ display:grid; grid-template-columns:repeat(4, auto); justify-content:space-between; gap:calc(var(--u) * 2); margin-top:calc(var(--u) * 2.4); font-family:'Times New Roman', serif; font-size:calc(var(--u) * 2.8); }
+.slide-card--deck .dk-syss{ display:grid; grid-template-columns:repeat(4, auto); justify-content:space-between; gap:calc(var(--u) * 2); margin-top:calc(var(--u) * 2.4); font-family:var(--font-math); font-size:calc(var(--u) * 2.8); }
 .slide-card--deck .dk-sys{ display:flex; align-items:center; gap:calc(var(--u) * .8); }
 .slide-card--deck .dk-sys-b{ display:flex; flex-direction:column; gap:calc(var(--u) * .8); padding-left:calc(var(--u) * 1.2); border-left:calc(var(--u) * .22) solid #222; border-radius:calc(var(--u) * 1.4) 0 0 calc(var(--u) * 1.4); white-space:nowrap; }
 .slide-card--deck .dk-fn--3d{ display:grid; grid-template-columns:minmax(0, 1fr) calc(var(--u) * 28); gap:calc(var(--u) * 2); align-items:start; }
@@ -2841,14 +2842,14 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-list--19 > li{ font-size:calc(var(--u) * 2.5); margin-bottom:calc(var(--u) * 2.2); line-height:1.7; }
 .slide-card--deck .dk-list--2c{ display:grid; grid-template-columns:auto auto; justify-content:start; column-gap:calc(var(--u) * 8); }
 .slide-card--deck .dk-list--2c > li:first-child{ grid-column:1 / -1; }
-.slide-card--deck .dk-m19{ font-family:'Times New Roman', serif; font-size:1.15em; }
+.slide-card--deck .dk-m19{ font-family:var(--font-math); font-size:1.15em; }
 .slide-card--deck .dk-m19--k{ font-size:1.05em; font-weight:400; }
 .slide-card--deck .dk-lp{ display:grid; grid-template-columns:minmax(0, 1fr) calc(var(--u) * 34); gap:calc(var(--u) * 3); align-items:start; }
 .slide-card--deck .dk-lp .dk-sgraph, .slide-card--deck .dk-lpc .dk-sgraph{ margin-top:calc(var(--u) * 1.5); }
 .slide-card--deck .dk-lpc{ display:flex; justify-content:center; }
 .slide-card--deck .dk-lpc .dk-sgraph{ width:calc(var(--u) * 48); }
-.slide-card--deck .dk-lpg .g-iv{ font:italic 6px 'Times New Roman', serif; fill:#222; }
-.slide-card--deck .dk-lpg .g-io{ font:5.5px 'Times New Roman', serif; fill:#222; }
+.slide-card--deck .dk-lpg .g-iv{ font:italic 6px var(--font-math); fill:#222; }
+.slide-card--deck .dk-lpg .g-io{ font:5.5px var(--font-math); fill:#222; }
 @media (max-width:1024px){
   .slide-card--deck .dk-lp{ grid-template-columns:1fr; }
   .slide-card--deck .dk-lp .dk-sgraph{ width:calc(var(--u) * 36); max-width:100%; margin:calc(var(--u) * 1) auto 0; }
@@ -2860,7 +2861,7 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-ugraph{ width:calc(var(--u) * 30); margin:calc(var(--u) * .6) auto; }
 .slide-card--deck .dk-sgraph .g-ivB{ fill:#2563EB; }
 .slide-card--deck .dk-sgraph .g-ivG{ fill:#15803D; }
-.slide-card--deck .dk-uformula{ text-align:center; font-family:'Times New Roman', serif; font-size:1.15em; margin:calc(var(--u) * .6) 0 !important; }
+.slide-card--deck .dk-uformula{ text-align:center; font-family:var(--font-math); font-size:1.15em; margin:calc(var(--u) * .6) 0 !important; }
 .slide-card--deck .dk-talk{ display:grid; gap:calc(var(--u) * 1.2); margin:calc(var(--u) * 1.2) 0; }
 .slide-card--deck .dk-talk p{ display:grid; grid-template-columns:calc(var(--u) * 9) 1fr; align-items:center; gap:calc(var(--u) * 1.5); margin:0 !important; }
 .slide-card--deck .dk-talk-who{ display:flex; flex-direction:column; align-items:center; font-weight:800; }
@@ -2884,13 +2885,13 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 }
 
 /* ===== 21차시: 행렬의 연산 1 ===== */
-.slide-card--deck .dk-mat{ display:inline-grid; grid-template-columns:repeat(var(--c), auto); column-gap:1em; row-gap:.15em; padding:.12em .55em; margin:0 .12em; position:relative; vertical-align:middle; font-family:'Times New Roman', serif; line-height:1.15; text-align:center; }
+.slide-card--deck .dk-mat{ display:inline-grid; grid-template-columns:repeat(var(--c), auto); column-gap:1em; row-gap:.15em; padding:.12em .55em; margin:0 .12em; position:relative; vertical-align:middle; font-family:var(--font-math); line-height:1.15; text-align:center; }
 .slide-card--deck .dk-mat::before, .slide-card--deck .dk-mat::after{ content:''; position:absolute; top:0; bottom:0; width:.38em; border:.07em solid currentColor; }
 .slide-card--deck .dk-mat::before{ left:0; border-right:none; border-radius:.55em 0 0 .55em / 50% 0 0 50%; }
 .slide-card--deck .dk-mat::after{ right:0; border-left:none; border-radius:0 .55em .55em 0 / 0 50% 50% 0; }
 .slide-card--deck .dk-mat sub{ font-style:normal; font-size:.62em; }
 .slide-card--deck .blank-answer:not(.is-revealed) .dk-mat::before, .slide-card--deck .blank-answer:not(.is-revealed) .dk-mat::after{ border-color:transparent; }
-.slide-card--deck .dk-mb{ font-family:'Times New Roman', serif; min-width:5em; }
+.slide-card--deck .dk-mb{ font-family:var(--font-math); min-width:5em; }
 .slide-card--deck .dk-mb.dk-mbm{ display:inline-block; vertical-align:middle; padding:.15em .3em; }
 .slide-card--deck .dk-mdef{ display:grid; grid-template-columns:minmax(0, 1fr) calc(var(--u) * 28); gap:calc(var(--u) * 2); align-items:center; }
 .slide-card--deck .dk-list--mdef > li{ font-size:calc(var(--u) * 2.3); margin-bottom:calc(var(--u) * 1.8); }
@@ -2898,17 +2899,17 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .blank-answer.dk-mk-note{ min-width:0; font-size:.85em; padding:0 .4em; }
 .slide-card--deck .dk-mdiag .g-ml text{ font-size:4.3px; fill:#333; text-anchor:middle; }
 .slide-card--deck .dk-mdiag .g-ml text:nth-child(n+4){ text-anchor:start; }
-.slide-card--deck .dk-mdiag .g-mv text{ font:5.4px 'Times New Roman', serif; fill:#222; text-anchor:middle; }
+.slide-card--deck .dk-mdiag .g-mv text{ font:5.4px var(--font-math); fill:#222; text-anchor:middle; }
 .slide-card--deck .dk-mpara{ font-size:calc(var(--u) * 2.5); font-weight:700; line-height:1.9; margin-top:calc(var(--u) * 3) !important; }
-.slide-card--deck .dk-meq{ text-align:center; font-family:'Times New Roman', serif; font-size:calc(var(--u) * 4.2); margin-top:calc(var(--u) * 4) !important; }
+.slide-card--deck .dk-meq{ text-align:center; font-family:var(--font-math); font-size:calc(var(--u) * 4.2); margin-top:calc(var(--u) * 4) !important; }
 .slide-card--deck .dk-meq--l{ text-align:left; font-size:calc(var(--u) * 2.9); margin-top:calc(var(--u) * 2.6) !important; }
-.slide-card--deck .dk-mrows{ list-style:none; margin:calc(var(--u) * 2.6) 0 0; padding:0; font-family:'Times New Roman', serif; font-size:calc(var(--u) * 2.9); }
+.slide-card--deck .dk-mrows{ list-style:none; margin:calc(var(--u) * 2.6) 0 0; padding:0; font-family:var(--font-math); font-size:calc(var(--u) * 2.9); }
 .slide-card--deck .dk-mrows li{ display:flex; align-items:center; gap:calc(var(--u) * 1.4); margin-bottom:calc(var(--u) * 2.2); }
 .slide-card--deck .dk-mrows--big li{ margin-bottom:calc(var(--u) * 3.6); }
 .slide-card--deck .dk-mn{ font-family:var(--font, inherit); font-size:.8em; }
 .slide-card--deck .dk-mx{ flex-wrap:wrap; }
 .slide-card--deck .dk-mx u{ font-family:'Pretendard', sans-serif; font-weight:700; font-size:.85em; }
-.slide-card--deck .dk-mprobs{ display:grid; grid-template-columns:repeat(3, auto); justify-content:space-between; gap:calc(var(--u) * 2); margin-top:calc(var(--u) * 1.5); font-family:'Times New Roman', serif; font-size:calc(var(--u) * 2.6); }
+.slide-card--deck .dk-mprobs{ display:grid; grid-template-columns:repeat(3, auto); justify-content:space-between; gap:calc(var(--u) * 2); margin-top:calc(var(--u) * 1.5); font-family:var(--font-math); font-size:calc(var(--u) * 2.6); }
 .slide-card--deck .dk-mprobs--4{ grid-template-columns:repeat(4, auto); }
 .slide-card--deck .dk-mprobs p span{ font-family:inherit; margin-right:.3em; }
 .slide-card--deck .dk-probset .dk-mat{ font-size:1.05em; }
@@ -2933,15 +2934,15 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-mq{ font-size:calc(var(--u) * 2.4); font-weight:700; line-height:1.75; word-break:keep-all; margin-top:calc(var(--u) * 2.6) !important; }
 .slide-card--deck .dk-mq--n{ font-weight:600; }
 .slide-card--deck .dk-mq--c{ display:flex; align-items:center; flex-wrap:wrap; gap:.3em 1em; }
-.slide-card--deck .dk-mqm{ font-family:'Times New Roman', serif; font-size:1.2em; font-weight:400; white-space:nowrap; }
+.slide-card--deck .dk-mqm{ font-family:var(--font-math); font-size:1.2em; font-weight:400; white-space:nowrap; }
 .slide-card--deck .dk-tcap{ font-size:calc(var(--u) * 2.1); font-weight:700; margin:0 0 calc(var(--u) * 1) !important; }
 .slide-card--deck .dk-grid--mt{ margin-top:0; }
 .slide-card--deck .dk-grid--mt th, .slide-card--deck .dk-grid--mt td{ padding:calc(var(--u) * 1) calc(var(--u) * 1); }
 .slide-card--deck .dk-meq--ab .blank-answer + .blank-answer{ margin-left:0; }
 .slide-card--deck .dk-mcase{ display:grid; grid-template-columns:auto 1fr; align-items:center; gap:calc(var(--u) * 6); margin-top:calc(var(--u) * 2.6); }
-.slide-card--deck .dk-mcase-l{ font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3); }
+.slide-card--deck .dk-mcase-l{ font-family:var(--font-math); font-size:calc(var(--u) * 3); }
 .slide-card--deck .dk-mcase-l p{ margin:0 0 calc(var(--u) * 1.6) !important; white-space:nowrap; }
-.slide-card--deck .dk-mcase-r{ font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3.2); text-align:center; }
+.slide-card--deck .dk-mcase-r{ font-family:var(--font-math); font-size:calc(var(--u) * 3.2); text-align:center; }
 .slide-card--deck .dk-mcase-r b{ font-family:inherit; }
 .slide-card--deck .dk-list--mc{ margin-top:calc(var(--u) * 3.4); }
 .slide-card--deck .dk-list--mc > li{ font-size:calc(var(--u) * 2.5); margin-bottom:calc(var(--u) * 2.6); }
@@ -2959,17 +2960,17 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 }
 
 /* ===== 23차시: 역행렬 ===== */
-.slide-card--deck .dk-mt{ font-family:'Times New Roman', serif; white-space:nowrap; font-weight:400; font-size:1.1em; }
-.slide-card--deck .dk-mf{ display:inline-flex; flex-direction:column; vertical-align:middle; text-align:center; font-family:'Times New Roman', serif; margin:0 .15em; }
+.slide-card--deck .dk-mt{ font-family:var(--font-math); white-space:nowrap; font-weight:400; font-size:1.1em; }
+.slide-card--deck .dk-mf{ display:inline-flex; flex-direction:column; vertical-align:middle; text-align:center; font-family:var(--font-math); margin:0 .15em; }
 .slide-card--deck .dk-mf > span{ display:block; padding:0 .2em; line-height:1.25; white-space:nowrap; }
 .slide-card--deck .dk-mf > span:first-child{ border-bottom:.06em solid currentColor; }
 .slide-card--deck .blank-answer:not(.is-revealed) .dk-mf > span:first-child{ border-color:transparent; }
-.slide-card--deck .dk-minvbig{ text-align:center; font-family:'Times New Roman', serif; font-size:calc(var(--u) * 9); margin-top:calc(var(--u) * 3) !important; line-height:1.2; }
+.slide-card--deck .dk-minvbig{ text-align:center; font-family:var(--font-math); font-size:calc(var(--u) * 9); margin-top:calc(var(--u) * 3) !important; line-height:1.2; }
 .slide-card--deck .dk-minvw{ display:inline-flex; flex-direction:column; align-items:center; vertical-align:top; }
-.slide-card--deck .dk-minvw .blank-answer{ font-family:'Times New Roman', serif; min-width:2.2em; }
+.slide-card--deck .dk-minvw .blank-answer{ font-family:var(--font-math); min-width:2.2em; }
 .slide-card--deck .dk-minv-note{ font-size:.38em; margin-top:.1em; min-width:4em !important; }
 .slide-card--deck .dk-minv-note em{ font-style:italic; }
-.slide-card--deck .dk-minv > li{ font-family:'Times New Roman', serif; }
+.slide-card--deck .dk-minv > li{ font-family:var(--font-math); }
 .slide-card--deck .dk-minv .dk-mnt{ font-family:inherit; font-size:.85em; white-space:nowrap; }
 .slide-card--deck .dk-mprobs--2{ grid-template-columns:repeat(2, auto); }
 @media (max-width:1024px){
@@ -2978,18 +2979,18 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
   .slide-card--deck .dk-minv .dk-mnt{ white-space:normal; display:block; }
 }
 .slide-card--deck .dk-mat, .slide-card--deck .dk-mat > span, .slide-card--deck .dk-mf, .slide-card--deck .dk-mf > span{ text-indent:0; }
-.slide-card--deck .dk-minv-note em{ font-style:italic !important; font-family:'Times New Roman', serif; }
+.slide-card--deck .dk-minv-note em{ font-style:italic !important; font-family:var(--font-math); }
 
 /* ===== 24차시: 역행렬과 경제 현상 ===== */
 .slide-card--deck .dk-mqa{ display:flex; align-items:center; gap:calc(var(--u) * 4); flex-wrap:wrap; }
-.slide-card--deck .dk-mqa-a{ font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3.6); margin-top:calc(var(--u) * 2.6) !important; }
+.slide-card--deck .dk-mqa-a{ font-family:var(--font-math); font-size:calc(var(--u) * 3.6); margin-top:calc(var(--u) * 2.6) !important; }
 .slide-card--deck .dk-tables--sm{ margin-top:calc(var(--u) * 2); }
 .slide-card--deck .dk-grid--sm th, .slide-card--deck .dk-grid--sm td{ font-size:calc(var(--u) * 2.1); padding:calc(var(--u) * .6) calc(var(--u) * .8); }
 .slide-card--deck .dk-tables--x{ grid-template-columns:1fr; justify-items:center; margin-top:calc(var(--u) * 2); }
 .slide-card--deck .dk-tables--x > div{ width:60%; }
 .slide-card--deck .dk-grid--x th, .slide-card--deck .dk-grid--x td{ font-size:calc(var(--u) * 2.1); padding:calc(var(--u) * .6) calc(var(--u) * .8); height:calc(var(--u) * 4); }
 .slide-card--deck .dk-grid td{ position:relative; }
-.slide-card--deck .dk-tlab{ position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3.6); color:#E03131; font-weight:400; pointer-events:none; }
+.slide-card--deck .dk-tlab{ position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); font-family:var(--font-math); font-size:calc(var(--u) * 3.6); color:#E03131; font-weight:400; pointer-events:none; }
 .slide-card--deck .dk-mko{ font-family:'Pretendard', sans-serif; font-size:.7em; font-weight:800; margin-left:.4em; }
 @media (max-width:1024px){
   .slide-card--deck .dk-tables--x > div{ width:100%; }
@@ -2998,7 +2999,7 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-mat .dk-mf > span{ line-height:1.1; }
 
 /* ===== 25차시: 연립일차방정식 ===== */
-.slide-card--deck .dk-sys{ display:inline-flex; flex-direction:column; vertical-align:middle; position:relative; padding-left:.65em; font-family:'Times New Roman', serif; text-indent:0; line-height:1.25; text-align:left; }
+.slide-card--deck .dk-sys{ display:inline-flex; flex-direction:column; vertical-align:middle; position:relative; padding-left:.65em; font-family:var(--font-math); text-indent:0; line-height:1.25; text-align:left; }
 .slide-card--deck .dk-sys::before{ content:'{'; position:absolute; left:0; top:50%; font-size:2.2em; line-height:1; transform:translateY(-54%) scaleX(.7); transform-origin:left center; font-weight:300; }
 .slide-card--deck .dk-sys > span{ white-space:nowrap; }
 .slide-card--deck .dk-mabx{ display:flex; justify-content:space-around; flex-wrap:wrap; gap:calc(var(--u) * 3); font-size:calc(var(--u) * 3.6); margin-top:calc(var(--u) * 6) !important; }
@@ -3013,7 +3014,7 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 /* ===== 26차시: 연립일차방정식과 경제 현상 ===== */
 .slide-card--deck .dk-mctx{ display:grid; grid-template-columns:1fr auto; gap:calc(var(--u) * 3); align-items:center; margin-top:calc(var(--u) * 2) !important; }
 .slide-card--deck .dk-mctx p{ font-size:calc(var(--u) * 1.95); font-weight:500; line-height:1.65; word-break:keep-all; margin:0 0 calc(var(--u) * .4) !important; }
-.slide-card--deck .dk-mctx .dk-mctx-c{ text-align:center; font-family:'Times New Roman', serif; font-size:calc(var(--u) * 2.2); }
+.slide-card--deck .dk-mctx .dk-mctx-c{ text-align:center; font-family:var(--font-math); font-size:calc(var(--u) * 2.2); }
 .slide-card--deck .dk-mctx .dk-grid{ width:auto; }
 .slide-card--deck .dk-mctx-emo{ font-size:calc(var(--u) * 9); line-height:1; }
 .slide-card--deck .dk-mstep{ font-size:calc(var(--u) * 2.4); font-weight:800; margin-top:calc(var(--u) * 2.4) !important; }
@@ -3045,3 +3046,33 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
   .slide-card--deck .dk-exam--u3{ font-size:calc(var(--u) * 2.55); }
 }
 .slide-card--deck .dk-exam .nw{ white-space:nowrap; }
+
+/* ===== 표지: 제목 줄 수와 상관없이 카드 위아래 정가운데 (컴퓨터) ===== */
+@media (min-width:1025px){
+  .slide-card--deck .dk-cover{
+    position:absolute; left:0; right:0; top:0; bottom:-4.8rem; margin:0 !important; padding:0 calc(var(--u) * 6);
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+  }
+}
+/* 휴대폰·아이패드: 표지를 카드 위아래 가운데로 */
+@media (max-width:1024px){
+  .slide-card--deck .slide-body:has(> .dk-cover){ align-self:stretch; flex:1 1 auto; min-height:calc(100% - 5rem); display:flex; flex-direction:column; justify-content:center; }
+  .slide-card--deck .slide-body > .dk-cover{ padding-top:0; padding-bottom:0; }
+}
+
+/* ===== 수식 글꼴: 1~3단원 모든 수식은 Cambria(Math) 계열로 통일 =====
+   Cambria와 Cambria Math는 글자 모양이 같고, Cambria는 줄 높이가 정상이라 앞에 둠.
+   한글은 이 글꼴들에 없어서 자동으로 Pretendard·맑은 고딕으로 나옴. */
+.slide-card--deck i,
+.slide-card--deck .dk-formula, .slide-card--deck .dk-pformula, .slide-card--deck .dk-uformula,
+.slide-card--deck .dk-mfrac, .slide-card--deck .dk-frac, .slide-card--deck .dk-calc,
+.slide-card--deck .dk-ineqs, .slide-card--deck .dk-ineq-h, .slide-card--deck .dk-eq-li,
+.slide-card--deck .dk-meq, .slide-card--deck .dk-mt, .slide-card--deck .dk-mat,
+.slide-card--deck .dk-mf, .slide-card--deck .dk-sys, .slide-card--deck .dk-ex-f, .slide-card--deck .dk-m{ font-family:var(--font-math); }
+.slide-card--deck i{ font-style:italic; }
+.slide-card--deck svg text{ font-family:var(--font-math); }
+/* 자동 맞춤: 쪽수 표시에 닿는 장만 --fit(0.8~1)만큼 글자 단위를 줄임 (script.js fitDeck) */
+@media (min-width:1025px){
+  .slide-card--deck .slide-body{ --u:calc(min(100cqw, 177.78cqh) / 100 * var(--fit, 1)); }
+}
+.dk-measuring, .dk-measuring *{ animation:none !important; transition:none !important; }
