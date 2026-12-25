@@ -2996,3 +2996,16 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 }
 .slide-card--deck .dk-mat .dk-mf{ font-size:.72em; }
 .slide-card--deck .dk-mat .dk-mf > span{ line-height:1.1; }
+
+/* ===== 25차시: 연립일차방정식 ===== */
+.slide-card--deck .dk-sys{ display:inline-flex; flex-direction:column; vertical-align:middle; position:relative; padding-left:.65em; font-family:'Times New Roman', serif; text-indent:0; line-height:1.25; text-align:left; }
+.slide-card--deck .dk-sys::before{ content:'{'; position:absolute; left:0; top:50%; font-size:2.2em; line-height:1; transform:translateY(-54%) scaleX(.7); transform-origin:left center; font-weight:300; }
+.slide-card--deck .dk-sys > span{ white-space:nowrap; }
+.slide-card--deck .dk-mabx{ display:flex; justify-content:space-around; flex-wrap:wrap; gap:calc(var(--u) * 3); font-size:calc(var(--u) * 3.6); margin-top:calc(var(--u) * 6) !important; }
+.slide-card--deck .dk-mabx > span{ white-space:nowrap; }
+.slide-card--deck .dk-msol{ margin-top:calc(var(--u) * 4); }
+.slide-card--deck .dk-msol > li{ font-size:calc(var(--u) * 2.6); margin-bottom:calc(var(--u) * 3.4); }
+@media (max-width:1024px){
+  .slide-card--deck .dk-mabx{ justify-content:flex-start; font-size:calc(var(--u) * 3); }
+}
+.slide-card--deck .dk-sys{ align-items:flex-start; } .slide-card--deck .dk-sys > span{ text-align:left !important; display:block; }

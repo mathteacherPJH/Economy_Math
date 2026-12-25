@@ -4324,9 +4324,113 @@ const CURRICULUM = [
       {
         title: '역행렬과 연립일차방정식 1',
         slides: [
+          // ---- 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHXxK_NpEw/EgXvkMddrvrkTPLKsCbtZA/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">25차시</p>
+                <p class="dk-cover-title">역행렬과<br>연립일차방정식 1</p>
+                <p class="dk-cover-sub">3단원 - 행렬과 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>역행렬과 연립일차방정식</li>
+                <li><span>02</span>연립일차방정식의 해의 존재성</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬과 연립일차방정식</h2>
+              <p class="dk-sub">연립일차방정식의 행렬 표현</p>
+              <p class="dk-mq">연립일차방정식 <span class="dk-mt"><span class="dk-sys"><span><i>a</i><i>x</i> + <i>b</i><i>y</i> = <i>p</i></span><span><i>c</i><i>x</i> + <i>d</i><i>y</i> = <i>q</i></span></span></span>를 행렬로 표현하면 <span class="blank-answer dk-mb" data-order="1"><i>A</i><i>X</i> = <i>B</i></span>이다.</p>
+              <p class="dk-meq dk-mabx"><span><i>A</i> = <span class="blank-answer dk-mb dk-mbm" data-order="2"><span class="dk-mat" style="--c:2"><span><i>a</i></span><span><i>b</i></span><span><i>c</i></span><span><i>d</i></span></span></span></span><span><i>X</i> = <span class="blank-answer dk-mb dk-mbm" data-order="3"><span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span></span></span><span><i>B</i> = <span class="blank-answer dk-mb dk-mbm" data-order="4"><span class="dk-mat" style="--c:1"><span><i>p</i></span><span><i>q</i></span></span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬과 연립일차방정식</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 다음 연립일차방정식을 행렬을 활용하여 <span class="dk-mt"><i>A</i><i>X</i> = <i>B</i></span>꼴로 나타내시오.</p>
+              </div>
+              <div class="dk-mprobs"><p><span>(1)</span> <span class="dk-sys"><span>5<i>x</i> + 7<i>y</i> = 32</span><span>4<i>x</i> − 3<i>y</i> = 1</span></span></p><p><span>(2)</span> <span class="dk-sys"><span>6<i>x</i> − 11<i>y</i> = −8</span><span>9<i>x</i> + 2<i>y</i> = 41</span></span></p><p><span>(3)</span> <span class="dk-sys"><span>8<i>x</i> + 3<i>y</i> = 50</span><span>−5<i>x</i> + 12<i>y</i> = 7</span></span></p></div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬과 연립일차방정식</h2>
+              <p class="dk-sub">역행렬을 활용한 연립일차방정식의 풀이</p>
+              <p class="dk-mq">연립일차방정식 <span class="dk-mt"><span class="dk-mat" style="--c:2"><span><i>a</i></span><span><i>b</i></span><span><i>c</i></span><span><i>d</i></span></span> <span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span> = <span class="dk-mat" style="--c:1"><span><i>p</i></span><span><i>q</i></span></span></span>에 대해 <span class="dk-mt"><i>A</i> = <span class="dk-mat" style="--c:2"><span><i>a</i></span><span><i>b</i></span><span><i>c</i></span><span><i>d</i></span></span></span>, <span class="dk-mt">det <i>A</i> ≠ 0</span>이면</p>
+              <p class="dk-meq"><span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mf"><span>1</span><span>det <i>A</i></span></span> <span class="dk-mat" style="--c:2"><span><i>d</i></span><span>−<i>b</i></span><span>−<i>c</i></span><span><i>a</i></span></span> <span class="dk-mat" style="--c:1"><span><i>p</i></span><span><i>q</i></span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬과 연립일차방정식</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제]</b> 다음 연립일차방정식을 행렬로 나타낸 뒤, 역행렬을 활용하여 해를 구하시오.</p>
+              </div>
+              <div class="dk-mprobs"><p><span>(1)</span> <span class="dk-sys"><span>2<i>x</i> − 3<i>y</i> = −2</span><span><i>x</i> − <i>y</i> = 1</span></span></p><p><span>(2)</span> <span class="dk-sys"><span><i>x</i> − 2<i>y</i> = 5</span><span>−<i>x</i> + 3<i>y</i> = −6</span></span></p><p><span>(3)</span> <span class="dk-sys"><span>2<i>x</i> + 3<i>y</i> = −5</span><span>−<i>x</i> + 2<i>y</i> = −8</span></span></p></div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식의 해의 존재성</h2>
+              <p class="dk-sub">행렬식에 따른 해의 개수</p>
+              <p class="dk-mq">연립일차방정식 <span class="dk-mt"><span class="dk-mat" style="--c:2"><span><i>a</i></span><span><i>b</i></span><span><i>c</i></span><span><i>d</i></span></span> <span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span> = <span class="dk-mat" style="--c:1"><span><i>p</i></span><span><i>q</i></span></span></span>에 대해 다음이 성립한다. (단, <span class="dk-mt"><i>A</i> = <span class="dk-mat" style="--c:2"><span><i>a</i></span><span><i>b</i></span><span><i>c</i></span><span><i>d</i></span></span></span>)</p>
+              <ol class="dk-mrows dk-msol">
+                <li><span class="dk-mn">①</span><span class="dk-mx"><span class="dk-mt">det <i>A</i> ≠ 0</span> 이면, <span class="blank-answer dk-w6">해가 유일하게 존재한다</span></span></li>
+                <li><span class="dk-mn">②</span><span class="dk-mx"><span class="dk-mt">det <i>A</i> = 0</span> 이면, <span class="blank-answer dk-w4">해가 무수히 많다</span> 또는 <span class="blank-answer dk-w4">해가 없다</span></span></li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식의 해의 존재성</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 연립일차방정식 <span class="dk-mt"><span class="dk-sys"><span>3<i>x</i> + <i>k</i><i>y</i> = 7</span><span>6<i>x</i> + 4<i>y</i> = 11</span></span></span>에 대해 다음 물음에 답하시오.</p>
+                <p>(1) 연립일차방정식의 해가 오직 하나만 존재하도록 하는 실수 <i>k</i>의 값의 조건을 구하시오.</p>
+                <p>(2) 연립일차방정식의 해가 존재하지 않도록 하는 실수 <i>k</i>의 값을 구하시오.</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식의 해의 존재성</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 연립일차방정식 <span class="dk-mt"><span class="dk-sys"><span>2<i>x</i> − <i>y</i> = <i>k</i></span><span>−6<i>x</i> + 3<i>y</i> = 9</span></span></span>에 대하여 다음 물음에 답하시오.</p>
+                <p>(1) 연립일차방정식의 해를 갖지 않도록 하는 <i>k</i>의 값의 조건을 구하시오.</p>
+                <p>(2) 연립일차방정식의 해가 무수히 많도록 하는 <i>k</i>의 값을 구하시오.</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
