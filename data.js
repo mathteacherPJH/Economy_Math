@@ -4701,9 +4701,158 @@ const CURRICULUM = [
       {
         title: '3단원 마무리 문제',
         slides: [
+          // ---- 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHXxMKibJw/rmUOazuewAXop3rCIV5Lxw/view?embed'
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">27차시</p>
+                <p class="dk-cover-title">3단원 마무리 문제</p>
+                <p class="dk-cover-sub">3단원 - 행렬과 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--big">
+                <p class="dk-qno">01</p>
+                <p class="dk-stem">행렬 <span class="dk-mt"><i>A</i> = <span class="dk-mat" style="--c:3"><span>3</span><span>−1</span><span>2</span><span>4</span><span>0</span><span>5</span></span> = (<i>a</i><sub><i>i</i><i>j</i></sub>)</span>에 대하여 <span class="dk-mt"><i>a</i><sub>23</sub></span>의 값은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>−1</li><li><span>②</span>0</li><li><span>③</span>2</li><li><span>④</span>3</li><li><span>⑤</span>5</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--big">
+                <p class="dk-qno">02</p>
+                <p class="dk-stem">두 행렬</p>
+                <p class="dk-uformula"><i>A</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>−1</span><span>3</span><span>4</span></span>,&emsp;<i>B</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>3</span><span>−2</span><span>5</span></span></p>
+                <p class="dk-stem">에 대하여 행렬 <span class="dk-mt"><i>A</i> + <i>B</i></span>의 (2, 1) 성분의 값은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>−1</li><li><span>②</span>0</li><li><span>③</span>1</li><li><span>④</span>2</li><li><span>⑤</span>3</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--big">
+                <p class="dk-qno">03</p>
+                <p class="dk-stem">두 행렬</p>
+                <p class="dk-uformula"><i>A</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>2</span><span>2</span><span>1</span></span>,&emsp;<i>B</i> = <span class="dk-mat" style="--c:2"><span>3</span><span>0</span><span>1</span><span>4</span></span></p>
+                <p class="dk-stem">에 대하여 행렬 <span class="dk-mt"><i>A</i><i>B</i></span>의 (1, 2) 성분의 값은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>4</li><li><span>②</span>6</li><li><span>③</span>7</li><li><span>④</span>8</li><li><span>⑤</span>10</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--big">
+                <p class="dk-qno">04</p>
+                <p class="dk-stem">실수 <i>k</i>에 대하여 행렬</p>
+                <p class="dk-uformula"><i>A</i> = <span class="dk-mat" style="--c:2"><span><i>k</i></span><span>2</span><span>3</span><span>1</span></span></p>
+                <p class="dk-stem">의 역행렬이 존재하지 않도록 하는 <i>k</i>의 값은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>6</li><li><span>②</span>7</li><li><span>③</span>8</li><li><span>④</span>9</li><li><span>⑤</span>10</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--big">
+                <p class="dk-qno">05</p>
+                <p class="dk-stem">2 × 2 행렬 <i>A</i>, <i>B</i>가 역행렬을 갖고</p>
+                <p class="dk-uformula">det <i>A</i> = 2,&emsp;det <i>B</i> = −4</p>
+                <p class="dk-stem">일 때, <span class="dk-mt">det((<i>A</i><i>B</i>)<sup>−1</sup><i>B</i><sup>2</sup>)</span>의 값은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>−8</li><li><span>②</span>−2</li><li><span>③</span>2</li><li><span>④</span>8</li><li><span>⑤</span>16</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--u3">
+                <p class="dk-qno">06</p>
+                <p class="dk-stem">어느 제과점의 두 매장에서 지난주와 이번 주에 판매한 빵과 음료의 수량을 나타내는 행렬이 각각</p>
+                <p class="dk-uformula"><i>A</i> = <span class="dk-mat" style="--c:2"><span>40</span><span>25</span><span>30</span><span>35</span></span>,&emsp;<i>B</i> = <span class="dk-mat" style="--c:2"><span>50</span><span>30</span><span>25</span><span>45</span></span></p>
+                <p class="dk-stem">이다. 단, 행은 1호점과 2호점을, 각 열은 빵과 음료를 순서대로 나타낸다. 이때 2호점에서 지난주와 이번 주에 판매한 음료의 총 수량은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>70개</li><li><span>②</span>80개</li><li><span>③</span>90개</li><li><span>④</span>100개</li><li><span>⑤</span>110개</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--u3">
+                <p class="dk-qno">07</p>
+                <p class="dk-stem">지우와 하준이는 생일을 비밀로 전하는 놀이를 한다. 생일의 월을 <i>m</i>, 일을 <i>d</i>라 할 때, 행렬 <span class="dk-mt"><span class="dk-mat" style="--c:1"><span><i>m</i></span><span><i>d</i></span></span></span>에 미리 약속한 행렬 <span class="dk-mt"><i>A</i> = <span class="dk-mat" style="--c:2"><span>3</span><span>2</span><span>1</span><span>1</span></span></span>을 곱한 결과를 암호로 보낸다. 지우가 하준이에게서 받은 암호가 <span class="dk-mt"><span class="dk-mat" style="--c:1"><span>68</span><span>31</span></span></span>일 때, 하준이의 생일은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>3월 14일</li><li><span>②</span>5월 20일</li><li><span>③</span>6월 15일</li><li><span>④</span>6월 25일</li><li><span>⑤</span>9월 16일</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--big">
+                <p class="dk-qno">08</p>
+                <p class="dk-stem">어느 도서관의 작년 소설책과 만화책 대출 권수의 합은 500권이었다. 올해는 작년에 비해 소설책 대출 권수는 20% 증가하고, 만화책 대출 권수는 10% 감소하여 두 종류의 올해 대출 권수의 합이 540권이 되었다. 올해 만화책 대출 권수는?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>180권</li><li><span>②</span>200권</li><li><span>③</span>300권</li><li><span>④</span>360권</li><li><span>⑤</span>540권</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--sm">
+                <p class="dk-qno">09</p>
+                <div class="dk-ex2"><div>
+                <p class="dk-stem">두 학생 민준, 서연이 일주일 동안 점심으로 먹은 김밥과 라면의 횟수, 그리고 1회 섭취당 열량과 나트륨의 양이다.</p>
+                <p class="dk-pcap dk-pcap--l">[표1] 섭취 횟수 (회)</p><table class="dk-ptable"><thead><tr><th class="dk-pdiag"></th><th>김밥</th><th>라면</th></tr></thead><tbody><tr><th>민준</th><td>3</td><td>2</td></tr><tr><th>서연</th><td>1</td><td>4</td></tr></tbody></table>
+                <p class="dk-pcap dk-pcap--l">[표2] 1회 섭취량</p><table class="dk-ptable"><thead><tr><th class="dk-pdiag"></th><th>열량(kcal)</th><th>나트륨(mg)</th></tr></thead><tbody><tr><th>김밥</th><td>400</td><td>1,000</td></tr><tr><th>라면</th><td>500</td><td>1,800</td></tr></tbody></table>
+                <p class="dk-stem">[표1], [표2]를 각각 행렬 <i>A</i>, <i>B</i>로 나타낼 때, <span class="nw">&lt;보기&gt;</span>에서 옳은 것만을 있는 대로 고른 것은?</p></div><div>
+                <div class="dk-pbox dk-bogi"><p><span>ㄱ.</span><span class="dk-bv">행렬 <i>A</i><i>B</i>의 (1, 2) 성분은 민준이 일주일 동안 섭취한 나트륨의 총량이며 6,600 mg이다.</span></p><p><span>ㄴ.</span><span class="dk-bv">행렬 <i>A</i><i>B</i>의 (2, 1) 성분은 서연이 일주일 동안 먹은 라면의 총열량이다.</span></p><p><span>ㄷ.</span><span class="dk-bv">서연이 일주일 동안 섭취한 열량은 민준보다 200 kcal 더 많다.</span></p></div>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>ㄱ</li><li><span>②</span>ㄴ</li><li><span>③</span>ㄱ, ㄷ</li><li><span>④</span>ㄴ, ㄷ</li><li><span>⑤</span>ㄱ, ㄴ, ㄷ</li></ol></div></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--sm">
+                <p class="dk-qno">10</p>
+                <div class="dk-ex2"><div>
+                <p class="dk-stem">어느 쇼핑몰은 바른 택배와 빠른 택배에 상자를 맡겨 배송한다. 두 택배사는 상자 크기에 따라 상자 1개당 배송비가 다르다. 다음은 상자 1개당 배송비와 두 택배사가 4월과 5월에 청구한 금액이다. 월별 배송 기록은 사라졌고, 각 달에 보낸 소형·대형 상자의 수는 택배사와 관계없이 같다.</p></div><div>
+                <p class="dk-pcap dk-pcap--l">[표1] 상자 1개당 배송비(천 원)</p><table class="dk-ptable"><thead><tr><th class="dk-pdiag"></th><th>소형</th><th>대형</th></tr></thead><tbody><tr><th>바른택배</th><td>3</td><td>5</td></tr><tr><th>빠른택배</th><td>2</td><td>4</td></tr></tbody></table>
+                <p class="dk-pcap dk-pcap--l">[표2] 월별 청구액(천 원)</p><table class="dk-ptable"><thead><tr><th class="dk-pdiag"></th><th>4월</th><th>5월</th></tr></thead><tbody><tr><th>바른택배</th><td>76</td><td>84</td></tr><tr><th>빠른택배</th><td>56</td><td>60</td></tr></tbody></table>
+                <p class="dk-stem">4월과 5월에 쇼핑몰이 보낸 소형 상자와 대형 상자의 개수를 모두 합하면?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>36개</li><li><span>②</span>38개</li><li><span>③</span>40개</li><li><span>④</span>42개</li><li><span>⑤</span>44개</li></ol></div></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--u3">
+                <p class="dk-qno">11</p>
+                <p class="dk-stem">두 통신사 한빛 통신과 푸른 통신만 존재하는 시장에서 소비자는 매달 둘 중 하나를 이용한다. 한빛 통신 이용자의 90%는 다음 달에도 한빛 통신을 이용하고 10%는 푸른 통신으로 바꾸며, 푸른 통신 이용자의 60%는 다음 달에도 푸른 통신을 이용하고 40%는 한빛 통신으로 바꾼다. 이번 달 시장 점유율이 한빛 통신 75%, 푸른 통신 25%일 때, 두 달 전 한빛 통신의 점유율은? (단, 전체 소비자의 수는 변하지 않는다.)</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>50%</li><li><span>②</span>55%</li><li><span>③</span>60%</li><li><span>④</span>65%</li><li><span>⑤</span>70%</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--sm">
+                <p class="dk-qno">12</p>
+                <div class="dk-ex2"><div>
+                <p class="dk-stem">어느 장난감 공방에서 오토바이 모형 X와 외발 로봇 Y를 만든다. 다음은 제품 1개를 만드는 데 필요한 부품의 개수와 부품 1개를 만드는 데 필요한 재료의 양이다.</p>
+                <p class="dk-pcap dk-pcap--l">[표1] 제품 1개당 필요한 부품(개)</p><table class="dk-ptable"><thead><tr><th class="dk-pdiag"></th><th>X</th><th>Y</th></tr></thead><tbody><tr><th>바퀴</th><td>2</td><td>1</td></tr><tr><th>모터</th><td>1</td><td>1</td></tr></tbody></table></div><div>
+                <p class="dk-pcap dk-pcap--l">[표2] 부품 1개당 필요한 재료(g)</p><table class="dk-ptable"><thead><tr><th class="dk-pdiag"></th><th>바퀴</th><th>모터</th></tr></thead><tbody><tr><th>플라스틱</th><td>3</td><td>1</td></tr><tr><th>금속</th><td>1</td><td>1</td></tr></tbody></table>
+                <p class="dk-stem">이 공방에서 플라스틱 150 g과 금속 70 g을 남김없이 모두 사용하여 두 제품 X, Y를 만들었다. 이때 만든 오토바이 모형 X의 개수는?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>5개</li><li><span>②</span>10개</li><li><span>③</span>20개</li><li><span>④</span>30개</li><li><span>⑤</span>45개</li></ol></div></div>
+              </div>`
           }
         ]
       }

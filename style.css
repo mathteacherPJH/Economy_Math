@@ -3026,3 +3026,22 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
   .slide-card--deck .dk-mctx-emo{ font-size:calc(var(--u) * 6); text-align:center; }
   .slide-card--deck .dk-meq--c{ font-size:calc(var(--u) * 2.6); text-align:left; }
 }
+
+/* ===== 3단원 마무리 문제(27차시) ===== */
+.slide-card--deck .dk-exam--big{ font-size:calc(var(--u) * 2.6); }
+.slide-card--deck .dk-exam--big .dk-uformula{ margin:calc(var(--u) * 1.4) 0 !important; }
+.slide-card--deck .dk-exam--sm{ font-size:calc(var(--u) * 1.9); padding-top:calc(var(--u) * 1.6); }
+.slide-card--deck .dk-ex2{ display:grid; grid-template-columns:1fr 1fr; gap:calc(var(--u) * 3.5); align-items:start; }
+.slide-card--deck .dk-ex2 .dk-choices--3{ column-gap:calc(var(--u) * 3); }
+.slide-card--deck .dk-pcap--l{ text-align:left !important; font-weight:700; margin-top:calc(var(--u) * .8) !important; }
+.slide-card--deck .dk-ptable th.dk-pdiag{ background:var(--green) linear-gradient(to top right, transparent calc(50% - 1px), rgba(255,255,255,.55), transparent calc(50% + 1px)); }
+.slide-card--deck .dk-exam .dk-ptable{ margin:calc(var(--u) * .5) 0 calc(var(--u) * 1) !important; }
+.slide-card--deck .dk-exam .dk-ptable th, .slide-card--deck .dk-exam .dk-ptable td{ padding:calc(var(--u) * .45) calc(var(--u) * 1); }
+@media (max-width:1024px){
+  .slide-card--deck .dk-ex2{ grid-template-columns:1fr; gap:0; }
+}
+@media (min-width:1025px){
+  .slide-card--deck .dk-exam--big{ font-size:calc(var(--u) * 3); }
+  .slide-card--deck .dk-exam--u3{ font-size:calc(var(--u) * 2.55); }
+}
+.slide-card--deck .dk-exam .nw{ white-space:nowrap; }
