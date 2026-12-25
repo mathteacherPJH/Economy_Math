@@ -4437,9 +4437,264 @@ const CURRICULUM = [
       {
         title: '역행렬과 연립일차방정식 2',
         slides: [
+          // ---- 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHXxLH3Qoc/nGsM89qOh6OYPUV5LT3MoQ/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">26차시</p>
+                <p class="dk-cover-title">역행렬과<br>연립일차방정식 2</p>
+                <p class="dk-cover-sub">3단원 - 행렬과 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>연립일차방정식과 경제 현상 문제 해결법</li>
+                <li><span>02</span>여러 가지 경제 상황 예시</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">역행렬로 연립일차방정식 문제 푸는 방법 설명</p>
+              <div class="dk-mctx">
+                <p>어느 카페에서는 아메리카노와 라떼를 판매하고 있다. 이 카페를 이용한 한 고객이 서로 다른 날 음료를 구매한 영수증 내역은 다음과 같다. 아메리카노 한 잔의 가격과 라떼 한 잔의 가격을 각각 구하시오.</p>
+                <table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>아메리카노</th><th>라떼</th><th>결제 금액</th></tr></thead><tbody><tr><th>첫째 날</th><td>3잔</td><td>2잔</td><td>17,000원</td></tr><tr><th>둘째 날</th><td>2잔</td><td>4잔</td><td>22,000원</td></tr></tbody></table>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">역행렬로 연립일차방정식 문제 푸는 방법 설명</p>
+              <div class="dk-mctx">
+                <p>어느 카페에서는 아메리카노와 라떼를 판매하고 있다. 이 카페를 이용한 한 고객이 서로 다른 날 음료를 구매한 영수증 내역은 다음과 같다. 아메리카노 한 잔의 가격과 라떼 한 잔의 가격을 각각 구하시오.</p>
+                <table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>아메리카노</th><th>라떼</th><th>결제 금액</th></tr></thead><tbody><tr><th>첫째 날</th><td>3잔</td><td>2잔</td><td>17,000원</td></tr><tr><th>둘째 날</th><td>2잔</td><td>4잔</td><td>22,000원</td></tr></tbody></table>
+              </div>
+              <p class="dk-mstep">(1) 문제에 제시된 두 수량을 <i>x</i>, <i>y</i>로 나타낸다.</p>
+              <ul class="dk-list dk-list--mc dk-list--ms">
+                <li>소재 1 : 아메리카노 <span class="blank-answer dk-mb"><i>x</i></span></li>
+                <li>소재 2 : 라떼 <span class="blank-answer dk-mb"><i>y</i></span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">역행렬로 연립일차방정식 문제 푸는 방법 설명</p>
+              <div class="dk-mctx">
+                <p>어느 카페에서는 아메리카노와 라떼를 판매하고 있다. 이 카페를 이용한 한 고객이 서로 다른 날 음료를 구매한 영수증 내역은 다음과 같다. 아메리카노 한 잔의 가격과 라떼 한 잔의 가격을 각각 구하시오.</p>
+                <table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>아메리카노</th><th>라떼</th><th>결제 금액</th></tr></thead><tbody><tr><th>첫째 날</th><td>3잔</td><td>2잔</td><td>17,000원</td></tr><tr><th>둘째 날</th><td>2잔</td><td>4잔</td><td>22,000원</td></tr></tbody></table>
+              </div>
+              <p class="dk-mstep">(2) 주어진 정보 두 가지로 연립일차방정식으로 나타내기</p>
+              <ul class="dk-list dk-list--mc dk-list--ms">
+                <li>정보 1 : 첫째 날 결제 금액 <span class="blank-answer dk-mb">3<i>x</i> + 2<i>y</i> = 17,000</span></li>
+                <li>정보 2 : 둘째 날 결제 금액 <span class="blank-answer dk-mb">2<i>x</i> + 4<i>y</i> = 22,000</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">역행렬로 연립일차방정식 문제 푸는 방법 설명</p>
+              <div class="dk-mctx">
+                <p>어느 카페에서는 아메리카노와 라떼를 판매하고 있다. 이 카페를 이용한 한 고객이 서로 다른 날 음료를 구매한 영수증 내역은 다음과 같다. 아메리카노 한 잔의 가격과 라떼 한 잔의 가격을 각각 구하시오.</p>
+                <table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>아메리카노</th><th>라떼</th><th>결제 금액</th></tr></thead><tbody><tr><th>첫째 날</th><td>3잔</td><td>2잔</td><td>17,000원</td></tr><tr><th>둘째 날</th><td>2잔</td><td>4잔</td><td>22,000원</td></tr></tbody></table>
+              </div>
+              <p class="dk-mstep">(3) 행렬을 이용하여 <span class="dk-mt"><i>A</i><i>X</i> = <i>B</i></span>꼴로 나타낸다.</p>
+              <p class="dk-meq dk-mabx dk-mabx--s"><span class="dk-mko">행렬 :</span><span><i>A</i> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:2"><span>3</span><span>2</span><span>2</span><span>4</span></span></span></span><span><i>X</i> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span></span></span><span><i>B</i> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:1"><span>17,000</span><span>22,000</span></span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">역행렬로 연립일차방정식 문제 푸는 방법 설명</p>
+              <div class="dk-mctx">
+                <p>어느 카페에서는 아메리카노와 라떼를 판매하고 있다. 이 카페를 이용한 한 고객이 서로 다른 날 음료를 구매한 영수증 내역은 다음과 같다. 아메리카노 한 잔의 가격과 라떼 한 잔의 가격을 각각 구하시오.</p>
+                <table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>아메리카노</th><th>라떼</th><th>결제 금액</th></tr></thead><tbody><tr><th>첫째 날</th><td>3잔</td><td>2잔</td><td>17,000원</td></tr><tr><th>둘째 날</th><td>2잔</td><td>4잔</td><td>22,000원</td></tr></tbody></table>
+              </div>
+              <p class="dk-mstep">(4) 역행렬을 계산한다.</p>
+              <p class="dk-meq dk-meq--c"><span class="dk-mko">역행렬 :</span> <i>A</i><sup>−1</sup> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mf"><span>1</span><span>8</span></span><span class="dk-mat" style="--c:2"><span>4</span><span>−2</span><span>−2</span><span>3</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">역행렬로 연립일차방정식 문제 푸는 방법 설명</p>
+              <div class="dk-mctx">
+                <p>어느 카페에서는 아메리카노와 라떼를 판매하고 있다. 이 카페를 이용한 한 고객이 서로 다른 날 음료를 구매한 영수증 내역은 다음과 같다. 아메리카노 한 잔의 가격과 라떼 한 잔의 가격을 각각 구하시오.</p>
+                <table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>아메리카노</th><th>라떼</th><th>결제 금액</th></tr></thead><tbody><tr><th>첫째 날</th><td>3잔</td><td>2잔</td><td>17,000원</td></tr><tr><th>둘째 날</th><td>2잔</td><td>4잔</td><td>22,000원</td></tr></tbody></table>
+              </div>
+              <p class="dk-mstep">(5) 해를 계산한다.</p>
+              <p class="dk-meq dk-meq--c"><span class="dk-mko">해 :</span> <i>X</i> = <i>A</i><sup>−1</sup><i>B</i> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mf"><span>1</span><span>8</span></span><span class="dk-mat" style="--c:2"><span>4</span><span>−2</span><span>−2</span><span>3</span></span> <span class="dk-mat" style="--c:1"><span>17,000</span><span>22,000</span></span></span> <span class="blank-answer dk-mb dk-mbm">= <span class="dk-mat" style="--c:1"><span>3,000</span><span>4,000</span></span></span></p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 1 - 시장의 균형가격과 균형거래량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 시장에서 보조배터리의 수요함수와 공급함수가 각각 다음과 같다고 한다.</p>
+                <p class="dk-mctx-c"><i>d</i>(<i>P</i>) = −2<i>P</i> + 100,&emsp;<i>s</i>(<i>P</i>) = <i>P</i> + 10</p>
+                <p>이때 이 시장에서 보조배터리의 균형가격과 균형거래량을 역행렬을 이용하여 구하시오.</p>
+                <p>(단, <i>P</i>는 가격(천 원), <i>d</i>(<i>P</i>)는 수요량(개), <i>s</i>(<i>P</i>)는 공급량(개)을 나타낸다.)</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">🔋</div>
+              </div>
+              <p class="dk-mstep">(1) 소재</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb"><span class="dk-mko">균형가격</span> <i>x</i>&emsp;&emsp;<span class="dk-mko">균형거래량</span> <i>y</i></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 1 - 시장의 균형가격과 균형거래량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 시장에서 보조배터리의 수요함수와 공급함수가 각각 다음과 같다고 한다.</p>
+                <p class="dk-mctx-c"><i>d</i>(<i>P</i>) = −2<i>P</i> + 100,&emsp;<i>s</i>(<i>P</i>) = <i>P</i> + 10</p>
+                <p>이때 이 시장에서 보조배터리의 균형가격과 균형거래량을 역행렬을 이용하여 구하시오.</p>
+                <p>(단, <i>P</i>는 가격(천 원), <i>d</i>(<i>P</i>)는 수요량(개), <i>s</i>(<i>P</i>)는 공급량(개)을 나타낸다.)</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">🔋</div>
+              </div>
+              <p class="dk-mstep">(2) 연립일차방정식</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><span class="dk-sys"><span>2<i>x</i> + <i>y</i> = 100</span><span>−<i>x</i> + <i>y</i> = 10</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 1 - 시장의 균형가격과 균형거래량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 시장에서 보조배터리의 수요함수와 공급함수가 각각 다음과 같다고 한다.</p>
+                <p class="dk-mctx-c"><i>d</i>(<i>P</i>) = −2<i>P</i> + 100,&emsp;<i>s</i>(<i>P</i>) = <i>P</i> + 10</p>
+                <p>이때 이 시장에서 보조배터리의 균형가격과 균형거래량을 역행렬을 이용하여 구하시오.</p>
+                <p>(단, <i>P</i>는 가격(천 원), <i>d</i>(<i>P</i>)는 수요량(개), <i>s</i>(<i>P</i>)는 공급량(개)을 나타낸다.)</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">🔋</div>
+              </div>
+              <p class="dk-mstep">(3) 행렬화</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:2"><span>2</span><span>1</span><span>−1</span><span>1</span></span> <span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span> = <span class="dk-mat" style="--c:1"><span>100</span><span>10</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 1 - 시장의 균형가격과 균형거래량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 시장에서 보조배터리의 수요함수와 공급함수가 각각 다음과 같다고 한다.</p>
+                <p class="dk-mctx-c"><i>d</i>(<i>P</i>) = −2<i>P</i> + 100,&emsp;<i>s</i>(<i>P</i>) = <i>P</i> + 10</p>
+                <p>이때 이 시장에서 보조배터리의 균형가격과 균형거래량을 역행렬을 이용하여 구하시오.</p>
+                <p>(단, <i>P</i>는 가격(천 원), <i>d</i>(<i>P</i>)는 수요량(개), <i>s</i>(<i>P</i>)는 공급량(개)을 나타낸다.)</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">🔋</div>
+              </div>
+              <p class="dk-mstep">(4) 역행렬 계산</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><i>A</i><sup>−1</sup> = <span class="dk-mf"><span>1</span><span>3</span></span><span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>1</span><span>2</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 1 - 시장의 균형가격과 균형거래량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 시장에서 보조배터리의 수요함수와 공급함수가 각각 다음과 같다고 한다.</p>
+                <p class="dk-mctx-c"><i>d</i>(<i>P</i>) = −2<i>P</i> + 100,&emsp;<i>s</i>(<i>P</i>) = <i>P</i> + 10</p>
+                <p>이때 이 시장에서 보조배터리의 균형가격과 균형거래량을 역행렬을 이용하여 구하시오.</p>
+                <p>(단, <i>P</i>는 가격(천 원), <i>d</i>(<i>P</i>)는 수요량(개), <i>s</i>(<i>P</i>)는 공급량(개)을 나타낸다.)</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">🔋</div>
+              </div>
+              <p class="dk-mstep">(5) 해 구하기</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span> = <span class="dk-mf"><span>1</span><span>3</span></span><span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>1</span><span>2</span></span> <span class="dk-mat" style="--c:1"><span>100</span><span>10</span></span> =</span> <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:1"><span>30</span><span>40</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 2 - 제품의 판매량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 전자제품 판매점에서는 노트북과 데스크톱을 판매하고 있다. 지난해 두 제품의 총판매량은 400대였다. 올해는 지난해보다 노트북 판매량이 20% 증가하고, 데스크톱 판매량은 10% 감소하였다. 그 결과 올해 두 제품의 총판매량은 지난해보다 35대 증가하였다. 지난해 판매한 노트북과 데스크톱은 각각 몇 대 였는지 역행렬을 이용하여 구하시오.</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">💻🖥️</div>
+              </div>
+              <p class="dk-mstep">(1) 소재</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb"><span class="dk-mko">노트북 판매량</span> <i>x</i>&emsp;&emsp;<span class="dk-mko">데스크톱 판매량</span> <i>y</i></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 2 - 제품의 판매량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 전자제품 판매점에서는 노트북과 데스크톱을 판매하고 있다. 지난해 두 제품의 총판매량은 400대였다. 올해는 지난해보다 노트북 판매량이 20% 증가하고, 데스크톱 판매량은 10% 감소하였다. 그 결과 올해 두 제품의 총판매량은 지난해보다 35대 증가하였다. 지난해 판매한 노트북과 데스크톱은 각각 몇 대 였는지 역행렬을 이용하여 구하시오.</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">💻🖥️</div>
+              </div>
+              <p class="dk-mstep">(2) 연립일차방정식</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><span class="dk-sys"><span><i>x</i> + <i>y</i> = 400</span><span>0.2<i>x</i> − 0.1<i>y</i> = 35</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 2 - 제품의 판매량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 전자제품 판매점에서는 노트북과 데스크톱을 판매하고 있다. 지난해 두 제품의 총판매량은 400대였다. 올해는 지난해보다 노트북 판매량이 20% 증가하고, 데스크톱 판매량은 10% 감소하였다. 그 결과 올해 두 제품의 총판매량은 지난해보다 35대 증가하였다. 지난해 판매한 노트북과 데스크톱은 각각 몇 대 였는지 역행렬을 이용하여 구하시오.</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">💻🖥️</div>
+              </div>
+              <p class="dk-mstep">(3) 행렬화</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:2"><span>1</span><span>1</span><span>0.2</span><span>−0.1</span></span> <span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span> = <span class="dk-mat" style="--c:1"><span>400</span><span>35</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 2 - 제품의 판매량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 전자제품 판매점에서는 노트북과 데스크톱을 판매하고 있다. 지난해 두 제품의 총판매량은 400대였다. 올해는 지난해보다 노트북 판매량이 20% 증가하고, 데스크톱 판매량은 10% 감소하였다. 그 결과 올해 두 제품의 총판매량은 지난해보다 35대 증가하였다. 지난해 판매한 노트북과 데스크톱은 각각 몇 대 였는지 역행렬을 이용하여 구하시오.</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">💻🖥️</div>
+              </div>
+              <p class="dk-mstep">(4) 역행렬 계산</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><i>A</i><sup>−1</sup> = −<span class="dk-mf"><span>10</span><span>3</span></span><span class="dk-mat" style="--c:2"><span>−0.1</span><span>−1</span><span>−0.2</span><span>1</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 2 - 제품의 판매량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 전자제품 판매점에서는 노트북과 데스크톱을 판매하고 있다. 지난해 두 제품의 총판매량은 400대였다. 올해는 지난해보다 노트북 판매량이 20% 증가하고, 데스크톱 판매량은 10% 감소하였다. 그 결과 올해 두 제품의 총판매량은 지난해보다 35대 증가하였다. 지난해 판매한 노트북과 데스크톱은 각각 몇 대 였는지 역행렬을 이용하여 구하시오.</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">💻🖥️</div>
+              </div>
+              <p class="dk-mstep">(5) 해 구하기</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span> = −<span class="dk-mf"><span>10</span><span>3</span></span><span class="dk-mat" style="--c:2"><span>−0.1</span><span>−1</span><span>−0.2</span><span>1</span></span> <span class="dk-mat" style="--c:1"><span>400</span><span>35</span></span> =</span> <span class="blank-answer dk-mb dk-mbm">−<span class="dk-mf"><span>10</span><span>3</span></span><span class="dk-mat" style="--c:1"><span>−75</span><span>−45</span></span> =</span> <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:1"><span>250</span><span>150</span></span></span></p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },

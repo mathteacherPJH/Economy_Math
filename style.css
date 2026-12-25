@@ -3009,3 +3009,20 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
   .slide-card--deck .dk-mabx{ justify-content:flex-start; font-size:calc(var(--u) * 3); }
 }
 .slide-card--deck .dk-sys{ align-items:flex-start; } .slide-card--deck .dk-sys > span{ text-align:left !important; display:block; }
+
+/* ===== 26차시: 연립일차방정식과 경제 현상 ===== */
+.slide-card--deck .dk-mctx{ display:grid; grid-template-columns:1fr auto; gap:calc(var(--u) * 3); align-items:center; margin-top:calc(var(--u) * 2) !important; }
+.slide-card--deck .dk-mctx p{ font-size:calc(var(--u) * 1.95); font-weight:500; line-height:1.65; word-break:keep-all; margin:0 0 calc(var(--u) * .4) !important; }
+.slide-card--deck .dk-mctx .dk-mctx-c{ text-align:center; font-family:'Times New Roman', serif; font-size:calc(var(--u) * 2.2); }
+.slide-card--deck .dk-mctx .dk-grid{ width:auto; }
+.slide-card--deck .dk-mctx-emo{ font-size:calc(var(--u) * 9); line-height:1; }
+.slide-card--deck .dk-mstep{ font-size:calc(var(--u) * 2.4); font-weight:800; margin-top:calc(var(--u) * 2.4) !important; }
+.slide-card--deck .dk-list--ms{ margin-top:calc(var(--u) * 1.6); }
+.slide-card--deck .dk-list--ms > li{ margin-bottom:calc(var(--u) * 1.6); }
+.slide-card--deck .dk-meq--c{ font-size:calc(var(--u) * 3); margin-top:calc(var(--u) * 2.4) !important; }
+.slide-card--deck .dk-mabx--s{ font-size:calc(var(--u) * 3); margin-top:calc(var(--u) * 2.4) !important; justify-content:flex-start; gap:calc(var(--u) * 4); align-items:center; }
+@media (max-width:1024px){
+  .slide-card--deck .dk-mctx{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-mctx-emo{ font-size:calc(var(--u) * 6); text-align:center; }
+  .slide-card--deck .dk-meq--c{ font-size:calc(var(--u) * 2.6); text-align:left; }
+}
