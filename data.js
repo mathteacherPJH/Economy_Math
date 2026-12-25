@@ -3680,9 +3680,144 @@ const CURRICULUM = [
       {
         title: '행렬의 연산 1',
         slides: [
+          // ---- 21차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로, 행렬은 HTML로 다시 씀) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHXwDAHYxo/5juHOw3sHEXvU_BaHNBg4A/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">21차시</p>
+                <p class="dk-cover-title">행렬의 연산 1</p>
+                <p class="dk-cover-sub">3단원 - 행렬과 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>행렬의 뜻과 연산</li>
+                <li><span>02</span>행렬의 곱셈</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 뜻과 연산</h2>
+              <p class="dk-sub">행렬</p>
+              <div class="dk-mdef">
+                <ul class="dk-list dk-list--plain dk-list--mdef">
+                  <li class="dk-term"><span class="dk-term-k">① <span class="blank-answer dk-mb dk-w3" data-order="1">행렬</span> :</span><span class="dk-term-v">수나 문자를 직사각형 모양으로 배열하여 괄호로 묶어 나타낸 것</span></li>
+                  <li class="dk-term"><span class="dk-term-k">② <span class="blank-answer dk-mb dk-w3" data-order="2">행</span> :</span><span class="dk-term-v">행렬의 가로줄 (제 <i>i</i> 행)</span></li>
+                  <li class="dk-term"><span class="dk-term-k">③ <span class="blank-answer dk-mb dk-w3" data-order="3">열</span> :</span><span class="dk-term-v">행렬의 세로줄 (제 <i>j</i> 열)</span></li>
+                  <li class="dk-term"><span class="dk-term-k">④ <span class="blank-answer dk-mb dk-w3" data-order="4">성분</span> :</span><span class="dk-term-v">제 <i>i</i> 행과 제 <i>j</i> 열이 만나는 위치의 값</span></li>
+                  <li class="dk-term"><span class="dk-term-k">⑤ <span class="dk-mk"><span class="blank-answer dk-mb dk-w3" data-order="5"><i>m</i> × <i>n</i> 행렬</span><span class="blank-answer dk-mb dk-mk-note" data-order="6"><em>(크기)</em></span></span> :</span><span class="dk-term-v">행의 개수 <i>m</i>개, 열의 개수 <i>n</i>개인 행렬</span></li>
+                </ul>
+                <div class="dk-sgraph dk-mdiag" aria-hidden="true"><svg viewBox="0 0 120 52">
+  <g class="g-ml"><text x="45" y="7">제1열</text><text x="71" y="7">제2열</text><text x="97" y="7">제3열</text><text x="4" y="25">제1행</text><text x="4" y="40">제2행</text></g>
+  <g stroke="#0EA5E9" stroke-width=".6" fill="#0EA5E9"><path d="M45 9 V13 M71 9 V13 M97 9 V13 M21 23.5 H26 M21 38.5 H26" fill="none"/><path d="M43.8 12.5 L45 14.6 L46.2 12.5 Z M69.8 12.5 L71 14.6 L72.2 12.5 Z M95.8 12.5 L97 14.6 L98.2 12.5 Z M25.5 22.3 L27.6 23.5 L25.5 24.7 Z M25.5 37.3 L27.6 38.5 L25.5 39.7 Z"/></g>
+  <g fill="none" stroke="#7AA7E8" stroke-width=".55"><rect x="36" y="18.5" width="70" height="10" rx="2"/><rect x="36" y="33.5" width="70" height="10" rx="2"/></g>
+  <g fill="none" stroke="#E879A6" stroke-width=".55"><rect x="40" y="16" width="10" height="30" rx="2"/><rect x="66" y="16" width="10" height="30" rx="2"/><rect x="92" y="16" width="10" height="30" rx="2"/></g>
+  <path d="M34 16 Q29 31 34 46 M108 16 Q113 31 108 46" fill="none" stroke="#222" stroke-width=".7"/>
+  <g class="g-mv"><text x="45" y="26">11</text><text x="71" y="26">10</text><text x="97" y="26">8</text><text x="45" y="41">8</text><text x="71" y="41">12</text><text x="97" y="41">4</text></g>
+</svg></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 뜻과 연산</h2>
+              <p class="dk-sub">서로 같은 행렬</p>
+              <p class="dk-mpara"><span class="blank-answer dk-mb dk-w3">크기</span>가 같고, <span class="blank-answer dk-mb dk-w3">성분</span>이 모두 같으면,<br>두 행렬 A, B가 서로 같은 행렬이라 한다.</p>
+              <p class="dk-meq"><i>A</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>2</span><span>3</span><span>4</span></span>&emsp;&emsp;<i>B</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>2</span><span>3</span><span>4</span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 뜻과 연산</h2>
+              <p class="dk-sub">행렬의 덧셈과 실수배</p>
+              <ol class="dk-mrows dk-mrows--big">
+                <li><span class="dk-mn">①</span><span class="dk-mx"><i>A</i> + <i>B</i> = <span class="dk-mat" style="--c:2"><span><i>a</i><sub>11</sub></span><span><i>a</i><sub>12</sub></span><span><i>a</i><sub>21</sub></span><span><i>a</i><sub>22</sub></span></span> + <span class="dk-mat" style="--c:2"><span><i>b</i><sub>11</sub></span><span><i>b</i><sub>12</sub></span><span><i>b</i><sub>21</sub></span><span><i>b</i><sub>22</sub></span></span> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:2"><span><i>a</i><sub>11</sub> + <i>b</i><sub>11</sub></span><span><i>a</i><sub>12</sub> + <i>b</i><sub>12</sub></span><span><i>a</i><sub>21</sub> + <i>b</i><sub>21</sub></span><span><i>a</i><sub>22</sub> + <i>b</i><sub>22</sub></span></span></span></span></li>
+                <li><span class="dk-mn">②</span><span class="dk-mx"><i>k</i><i>A</i> = <i>k</i><span class="dk-mat" style="--c:2"><span><i>a</i><sub>11</sub></span><span><i>a</i><sub>12</sub></span><span><i>a</i><sub>21</sub></span><span><i>a</i><sub>22</sub></span></span> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:2"><span><i>k</i><i>a</i><sub>11</sub></span><span><i>k</i><i>a</i><sub>12</sub></span><span><i>k</i><i>a</i><sub>21</sub></span><span><i>k</i><i>a</i><sub>22</sub></span></span></span></span></li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 뜻과 연산</h2>
+              <p class="dk-sub">행렬의 덧셈과 실수배 계산 성질</p>
+              <ol class="dk-mrows">
+                <li><span class="dk-mn">①</span><span class="dk-mx"><i>A</i> + <i>B</i> = <span class="blank-answer dk-mb"><i>B</i> + <i>A</i></span></span></li>
+                <li><span class="dk-mn">②</span><span class="dk-mx"><i>A</i> + (<i>B</i> + <i>C</i>) = <span class="blank-answer dk-mb">(<i>A</i> + <i>B</i>) + <i>C</i></span></span></li>
+                <li><span class="dk-mn">③</span><span class="dk-mx"><i>k</i>(<i>A</i> + <i>B</i>) = <span class="blank-answer dk-mb"><i>k</i><i>A</i> + <i>k</i><i>B</i></span></span></li>
+                <li><span class="dk-mn">④</span><span class="dk-mx">(<i>k</i> + <i>l</i>)<i>A</i> = <span class="blank-answer dk-mb"><i>k</i><i>A</i> + <i>l</i><i>A</i></span></span></li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 뜻과 연산</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제]</b> 다음을 계산하시오.</p>
+              </div>
+              <div class="dk-mprobs">
+                <p><span>(1)</span> <span class="dk-mat" style="--c:2"><span>2</span><span>3</span><span>−1</span><span>4</span></span> + <span class="dk-mat" style="--c:2"><span>−3</span><span>1</span><span>5</span><span>2</span></span> =</p>
+                <p><span>(2)</span> <span class="dk-mat" style="--c:2"><span>1</span><span>−2</span><span>3</span><span>0</span></span> − <span class="dk-mat" style="--c:2"><span>2</span><span>1</span><span>−1</span><span>4</span></span> =</p>
+                <p><span>(3)</span> 2<span class="dk-mat" style="--c:2"><span>3</span><span>−1</span><span>2</span><span>4</span></span> + 3<span class="dk-mat" style="--c:2"><span>−2</span><span>5</span><span>1</span><span>−3</span></span> =</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 곱셈</h2>
+              <p class="dk-sub">행렬의 곱셈</p>
+              <p class="dk-meq dk-meq--l"><i>A</i> = <span class="dk-mat" style="--c:2"><span><i>a</i><sub>11</sub></span><span><i>a</i><sub>12</sub></span><span><i>a</i><sub>21</sub></span><span><i>a</i><sub>22</sub></span></span>,&ensp; <i>B</i> = <span class="dk-mat" style="--c:2"><span><i>b</i><sub>11</sub></span><span><i>b</i><sub>12</sub></span><span><i>b</i><sub>21</sub></span><span><i>b</i><sub>22</sub></span></span></p>
+              <p class="dk-meq dk-meq--l"><i>A</i><i>B</i> = <span class="dk-mat" style="--c:2"><span><i>a</i><sub>11</sub></span><span><i>a</i><sub>12</sub></span><span><i>a</i><sub>21</sub></span><span><i>a</i><sub>22</sub></span></span> <span class="dk-mat" style="--c:2"><span><i>b</i><sub>11</sub></span><span><i>b</i><sub>12</sub></span><span><i>b</i><sub>21</sub></span><span><i>b</i><sub>22</sub></span></span> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:2"><span><i>a</i><sub>11</sub><i>b</i><sub>11</sub> + <i>a</i><sub>12</sub><i>b</i><sub>21</sub></span><span><i>a</i><sub>11</sub><i>b</i><sub>12</sub> + <i>a</i><sub>12</sub><i>b</i><sub>22</sub></span><span><i>a</i><sub>21</sub><i>b</i><sub>11</sub> + <i>a</i><sub>22</sub><i>b</i><sub>21</sub></span><span><i>a</i><sub>21</sub><i>b</i><sub>12</sub> + <i>a</i><sub>22</sub><i>b</i><sub>22</sub></span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 곱셈</h2>
+              <p class="dk-sub">행렬의 곱셈 계산 성질</p>
+              <ol class="dk-mrows">
+                <li><span class="dk-mn">①</span><span class="dk-mx"><i>A</i>(<i>B</i><i>C</i>) = <span class="blank-answer dk-mb">(<i>A</i><i>B</i>)<i>C</i></span></span></li>
+                <li><span class="dk-mn">②</span><span class="dk-mx"><u>일반적으로</u> <i>A</i><i>B</i> ≠ <span class="blank-answer dk-mb"><i>B</i><i>A</i></span></span></li>
+                <li><span class="dk-mn">③</span><span class="dk-mx"><u>일반적으로</u> <i>A</i><i>B</i> = <i>O</i> <span class="dk-nimp">⇒</span> <span class="blank-answer dk-mb dk-w6"><i>A</i> = <i>O</i> or <i>B</i> = <i>O</i></span></span></li>
+                <li><span class="dk-mn">④</span><span class="dk-mx"><i>A</i>(<i>B</i> + <i>C</i>) = <span class="blank-answer dk-mb"><i>A</i><i>B</i> + <i>A</i><i>C</i></span></span></li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 곱셈</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 행렬 <i>A</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>−1</span><span>0</span><span>3</span></span>, <i>B</i> = <span class="dk-mat" style="--c:2"><span>−1</span><span>2</span><span>2</span><span>−4</span></span>, <i>C</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>2</span><span>1</span><span>1</span></span>에 대해 다음 물음에 답하시오.</p>
+              </div>
+              <div class="dk-mprobs dk-mprobs--4">
+                <p><span>(1)</span> <i>A</i><i>B</i> =</p><p><span>(2)</span> <i>B</i><i>A</i> =</p><p><span>(3)</span> <i>B</i><i>C</i> =</p><p><span>(4)</span> <i>C</i><i>B</i> =</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           },
           {
             type: 'video',
