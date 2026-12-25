@@ -2957,3 +2957,25 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
   .slide-card--deck .dk-mnote > div + div{ border-left:none; }
   .slide-card--deck .dk-mq br{ display:none; }
 }
+
+/* ===== 23차시: 역행렬 ===== */
+.slide-card--deck .dk-mt{ font-family:'Times New Roman', serif; white-space:nowrap; font-weight:400; font-size:1.1em; }
+.slide-card--deck .dk-mf{ display:inline-flex; flex-direction:column; vertical-align:middle; text-align:center; font-family:'Times New Roman', serif; margin:0 .15em; }
+.slide-card--deck .dk-mf > span{ display:block; padding:0 .2em; line-height:1.25; white-space:nowrap; }
+.slide-card--deck .dk-mf > span:first-child{ border-bottom:.06em solid currentColor; }
+.slide-card--deck .blank-answer:not(.is-revealed) .dk-mf > span:first-child{ border-color:transparent; }
+.slide-card--deck .dk-minvbig{ text-align:center; font-family:'Times New Roman', serif; font-size:calc(var(--u) * 9); margin-top:calc(var(--u) * 3) !important; line-height:1.2; }
+.slide-card--deck .dk-minvw{ display:inline-flex; flex-direction:column; align-items:center; vertical-align:top; }
+.slide-card--deck .dk-minvw .blank-answer{ font-family:'Times New Roman', serif; min-width:2.2em; }
+.slide-card--deck .dk-minv-note{ font-size:.38em; margin-top:.1em; min-width:4em !important; }
+.slide-card--deck .dk-minv-note em{ font-style:italic; }
+.slide-card--deck .dk-minv > li{ font-family:'Times New Roman', serif; }
+.slide-card--deck .dk-minv .dk-mnt{ font-family:inherit; font-size:.85em; white-space:nowrap; }
+.slide-card--deck .dk-mprobs--2{ grid-template-columns:repeat(2, auto); }
+@media (max-width:1024px){
+  .slide-card--deck .dk-minvbig{ font-size:calc(var(--u) * 7); }
+  .slide-card--deck .dk-mprobs--2{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-minv .dk-mnt{ white-space:normal; display:block; }
+}
+.slide-card--deck .dk-mat, .slide-card--deck .dk-mat > span, .slide-card--deck .dk-mf, .slide-card--deck .dk-mf > span{ text-indent:0; }
+.slide-card--deck .dk-minv-note em{ font-style:italic !important; font-family:'Times New Roman', serif; }

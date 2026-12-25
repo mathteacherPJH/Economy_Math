@@ -4036,9 +4036,145 @@ const CURRICULUM = [
       {
         title: '역행렬과 역행렬의 계산 1',
         slides: [
+          // ---- 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHXxKBD2SA/5cpqOchToaazkfZb0WkTOw/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">23차시</p>
+                <p class="dk-cover-title">역행렬과<br>역행렬의 계산 1</p>
+                <p class="dk-cover-sub">3단원 - 행렬과 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>역행렬의 뜻</li>
+                <li><span>02</span>역행렬의 성질</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 뜻</h2>
+              <p class="dk-sub">역행렬의 의미</p>
+              <p class="dk-mq">2 × 2 행렬 <i>A</i>에 대하여 <span class="dk-mt"><i>A</i><i>X</i> = <i>X</i><i>A</i> = <i>E</i></span>를 만족하는 행렬 <i>X</i>가 존재할 때,<br><i>X</i>를 <i>A</i>의 역행렬이라고 한다.</p>
+              <p class="dk-minvbig"><i>X</i> = <span class="dk-minvw"><span class="blank-answer dk-mb" data-order="1"><i>A</i><sup>−1</sup></span><span class="blank-answer dk-minv-note" data-order="2"><em>inverse</em></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 뜻</h2>
+              <p class="dk-sub">역행렬의 계산 방법</p>
+              <p class="dk-mq">2 × 2 행렬 <span class="dk-mt"><i>A</i> = <span class="dk-mat" style="--c:2"><span><i>a</i></span><span><i>b</i></span><span><i>c</i></span><span><i>d</i></span></span></span>에 대하여</p>
+              <ol class="dk-mrows dk-mrows--big dk-minv">
+                <li><span class="dk-mn">①</span><span class="dk-mx"><i>A</i>의 역행렬&ensp;<i>A</i><sup>−1</sup> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mf"><span>1</span><span><i>a</i><i>d</i> − <i>b</i><i>c</i></span></span> <span class="dk-mat" style="--c:2"><span><i>d</i></span><span>−<i>b</i></span><span>−<i>c</i></span><span><i>a</i></span></span></span></span></li>
+                <li><span class="dk-mn">②</span><span class="dk-mx"><i>A</i>의 행렬식&ensp;det(<i>A</i>) = <span class="blank-answer dk-mb"><i>a</i><i>d</i> − <i>b</i><i>c</i></span>&ensp;<span class="dk-mnt">( det(<i>A</i>) ≠ 0 일 때만 역행렬이 존재)</span></span></li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 뜻</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 다음 행렬의 역행렬이 존재하는지 확인하고, 역행렬이 존재하면 그 행렬을 구하시오.</p>
+              </div>
+              <div class="dk-mprobs dk-mprobs--4">
+                <p><span>(1)</span> <i>A</i> = <span class="dk-mat" style="--c:2"><span>3</span><span>5</span><span>1</span><span>2</span></span></p><p><span>(2)</span> <i>A</i> = <span class="dk-mat" style="--c:2"><span>−3</span><span>2</span><span>9</span><span>−6</span></span></p><p><span>(3)</span> <i>A</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>−2</span><span>−2</span><span>−5</span></span></p><p><span>(4)</span> <i>A</i> = <span class="dk-mat" style="--c:2"><span>3</span><span>−4</span><span>−1</span><span>3</span></span></p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 뜻</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 2 × 2 행렬 <i>A</i>, <i>B</i>, <i>X</i>가 <i>A</i><i>X</i> = <i>B</i>를 만족할 때, 행렬 <i>X</i>를 구하시오.</p>
+              </div>
+              <div class="dk-mprobs dk-mprobs--2">
+                <p><span>(1)</span> <i>A</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>2</span><span>1</span><span>3</span></span>, <i>B</i> = <span class="dk-mat" style="--c:2"><span>4</span><span>5</span><span>5</span><span>7</span></span></p><p><span>(2)</span> <i>A</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>1</span><span>4</span><span>3</span></span>, <i>B</i> = <span class="dk-mat" style="--c:2"><span>−2</span><span>4</span><span>0</span><span>−6</span></span></p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 성질</h2>
+              <p class="dk-sub">역행렬의 계산 성질</p>
+              <ol class="dk-mrows dk-mrows--big dk-minv">
+                <li><span class="dk-mn">①</span><span class="dk-mx">(<i>A</i><sup>−1</sup>)<sup>−1</sup> = <span class="blank-answer dk-mb"><i>A</i></span></span></li>
+                <li><span class="dk-mn">②</span><span class="dk-mx">(<i>a</i><i>A</i>)<sup>−1</sup> = <span class="blank-answer dk-mb"><span class="dk-mf"><span>1</span><span><i>a</i></span></span><i>A</i><sup>−1</sup></span></span></li>
+                <li><span class="dk-mn">③</span><span class="dk-mx">(<i>A</i><i>B</i>)<sup>−1</sup> = <span class="blank-answer dk-mb"><i>B</i><sup>−1</sup><i>A</i><sup>−1</sup></span></span></li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 성질</h2>
+              <p class="dk-sub">행렬식의 계산 성질</p>
+              <ol class="dk-mrows dk-mrows--big dk-minv">
+                <li><span class="dk-mn">①</span><span class="dk-mx">det(<i>A</i><i>B</i>) = <span class="blank-answer dk-mb">det <i>A</i> × det <i>B</i></span></span></li>
+                <li><span class="dk-mn">②</span><span class="dk-mx">det(<i>A</i><sup>−1</sup>) = <span class="blank-answer dk-mb"><span class="dk-mf"><span>1</span><span>det <i>A</i></span></span></span>&ensp;<span class="dk-mnt">(단, det <i>A</i> ≠ 0)</span></span></li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 성질</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> <span class="dk-mt"><i>A</i> = <span class="dk-mat" style="--c:2"><span>−1</span><span>3</span><span>1</span><span>−2</span></span></span>에 대해 다음을 계산하시오.</p>
+              </div>
+              <div class="dk-mprobs">
+                <p><span>(1)</span> <i>A</i><sup>−1</sup> =</p><p><span>(2)</span> (<i>A</i><sup>−1</sup>)<sup>−1</sup> =</p><p><span>(3)</span> (2<i>A</i>)<sup>−1</sup> =</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 성질</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 2 × 2 행렬 <i>A</i>, <i>B</i>에 대해 다음 물음에 답하시오.</p>
+                <p>(1) <span class="dk-mt"><i>A</i><i>B</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>1</span><span>1</span><span>1</span></span></span>일 때, 행렬 <i>B</i><sup>−1</sup><i>A</i><sup>−1</sup>를 구하시오.</p>
+                <p>(2) <span class="dk-mt"><i>A</i><sup>−1</sup> = <span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>−1</span><span>2</span></span></span>, <span class="dk-mt"><i>B</i><sup>−1</sup> = <span class="dk-mat" style="--c:2"><span>1</span><span>−2</span><span>0</span><span>1</span></span></span>일 때 행렬 <span class="dk-mt">(<i>A</i><i>B</i>)<sup>−1</sup></span>를 구하시오.</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 성질</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 3]</b> 2 × 2 행렬 <i>A</i>, <i>B</i>의 행렬식에 관한 설명으로 옳은 것은 O, 틀린 것은 X 표시하시오.</p>
+                <p>(1) det <i>A</i> = 2, det <i>B</i> = 3이면 det <i>A</i><i>B</i> = 6이다. (&emsp;&ensp;)</p>
+                <p>(2) <i>A</i>의 역행렬이 존재하지 않으면, <i>A</i><i>B</i>도 역행렬이 존재하지 않는다. (&emsp;&ensp;)</p>
+                <p>(3) det <i>A</i><i>B</i> = 0이면 행렬 <i>A</i>, <i>B</i> 중 역행렬이 존재하지 않는 행렬이 있다. (&emsp;&ensp;)</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
