@@ -2979,3 +2979,20 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 }
 .slide-card--deck .dk-mat, .slide-card--deck .dk-mat > span, .slide-card--deck .dk-mf, .slide-card--deck .dk-mf > span{ text-indent:0; }
 .slide-card--deck .dk-minv-note em{ font-style:italic !important; font-family:'Times New Roman', serif; }
+
+/* ===== 24차시: 역행렬과 경제 현상 ===== */
+.slide-card--deck .dk-mqa{ display:flex; align-items:center; gap:calc(var(--u) * 4); flex-wrap:wrap; }
+.slide-card--deck .dk-mqa-a{ font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3.6); margin-top:calc(var(--u) * 2.6) !important; }
+.slide-card--deck .dk-tables--sm{ margin-top:calc(var(--u) * 2); }
+.slide-card--deck .dk-grid--sm th, .slide-card--deck .dk-grid--sm td{ font-size:calc(var(--u) * 2.1); padding:calc(var(--u) * .6) calc(var(--u) * .8); }
+.slide-card--deck .dk-tables--x{ grid-template-columns:1fr; justify-items:center; margin-top:calc(var(--u) * 2); }
+.slide-card--deck .dk-tables--x > div{ width:60%; }
+.slide-card--deck .dk-grid--x th, .slide-card--deck .dk-grid--x td{ font-size:calc(var(--u) * 2.1); padding:calc(var(--u) * .6) calc(var(--u) * .8); height:calc(var(--u) * 4); }
+.slide-card--deck .dk-grid td{ position:relative; }
+.slide-card--deck .dk-tlab{ position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3.6); color:#E03131; font-weight:400; pointer-events:none; }
+.slide-card--deck .dk-mko{ font-family:'Pretendard', sans-serif; font-size:.7em; font-weight:800; margin-left:.4em; }
+@media (max-width:1024px){
+  .slide-card--deck .dk-tables--x > div{ width:100%; }
+}
+.slide-card--deck .dk-mat .dk-mf{ font-size:.72em; }
+.slide-card--deck .dk-mat .dk-mf > span{ line-height:1.1; }

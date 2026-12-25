@@ -4181,9 +4181,143 @@ const CURRICULUM = [
       {
         title: '역행렬과 역행렬의 계산 2',
         slides: [
+          // ---- 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHXxNxEBPE/XYx6exxSxvjex9fpOqOk6Q/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">24차시</p>
+                <p class="dk-cover-title">역행렬과<br>역행렬의 계산 2</p>
+                <p class="dk-cover-sub">3단원 - 행렬과 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>행렬과 경제 현상 1</li>
+                <li><span>02</span>행렬과 경제 현상 2</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">원하는 재고를 확보하려면 얼마나 준비해야 할까?</p>
+              <p class="dk-mq dk-mq--n">어느 온라인 쇼핑몰은 동부와 서부에 두 개의 물류센터를 운영하고 있다. 두 물류센터에서는 운동화와 가방을 보관하고 있으며, 배송 효율을 높이기 위해 매주 일정한 비율로 상품을 다른 물류센터에 이동시킨다.</p>
+              <div class="dk-tables">
+                <div><p class="dk-tcap">[표1] 물류센터별 상품 이동 비율</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>'동부'에서</th><th>'서부'에서</th></tr></thead><tbody><tr><th>'동부'로</th><td>75%</td><td>50%</td></tr><tr><th>'서부'로</th><td>25%</td><td>50%</td></tr></tbody></table></div>
+                <div><p class="dk-tcap">[표2] 상품 이동 후 확보해야 하는 목표 재고</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>운동화</th><th>가방</th></tr></thead><tbody><tr><th>동부</th><td>80개</td><td>60개</td></tr><tr><th>서부</th><td>40개</td><td>40개</td></tr></tbody></table></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">원하는 재고를 확보하려면 얼마나 준비해야 할까?</p>
+              <p class="dk-mq">[표1]과 [표2]를 각각 행렬 A와 B로 나타내어 보자.</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb dk-mbm"><i>A</i> = <span class="dk-mat" style="--c:2"><span><span class="dk-mf"><span>3</span><span>4</span></span></span><span><span class="dk-mf"><span>1</span><span>2</span></span></span><span><span class="dk-mf"><span>1</span><span>4</span></span></span><span><span class="dk-mf"><span>1</span><span>2</span></span></span></span></span>&emsp;&emsp;<span class="blank-answer dk-mb dk-mbm"><i>B</i> = <span class="dk-mat" style="--c:2"><span>80</span><span>60</span><span>40</span><span>40</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">원하는 재고를 확보하려면 얼마나 준비해야 할까?</p>
+              <div class="dk-mqa">
+              <p class="dk-mq">상품을 이동하기 전 상품 수량을 행렬 X라고 나타낼 때,<br>행렬 A, B, X 사이의 관계식을 나타내시오.</p>
+              <p class="dk-mqa-a"><span class="blank-answer dk-mb"><i>A</i><i>X</i> = <i>B</i></span></p></div>
+              <div class="dk-tables dk-tables--sm">
+                <div><p class="dk-tcap">[표1] 물류센터별 상품 이동 비율</p><table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>'동부'에서</th><th>'서부'에서</th></tr></thead><tbody><tr><th>'동부'로</th><td><span class="dk-tlab"><i>A</i></span>75%</td><td>50%</td></tr><tr><th>'서부'로</th><td>25%</td><td>50%</td></tr></tbody></table></div>
+                <div><p class="dk-tcap">[표2] 상품 이동 후 확보해야 하는 목표 재고</p><table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>운동화</th><th>가방</th></tr></thead><tbody><tr><th>동부</th><td><span class="dk-tlab"><i>B</i></span>80개</td><td>60개</td></tr><tr><th>서부</th><td>40개</td><td>40개</td></tr></tbody></table></div>
+              </div>
+              <div class="dk-tables dk-tables--x">
+                <div><table class="dk-grid dk-grid--mt dk-grid--x"><thead><tr><th class="diag"></th><th>운동화</th><th>가방</th></tr></thead><tbody><tr><th>동부</th><td><span class="dk-tlab"><i>X</i></span></td><td></td></tr><tr><th>서부</th><td></td><td></td></tr></tbody></table></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">원하는 재고를 확보하려면 얼마나 준비해야 할까?</p>
+              <p class="dk-mq">X를 구하려면, 어떤 행렬의 연산을 활용해야 하는지 말하고, X를 구하시오.</p>
+              <p class="dk-meq dk-meq--l"><span class="blank-answer dk-mb dk-mbm"><i>A</i><sup>−1</sup> = 4<span class="dk-mat" style="--c:2"><span><span class="dk-mf"><span>1</span><span>2</span></span></span><span>−<span class="dk-mf"><span>1</span><span>2</span></span></span><span>−<span class="dk-mf"><span>1</span><span>4</span></span></span><span><span class="dk-mf"><span>3</span><span>4</span></span></span></span></span></p>
+              <p class="dk-meq dk-meq--l"><span class="blank-answer dk-mb dk-mbm"><i>X</i> = <i>A</i><sup>−1</sup><i>B</i> = 4<span class="dk-mat" style="--c:2"><span><span class="dk-mf"><span>1</span><span>2</span></span></span><span>−<span class="dk-mf"><span>1</span><span>2</span></span></span><span>−<span class="dk-mf"><span>1</span><span>4</span></span></span><span><span class="dk-mf"><span>3</span><span>4</span></span></span></span> <span class="dk-mat" style="--c:2"><span>80</span><span>60</span><span>40</span><span>40</span></span></span> <span class="blank-answer dk-mb dk-mbm">= <span class="dk-mat" style="--c:2"><span>80</span><span>40</span><span>40</span><span>60</span></span></span></p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">주어진 목표를 달성하기 위해 인력을 얼마나 투입해야 할까?</p>
+              <p class="dk-mq dk-mq--n">삼성전자와 LG전자의 가전 공장에서는 숙련 직원과 신입 직원이 TV와 냉장고를 만든다. 다음 표는 직원 1명이 하루에 만드는 제품의 수와 각 회사의 하루 목표 생산량을 나타낸 것이다. 목표 생산량을 맞추려면 각 회사에서 숙련 직원과 신입 직원을 몇 명씩 투입해야 할까?</p>
+              <div class="dk-tables">
+                <div><p class="dk-tcap">[표1] 직원 1명당 하루 생산량 (단위: 대)</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>숙련 직원</th><th>신입 직원</th></tr></thead><tbody><tr><th>TV</th><td>3</td><td>1</td></tr><tr><th>냉장고</th><td>2</td><td>1</td></tr></tbody></table></div>
+                <div><p class="dk-tcap">[표2] 회사별 하루 목표 생산량 (단위: 대)</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>삼성전자</th><th>LG전자</th></tr></thead><tbody><tr><th>TV</th><td>60</td><td>65</td></tr><tr><th>냉장고</th><td>50</td><td>45</td></tr></tbody></table></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">주어진 목표를 달성하기 위해 인력을 얼마나 투입해야 할까?</p>
+              <p class="dk-mq">[표1]과 [표2]를 각각 행렬 A와 B로 나타내어 보자.</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb dk-mbm"><i>A</i> = <span class="dk-mat" style="--c:2"><span>3</span><span>1</span><span>2</span><span>1</span></span></span>&emsp;&emsp;<span class="blank-answer dk-mb dk-mbm"><i>B</i> = <span class="dk-mat" style="--c:2"><span>60</span><span>65</span><span>50</span><span>45</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">주어진 목표를 달성하기 위해 인력을 얼마나 투입해야 할까?</p>
+              <p class="dk-mq">투입 인원(명)을 행렬 X를 표로 나타내면 다음과 같을 때,<br>A, B, X 사이의 관계식을 나타내시오.</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb"><i>A</i><i>X</i> = <i>B</i></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">주어진 목표를 달성하기 위해 인력을 얼마나 투입해야 할까?</p>
+              <p class="dk-mq">A의 역행렬이 존재하는지 확인하고, 존재하면 구하시오.</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb dk-mbm"><i>A</i><sup>−1</sup> = <span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>−2</span><span>3</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">주어진 목표를 달성하기 위해 인력을 얼마나 투입해야 할까?</p>
+              <p class="dk-mq">X를 구하고, 각 회사가 투입해야 할 숙련 직원과 신입 직원의 수를 말하시오.</p>
+              <p class="dk-meq dk-meq--l"><i>A</i><sup>−1</sup> = <span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>−2</span><span>3</span></span></p>
+              <p class="dk-meq dk-meq--l"><span class="blank-answer dk-mb dk-mbm"><i>X</i> = <i>A</i><sup>−1</sup><i>B</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>−2</span><span>3</span></span> <span class="dk-mat" style="--c:2"><span>60</span><span>65</span><span>50</span><span>45</span></span> = <span class="dk-mat" style="--c:2"><span>10</span><span>20</span><span>30</span><span>5</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">주어진 목표를 달성하기 위해 인력을 얼마나 투입해야 할까?</p>
+              <p class="dk-mq">삼성전자 하루 목표 생산량이 바뀌었을 때, 역행렬을 또 구해야 할까?</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb dk-mbm"><i>A</i><sup>−1</sup> = <span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>−2</span><span>3</span></span> <span class="dk-mko">그대로 쓰면 된다.</span></span></p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
