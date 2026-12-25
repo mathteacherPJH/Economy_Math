@@ -42,6 +42,10 @@
   - `dk-cover`(표지), `dk-toc`(목차), `dk-para`, `dk-center`
   - 빈칸 너비: `dk-w2/3/4/6`
 - 빈칸 주변의 괄호 `( )`는 쓰지 않습니다. 빈칸 칸 자체가 점선 박스로 보입니다.
+- **수식 글꼴은 Cambria(Math)** 입니다(`--font-math`). 변수 `<i>`, 행렬, 분수, 공식 줄(`dk-formula`, `dk-pformula`, `dk-uformula`, `dk-meq`, `dk-mt` 등)에 자동으로 들어갑니다. 문장 속 짧은 수식은 `<span class="dk-m">`로 감쌉니다. Times New Roman은 쓰지 않습니다.
+- 표지(`dk-cover`)는 제목 줄 수와 상관없이 카드 위아래 정가운데에 둡니다.
+- 컴퓨터 화면에서 내용이 쪽수 표시에 닿으면 `script.js`의 `fitDeck`이 그 장만 글자 단위를 자동으로 줄입니다(최대 20%). 그래도 새 장은 처음부터 넘치지 않게 만듭니다.
+- 검사할 때 Cambria 대신 폭이 같은 Caladea 글꼴을 설치해 확인합니다(`apt-get install fonts-crosextra-caladea`).
 
 ## 빈칸(정답) 규칙
 - 빈칸은 `<span class="blank-answer">정답</span>`으로 씁니다.

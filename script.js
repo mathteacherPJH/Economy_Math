@@ -312,6 +312,44 @@
     }
 
     typesetMath(card);
+    fitDeck(card);
+  }
+
+  /* ---------------- 덱 슬라이드 자동 맞춤 (컴퓨터 화면) ----------------
+     내용이 아래쪽 쪽수 표시에 닿으면 그 장만 글자 단위(--u)를 조금씩
+     줄여서 쪽수 표시 위에 들어오게 한다. 휴대폰·아이패드는 스크롤이라 제외. */
+  function fitDeck(card) {
+    if (!card || !card.classList.contains('slide-card--deck')) return;
+    const body = card.querySelector('.slide-body');
+    const nav = card.querySelector('.slide-nav');
+    if (!body) return;
+    body.style.removeProperty('--fit');
+    if (!nav || window.innerWidth <= 1024) return;
+    card.classList.add('dk-measuring');
+    const limit = () => nav.getBoundingClientRect().top - 8;
+    const bottom = () => {
+      let m = 0;
+      body.querySelectorAll('*').forEach((e) => {
+        if (e.closest('.dk-cover, .dk-center') || (e.closest('svg') && e.tagName.toLowerCase() !== 'svg')) return;
+        const r = e.getBoundingClientRect();
+        if (r.width && r.height) m = Math.max(m, r.bottom);
+      });
+      return m;
+    };
+    let f = 1;
+    while (bottom() > limit() && f > 0.8) {
+      f = Math.round((f - 0.02) * 100) / 100;
+      body.style.setProperty('--fit', f);
+    }
+    card.classList.remove('dk-measuring');
+  }
+  let fitTimer = null;
+  window.addEventListener('resize', () => {
+    clearTimeout(fitTimer);
+    fitTimer = setTimeout(() => fitDeck(document.querySelector('.slide-card--deck')), 150);
+  });
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => fitDeck(document.querySelector('.slide-card--deck')));
   }
 
   /* ---------------- 슬라이드 넘기기 ----------------
