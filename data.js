@@ -3611,7 +3611,7 @@ const CURRICULUM = [
                 <p class="dk-stem">어느 카페에서 판매하는 음료 한 잔의 가격 <i>P</i>(백 원)에 대한 수요함수와 공급함수가 각각</p>
                 <p class="dk-uformula"><i>d</i>(<i>P</i>) = −<i>P</i> + 180,&nbsp;&nbsp; <i>s</i>(<i>P</i>) = 2<i>P</i> + 30</p>
                 <p class="dk-stem">이다. 이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p>
-                <div class="dk-pbox dk-bogi"><p><span>ㄱ.</span><span class="dk-bv">음료의 가격이 4,000원일 때 초과수요량은 30개다.</span></p><p><span>ㄴ.</span><span class="dk-bv">음료의 가격이 7,000원일 때 <u class="dk-dotu">초과공급량은</u> 60개다.</span></p><p><span>ㄷ.</span><span class="dk-bv">음료의 가격이 7,000원일 때 시장이 균형을 향해 조정된다면 가격은 하락할 것이다.</span></p></div>
+                <div class="dk-pbox dk-bogi"><p><span>ㄱ.</span><span class="dk-bv">음료의 가격이 4,000원일 때 초과수요량은 30개다.</span></p><p><span>ㄴ.</span><span class="dk-bv">음료의 가격이 7,000원일 때 초과공급량은 60개다.</span></p><p><span>ㄷ.</span><span class="dk-bv">음료의 가격이 7,000원일 때 시장이 균형을 향해 조정된다면 가격은 하락할 것이다.</span></p></div>
                 <ol class="dk-choices dk-choices--3"><li><span>①</span>ㄱ</li><li><span>②</span>ㄴ</li><li><span>③</span>ㄱ, ㄴ</li><li><span>④</span>ㄴ, ㄷ</li><li><span>⑤</span>ㄱ, ㄴ, ㄷ</li></ol>
               </div>`
           },
@@ -3680,9 +3680,144 @@ const CURRICULUM = [
       {
         title: '행렬의 연산 1',
         slides: [
+          // ---- 21차시: 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로, 행렬은 HTML로 다시 씀) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHXwDAHYxo/5juHOw3sHEXvU_BaHNBg4A/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">21차시</p>
+                <p class="dk-cover-title">행렬의 연산 1</p>
+                <p class="dk-cover-sub">3단원 - 행렬과 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>행렬의 뜻과 연산</li>
+                <li><span>02</span>행렬의 곱셈</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 뜻과 연산</h2>
+              <p class="dk-sub">행렬</p>
+              <div class="dk-mdef">
+                <ul class="dk-list dk-list--plain dk-list--mdef">
+                  <li class="dk-term"><span class="dk-term-k">① <span class="blank-answer dk-mb dk-w3" data-order="1">행렬</span> :</span><span class="dk-term-v">수나 문자를 직사각형 모양으로 배열하여 괄호로 묶어 나타낸 것</span></li>
+                  <li class="dk-term"><span class="dk-term-k">② <span class="blank-answer dk-mb dk-w3" data-order="2">행</span> :</span><span class="dk-term-v">행렬의 가로줄 (제 <i>i</i> 행)</span></li>
+                  <li class="dk-term"><span class="dk-term-k">③ <span class="blank-answer dk-mb dk-w3" data-order="3">열</span> :</span><span class="dk-term-v">행렬의 세로줄 (제 <i>j</i> 열)</span></li>
+                  <li class="dk-term"><span class="dk-term-k">④ <span class="blank-answer dk-mb dk-w3" data-order="4">성분</span> :</span><span class="dk-term-v">제 <i>i</i> 행과 제 <i>j</i> 열이 만나는 위치의 값</span></li>
+                  <li class="dk-term"><span class="dk-term-k">⑤ <span class="dk-mk"><span class="blank-answer dk-mb dk-w3" data-order="5"><i>m</i> × <i>n</i> 행렬</span><span class="blank-answer dk-mb dk-mk-note" data-order="6"><em>(크기)</em></span></span> :</span><span class="dk-term-v">행의 개수 <i>m</i>개, 열의 개수 <i>n</i>개인 행렬</span></li>
+                </ul>
+                <div class="dk-sgraph dk-mdiag" aria-hidden="true"><svg viewBox="0 0 120 52">
+  <g class="g-ml"><text x="45" y="7">제1열</text><text x="71" y="7">제2열</text><text x="97" y="7">제3열</text><text x="4" y="25">제1행</text><text x="4" y="40">제2행</text></g>
+  <g stroke="#0EA5E9" stroke-width=".6" fill="#0EA5E9"><path d="M45 9 V13 M71 9 V13 M97 9 V13 M21 23.5 H26 M21 38.5 H26" fill="none"/><path d="M43.8 12.5 L45 14.6 L46.2 12.5 Z M69.8 12.5 L71 14.6 L72.2 12.5 Z M95.8 12.5 L97 14.6 L98.2 12.5 Z M25.5 22.3 L27.6 23.5 L25.5 24.7 Z M25.5 37.3 L27.6 38.5 L25.5 39.7 Z"/></g>
+  <g fill="none" stroke="#7AA7E8" stroke-width=".55"><rect x="36" y="18.5" width="70" height="10" rx="2"/><rect x="36" y="33.5" width="70" height="10" rx="2"/></g>
+  <g fill="none" stroke="#E879A6" stroke-width=".55"><rect x="40" y="16" width="10" height="30" rx="2"/><rect x="66" y="16" width="10" height="30" rx="2"/><rect x="92" y="16" width="10" height="30" rx="2"/></g>
+  <path d="M34 16 Q29 31 34 46 M108 16 Q113 31 108 46" fill="none" stroke="#222" stroke-width=".7"/>
+  <g class="g-mv"><text x="45" y="26">11</text><text x="71" y="26">10</text><text x="97" y="26">8</text><text x="45" y="41">8</text><text x="71" y="41">12</text><text x="97" y="41">4</text></g>
+</svg></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 뜻과 연산</h2>
+              <p class="dk-sub">서로 같은 행렬</p>
+              <p class="dk-mpara"><span class="blank-answer dk-mb dk-w3">크기</span>가 같고, <span class="blank-answer dk-mb dk-w3">성분</span>이 모두 같으면,<br>두 행렬 A, B가 서로 같은 행렬이라 한다.</p>
+              <p class="dk-meq"><i>A</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>2</span><span>3</span><span>4</span></span>&emsp;&emsp;<i>B</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>2</span><span>3</span><span>4</span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 뜻과 연산</h2>
+              <p class="dk-sub">행렬의 덧셈과 실수배</p>
+              <ol class="dk-mrows dk-mrows--big">
+                <li><span class="dk-mn">①</span><span class="dk-mx"><i>A</i> + <i>B</i> = <span class="dk-mat" style="--c:2"><span><i>a</i><sub>11</sub></span><span><i>a</i><sub>12</sub></span><span><i>a</i><sub>21</sub></span><span><i>a</i><sub>22</sub></span></span> + <span class="dk-mat" style="--c:2"><span><i>b</i><sub>11</sub></span><span><i>b</i><sub>12</sub></span><span><i>b</i><sub>21</sub></span><span><i>b</i><sub>22</sub></span></span> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:2"><span><i>a</i><sub>11</sub> + <i>b</i><sub>11</sub></span><span><i>a</i><sub>12</sub> + <i>b</i><sub>12</sub></span><span><i>a</i><sub>21</sub> + <i>b</i><sub>21</sub></span><span><i>a</i><sub>22</sub> + <i>b</i><sub>22</sub></span></span></span></span></li>
+                <li><span class="dk-mn">②</span><span class="dk-mx"><i>k</i><i>A</i> = <i>k</i><span class="dk-mat" style="--c:2"><span><i>a</i><sub>11</sub></span><span><i>a</i><sub>12</sub></span><span><i>a</i><sub>21</sub></span><span><i>a</i><sub>22</sub></span></span> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:2"><span><i>k</i><i>a</i><sub>11</sub></span><span><i>k</i><i>a</i><sub>12</sub></span><span><i>k</i><i>a</i><sub>21</sub></span><span><i>k</i><i>a</i><sub>22</sub></span></span></span></span></li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 뜻과 연산</h2>
+              <p class="dk-sub">행렬의 덧셈과 실수배 계산 성질</p>
+              <ol class="dk-mrows">
+                <li><span class="dk-mn">①</span><span class="dk-mx"><i>A</i> + <i>B</i> = <span class="blank-answer dk-mb"><i>B</i> + <i>A</i></span></span></li>
+                <li><span class="dk-mn">②</span><span class="dk-mx"><i>A</i> + (<i>B</i> + <i>C</i>) = <span class="blank-answer dk-mb">(<i>A</i> + <i>B</i>) + <i>C</i></span></span></li>
+                <li><span class="dk-mn">③</span><span class="dk-mx"><i>k</i>(<i>A</i> + <i>B</i>) = <span class="blank-answer dk-mb"><i>k</i><i>A</i> + <i>k</i><i>B</i></span></span></li>
+                <li><span class="dk-mn">④</span><span class="dk-mx">(<i>k</i> + <i>l</i>)<i>A</i> = <span class="blank-answer dk-mb"><i>k</i><i>A</i> + <i>l</i><i>A</i></span></span></li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 뜻과 연산</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제]</b> 다음을 계산하시오.</p>
+              </div>
+              <div class="dk-mprobs">
+                <p><span>(1)</span> <span class="dk-mat" style="--c:2"><span>2</span><span>3</span><span>−1</span><span>4</span></span> + <span class="dk-mat" style="--c:2"><span>−3</span><span>1</span><span>5</span><span>2</span></span> =</p>
+                <p><span>(2)</span> <span class="dk-mat" style="--c:2"><span>1</span><span>−2</span><span>3</span><span>0</span></span> − <span class="dk-mat" style="--c:2"><span>2</span><span>1</span><span>−1</span><span>4</span></span> =</p>
+                <p><span>(3)</span> 2<span class="dk-mat" style="--c:2"><span>3</span><span>−1</span><span>2</span><span>4</span></span> + 3<span class="dk-mat" style="--c:2"><span>−2</span><span>5</span><span>1</span><span>−3</span></span> =</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 곱셈</h2>
+              <p class="dk-sub">행렬의 곱셈</p>
+              <p class="dk-meq dk-meq--l"><i>A</i> = <span class="dk-mat" style="--c:2"><span><i>a</i><sub>11</sub></span><span><i>a</i><sub>12</sub></span><span><i>a</i><sub>21</sub></span><span><i>a</i><sub>22</sub></span></span>,&ensp; <i>B</i> = <span class="dk-mat" style="--c:2"><span><i>b</i><sub>11</sub></span><span><i>b</i><sub>12</sub></span><span><i>b</i><sub>21</sub></span><span><i>b</i><sub>22</sub></span></span></p>
+              <p class="dk-meq dk-meq--l"><i>A</i><i>B</i> = <span class="dk-mat" style="--c:2"><span><i>a</i><sub>11</sub></span><span><i>a</i><sub>12</sub></span><span><i>a</i><sub>21</sub></span><span><i>a</i><sub>22</sub></span></span> <span class="dk-mat" style="--c:2"><span><i>b</i><sub>11</sub></span><span><i>b</i><sub>12</sub></span><span><i>b</i><sub>21</sub></span><span><i>b</i><sub>22</sub></span></span> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:2"><span><i>a</i><sub>11</sub><i>b</i><sub>11</sub> + <i>a</i><sub>12</sub><i>b</i><sub>21</sub></span><span><i>a</i><sub>11</sub><i>b</i><sub>12</sub> + <i>a</i><sub>12</sub><i>b</i><sub>22</sub></span><span><i>a</i><sub>21</sub><i>b</i><sub>11</sub> + <i>a</i><sub>22</sub><i>b</i><sub>21</sub></span><span><i>a</i><sub>21</sub><i>b</i><sub>12</sub> + <i>a</i><sub>22</sub><i>b</i><sub>22</sub></span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 곱셈</h2>
+              <p class="dk-sub">행렬의 곱셈 계산 성질</p>
+              <ol class="dk-mrows">
+                <li><span class="dk-mn">①</span><span class="dk-mx"><i>A</i>(<i>B</i><i>C</i>) = <span class="blank-answer dk-mb">(<i>A</i><i>B</i>)<i>C</i></span></span></li>
+                <li><span class="dk-mn">②</span><span class="dk-mx"><u>일반적으로</u> <i>A</i><i>B</i> ≠ <span class="blank-answer dk-mb"><i>B</i><i>A</i></span></span></li>
+                <li><span class="dk-mn">③</span><span class="dk-mx"><u>일반적으로</u> <i>A</i><i>B</i> = <i>O</i> <span class="dk-nimp">⇒</span> <span class="blank-answer dk-mb dk-w6"><i>A</i> = <i>O</i> or <i>B</i> = <i>O</i></span></span></li>
+                <li><span class="dk-mn">④</span><span class="dk-mx"><i>A</i>(<i>B</i> + <i>C</i>) = <span class="blank-answer dk-mb"><i>A</i><i>B</i> + <i>A</i><i>C</i></span></span></li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬의 곱셈</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 행렬 <i>A</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>−1</span><span>0</span><span>3</span></span>, <i>B</i> = <span class="dk-mat" style="--c:2"><span>−1</span><span>2</span><span>2</span><span>−4</span></span>, <i>C</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>2</span><span>1</span><span>1</span></span>에 대해 다음 물음에 답하시오.</p>
+              </div>
+              <div class="dk-mprobs dk-mprobs--4">
+                <p><span>(1)</span> <i>A</i><i>B</i> =</p><p><span>(2)</span> <i>B</i><i>A</i> =</p><p><span>(3)</span> <i>B</i><i>C</i> =</p><p><span>(4)</span> <i>C</i><i>B</i> =</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           },
           {
             type: 'video',
@@ -3694,54 +3829,1030 @@ const CURRICULUM = [
       {
         title: '행렬의 연산 2',
         slides: [
+          // ---- 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHXxIseRUc/lHb81LdzJ-mlLDuwQIXHqw/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">22차시</p>
+                <p class="dk-cover-title">행렬의 연산 2</p>
+                <p class="dk-cover-sub">3단원 - 행렬과 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>행렬과 경제 현상 (덧셈, 실수배)</li>
+                <li><span>02</span>행렬과 경제 현상 (곱셈)</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">덧셈, 뺄셈과 실수배의 활용</p>
+              <p class="dk-mq dk-mq--n">어느 카페는 동구 매장과 서구 매장에서 커피와 밀크티를 판매하고 있다. 다음 표는 두 매장의 지난달과 이번 달 판매량을 나타낸 것이다.</p>
+              <div class="dk-tables">
+                <div><p class="dk-tcap">[표1] 지난달 판매량 (잔)</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>커피</th><th>밀크티</th></tr></thead><tbody><tr><th>동구</th><td>100</td><td>80</td></tr><tr><th>서구</th><td>60</td><td>120</td></tr></tbody></table></div>
+                <div><p class="dk-tcap">[표2] 이번 달 판매량 (잔)</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>커피</th><th>밀크티</th></tr></thead><tbody><tr><th>동구</th><td>110</td><td>90</td></tr><tr><th>서구</th><td>75</td><td>100</td></tr></tbody></table></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">덧셈, 뺄셈과 실수배의 활용</p>
+              <p class="dk-mq">[표1]과 [표2]를 각각 행렬 A와 B로 나타내어 보자.</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb dk-mbm"><i>A</i> = <span class="dk-mat" style="--c:2"><span>100</span><span>80</span><span>60</span><span>120</span></span></span>&emsp;&emsp;<span class="blank-answer dk-mb dk-mbm"><i>B</i> = <span class="dk-mat" style="--c:2"><span>110</span><span>90</span><span>75</span><span>100</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">덧셈, 뺄셈과 실수배의 활용</p>
+              <p class="dk-mq">두 달 동안 각 매장에서 판매한 커피와 밀크티의 총판매량을 알아보려고 한다.<br>어떤 행렬의 연산을 이용해야 할까?</p>
+              <div class="dk-mcase">
+                <div class="dk-mcase-l"><p><i>A</i> = <span class="dk-mat" style="--c:2"><span>100</span><span>80</span><span>60</span><span>120</span></span></p><p><i>B</i> = <span class="dk-mat" style="--c:2"><span>110</span><span>90</span><span>75</span><span>100</span></span></p></div>
+                <div class="dk-mcase-r"><span class="blank-answer dk-mb dk-mbm"><i>A</i> + <i>B</i> = <span class="dk-mat" style="--c:2"><span>210</span><span>170</span><span>135</span><span>220</span></span></span></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">덧셈, 뺄셈과 실수배의 활용</p>
+              <p class="dk-mq">지난달과 비교하여 이번 달의 판매량이 얼마나 증감했는지 알아보려고 한다.<br>어떤 행렬의 연산을 이용해야 할까?</p>
+              <div class="dk-mcase">
+                <div class="dk-mcase-l"><p><i>A</i> = <span class="dk-mat" style="--c:2"><span>100</span><span>80</span><span>60</span><span>120</span></span></p><p><i>B</i> = <span class="dk-mat" style="--c:2"><span>110</span><span>90</span><span>75</span><span>100</span></span></p></div>
+                <div class="dk-mcase-r"><span class="blank-answer dk-mb dk-mbm"><i>B</i> − <i>A</i> = <span class="dk-mat" style="--c:2"><span>10</span><span>10</span><span>15</span><span>−20</span></span></span></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">덧셈, 뺄셈과 실수배의 활용</p>
+              <p class="dk-mq">이번 달 판매량보다 20% 증가한 판매량을 다음 달의 목표로 설정하였다.<br>다음 달 목표 판매량을 나타낼 때는 어떤 행렬의 연산을 이용해야 할까?</p>
+              <div class="dk-mcase">
+                <div class="dk-mcase-l"><p><i>A</i> = <span class="dk-mat" style="--c:2"><span>100</span><span>80</span><span>60</span><span>120</span></span></p><p><i>B</i> = <span class="dk-mat" style="--c:2"><span>110</span><span>90</span><span>75</span><span>100</span></span></p></div>
+                <div class="dk-mcase-r"><span class="blank-answer dk-mb dk-mbm">1.2<i>B</i> = <span class="dk-mat" style="--c:2"><span>132</span><span>108</span><span>90</span><span>120</span></span></span></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">덧셈, 뺄셈과 실수배의 활용</p>
+              <p class="dk-mq">그렇다면, 커피 한 잔의 가격은 3,000원, 밀크티 한 잔의 가격이 4,000원일 때,<br>두 매장의 이번 달 총매출액을 각각 구하기 위해서는 어떤 행렬의 연산을 이용하면 좋을까?</p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">곱셈의 활용</p>
+              <div class="dk-tables">
+                <div><p class="dk-tcap">[표1] 팀별 구매 수량</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>스피커</th><th>마이크</th></tr></thead><tbody><tr><th>1팀</th><td>2대</td><td>5개</td></tr><tr><th>2팀</th><td>6대</td><td>2개</td></tr></tbody></table></div>
+                <div><p class="dk-tcap">[표2] 회사별 제품 가격 (단위: 만 원)</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>P 회사</th><th>Q 회사</th></tr></thead><tbody><tr><th>스피커</th><td>200</td><td>320</td></tr><tr><th>마이크</th><td>60</td><td>5</td></tr></tbody></table></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">곱셈의 활용</p>
+              <p class="dk-mq">[표1]과 [표2]를 각각 행렬 A와 B로 나타내어 보자.</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb dk-mbm"><i>A</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>5</span><span>6</span><span>2</span></span></span>&emsp;&emsp;<span class="blank-answer dk-mb dk-mbm"><i>B</i> = <span class="dk-mat" style="--c:2"><span>200</span><span>320</span><span>60</span><span>5</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">곱셈의 활용</p>
+              <p class="dk-mq">1팀이 P 회사에서 스피커 2대와 마이크 5개를 구매할 때 지불해야 하는 총비용을 구하시오.</p>
+              <div class="dk-mcase">
+                <div class="dk-mcase-l"><p><i>A</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>5</span><span>6</span><span>2</span></span></p><p><i>B</i> = <span class="dk-mat" style="--c:2"><span>200</span><span>320</span><span>60</span><span>5</span></span></p></div>
+                <div class="dk-mcase-r"><span class="blank-answer dk-mb dk-mbm">2 × 200 + 5 × 60 = 700<b>만 원</b></span></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">곱셈의 활용</p>
+              <p class="dk-mq">1팀과 2팀이 P 회사와 Q 회사에서 각각 제품을 구매할 때의 총비용을<br>하나의 행렬 C로 나타내려고 한다. 어떤 행렬의 연산을 이용해야 할까?</p>
+              <div class="dk-mcase">
+                <div class="dk-mcase-l"><p><i>A</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>5</span><span>6</span><span>2</span></span></p><p><i>B</i> = <span class="dk-mat" style="--c:2"><span>200</span><span>320</span><span>60</span><span>5</span></span></p></div>
+                <div class="dk-mcase-r"><span class="blank-answer dk-mb dk-mbm"><i>C</i> = <i>A</i><i>B</i> = <span class="dk-mat" style="--c:2"><span>700</span><span>665</span><span>1,320</span><span>1,930</span></span></span></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">곱셈의 활용</p>
+              <p class="dk-mq dk-mq--c">행렬 C의 각 성분은 어떤 비용을 의미하는가?&ensp;<span class="dk-mqm"><i>C</i> = <span class="dk-mat" style="--c:2"><span>700</span><span>665</span><span>1,320</span><span>1,930</span></span></span></p>
+              <ul class="dk-list dk-list--mc">
+                <li>행렬 C의 (1, 1) 성분 : <span class="blank-answer dk-w6">1팀, P회사 구입 비용</span></li>
+                <li>행렬 C의 (1, 2) 성분 : <span class="blank-answer dk-w6">1팀, Q회사 구입 비용</span></li>
+                <li>행렬 C의 (2, 1) 성분 : <span class="blank-answer dk-w6">2팀, P회사 구입 비용</span></li>
+                <li>행렬 C의 (2, 2) 성분 : <span class="blank-answer dk-w6">2팀, Q회사 구입 비용</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">곱셈의 활용</p>
+              <p class="dk-mq dk-mq--c">각 팀은 어느 회사에서 구매하는 것이 유리할까?&ensp;<span class="dk-mqm"><i>C</i> = <span class="dk-mat" style="--c:2"><span>700</span><span>665</span><span>1,320</span><span>1,930</span></span></span></p>
+              <ul class="dk-list dk-list--mc">
+                <li>1팀 : <span class="blank-answer dk-w3">Q회사</span></li>
+                <li>2팀 : <span class="blank-answer dk-w3">P회사</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">정리 1</p>
+              <p class="dk-mq">주어진 상황에서 어떤 행렬의 연산을 활용하는 게 좋을까?</p>
+              <ul class="dk-list dk-list--mc">
+                <li>총합의 계산 : <span class="blank-answer dk-w3">덧셈</span></li>
+                <li>증감, 변화량 계산 : <span class="blank-answer dk-w3">뺄셈</span></li>
+                <li>일정 비율 증가, 감소 계산 : <span class="blank-answer dk-w3">실수배</span></li>
+                <li>총비용, 총매출 계산 : <span class="blank-answer dk-w3">곱셈</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">정리 2</p>
+              <p class="dk-mq">경제 현상을 행렬로 나타내어 연산할 때 주의 사항</p>
+              <div class="dk-mnote">
+                <div><p class="dk-mnote-h">덧셈과 뺄셈</p><p>행렬의 <span class="blank-answer dk-w3">크기</span>가 같고,</p><p>행과 열의 <span class="blank-answer dk-w3">머리글</span>이 일치</p></div>
+                <div><p class="dk-mnote-h">곱셈</p><p>앞 행렬의 <span class="blank-answer dk-w4">열 머리글</span>과</p><p>뒤 행렬의 <span class="blank-answer dk-w4">행 머리글</span>이</p><p>순서까지 일치해야 함</p></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">빠진 내용 추가</p>
+              <p class="dk-mq">그렇다면, 커피 한 잔의 가격은 3,000원, 밀크티 한 잔의 가격이 4,000원일 때,<br>두 매장의 이번 달 총매출액을 각각 구하기 위해서는 어떤 행렬의 연산을 이용하면 좋을까?</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:2"><span>110</span><span>90</span><span>75</span><span>100</span></span> <span class="dk-mat" style="--c:1"><span>3,000</span><span>4,000</span></span> = <span class="dk-mat" style="--c:1"><span>690,000</span><span>625,000</span></span></span></p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
       {
         title: '역행렬과 역행렬의 계산 1',
         slides: [
+          // ---- 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHXxKBD2SA/5cpqOchToaazkfZb0WkTOw/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">23차시</p>
+                <p class="dk-cover-title">역행렬과<br>역행렬의 계산 1</p>
+                <p class="dk-cover-sub">3단원 - 행렬과 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>역행렬의 뜻</li>
+                <li><span>02</span>역행렬의 성질</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 뜻</h2>
+              <p class="dk-sub">역행렬의 의미</p>
+              <p class="dk-mq">2 × 2 행렬 <i>A</i>에 대하여 <span class="dk-mt"><i>A</i><i>X</i> = <i>X</i><i>A</i> = <i>E</i></span>를 만족하는 행렬 <i>X</i>가 존재할 때,<br><i>X</i>를 <i>A</i>의 역행렬이라고 한다.</p>
+              <p class="dk-minvbig"><i>X</i> = <span class="dk-minvw"><span class="blank-answer dk-mb" data-order="1"><i>A</i><sup>−1</sup></span><span class="blank-answer dk-minv-note" data-order="2"><em>inverse</em></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 뜻</h2>
+              <p class="dk-sub">역행렬의 계산 방법</p>
+              <p class="dk-mq">2 × 2 행렬 <span class="dk-mt"><i>A</i> = <span class="dk-mat" style="--c:2"><span><i>a</i></span><span><i>b</i></span><span><i>c</i></span><span><i>d</i></span></span></span>에 대하여</p>
+              <ol class="dk-mrows dk-mrows--big dk-minv">
+                <li><span class="dk-mn">①</span><span class="dk-mx"><i>A</i>의 역행렬&ensp;<i>A</i><sup>−1</sup> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mf"><span>1</span><span><i>a</i><i>d</i> − <i>b</i><i>c</i></span></span> <span class="dk-mat" style="--c:2"><span><i>d</i></span><span>−<i>b</i></span><span>−<i>c</i></span><span><i>a</i></span></span></span></span></li>
+                <li><span class="dk-mn">②</span><span class="dk-mx"><i>A</i>의 행렬식&ensp;det(<i>A</i>) = <span class="blank-answer dk-mb"><i>a</i><i>d</i> − <i>b</i><i>c</i></span>&ensp;<span class="dk-mnt">( det(<i>A</i>) ≠ 0 일 때만 역행렬이 존재)</span></span></li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 뜻</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 다음 행렬의 역행렬이 존재하는지 확인하고, 역행렬이 존재하면 그 행렬을 구하시오.</p>
+              </div>
+              <div class="dk-mprobs dk-mprobs--4">
+                <p><span>(1)</span> <i>A</i> = <span class="dk-mat" style="--c:2"><span>3</span><span>5</span><span>1</span><span>2</span></span></p><p><span>(2)</span> <i>A</i> = <span class="dk-mat" style="--c:2"><span>−3</span><span>2</span><span>9</span><span>−6</span></span></p><p><span>(3)</span> <i>A</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>−2</span><span>−2</span><span>−5</span></span></p><p><span>(4)</span> <i>A</i> = <span class="dk-mat" style="--c:2"><span>3</span><span>−4</span><span>−1</span><span>3</span></span></p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 뜻</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 2 × 2 행렬 <i>A</i>, <i>B</i>, <i>X</i>가 <i>A</i><i>X</i> = <i>B</i>를 만족할 때, 행렬 <i>X</i>를 구하시오.</p>
+              </div>
+              <div class="dk-mprobs dk-mprobs--2">
+                <p><span>(1)</span> <i>A</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>2</span><span>1</span><span>3</span></span>, <i>B</i> = <span class="dk-mat" style="--c:2"><span>4</span><span>5</span><span>5</span><span>7</span></span></p><p><span>(2)</span> <i>A</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>1</span><span>4</span><span>3</span></span>, <i>B</i> = <span class="dk-mat" style="--c:2"><span>−2</span><span>4</span><span>0</span><span>−6</span></span></p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 성질</h2>
+              <p class="dk-sub">역행렬의 계산 성질</p>
+              <ol class="dk-mrows dk-mrows--big dk-minv">
+                <li><span class="dk-mn">①</span><span class="dk-mx">(<i>A</i><sup>−1</sup>)<sup>−1</sup> = <span class="blank-answer dk-mb"><i>A</i></span></span></li>
+                <li><span class="dk-mn">②</span><span class="dk-mx">(<i>a</i><i>A</i>)<sup>−1</sup> = <span class="blank-answer dk-mb"><span class="dk-mf"><span>1</span><span><i>a</i></span></span><i>A</i><sup>−1</sup></span></span></li>
+                <li><span class="dk-mn">③</span><span class="dk-mx">(<i>A</i><i>B</i>)<sup>−1</sup> = <span class="blank-answer dk-mb"><i>B</i><sup>−1</sup><i>A</i><sup>−1</sup></span></span></li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 성질</h2>
+              <p class="dk-sub">행렬식의 계산 성질</p>
+              <ol class="dk-mrows dk-mrows--big dk-minv">
+                <li><span class="dk-mn">①</span><span class="dk-mx">det(<i>A</i><i>B</i>) = <span class="blank-answer dk-mb">det <i>A</i> × det <i>B</i></span></span></li>
+                <li><span class="dk-mn">②</span><span class="dk-mx">det(<i>A</i><sup>−1</sup>) = <span class="blank-answer dk-mb"><span class="dk-mf"><span>1</span><span>det <i>A</i></span></span></span>&ensp;<span class="dk-mnt">(단, det <i>A</i> ≠ 0)</span></span></li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 성질</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> <span class="dk-mt"><i>A</i> = <span class="dk-mat" style="--c:2"><span>−1</span><span>3</span><span>1</span><span>−2</span></span></span>에 대해 다음을 계산하시오.</p>
+              </div>
+              <div class="dk-mprobs">
+                <p><span>(1)</span> <i>A</i><sup>−1</sup> =</p><p><span>(2)</span> (<i>A</i><sup>−1</sup>)<sup>−1</sup> =</p><p><span>(3)</span> (2<i>A</i>)<sup>−1</sup> =</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 성질</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 2 × 2 행렬 <i>A</i>, <i>B</i>에 대해 다음 물음에 답하시오.</p>
+                <p>(1) <span class="dk-mt"><i>A</i><i>B</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>1</span><span>1</span><span>1</span></span></span>일 때, 행렬 <i>B</i><sup>−1</sup><i>A</i><sup>−1</sup>를 구하시오.</p>
+                <p>(2) <span class="dk-mt"><i>A</i><sup>−1</sup> = <span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>−1</span><span>2</span></span></span>, <span class="dk-mt"><i>B</i><sup>−1</sup> = <span class="dk-mat" style="--c:2"><span>1</span><span>−2</span><span>0</span><span>1</span></span></span>일 때 행렬 <span class="dk-mt">(<i>A</i><i>B</i>)<sup>−1</sup></span>를 구하시오.</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬의 성질</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 3]</b> 2 × 2 행렬 <i>A</i>, <i>B</i>의 행렬식에 관한 설명으로 옳은 것은 O, 틀린 것은 X 표시하시오.</p>
+                <p>(1) det <i>A</i> = 2, det <i>B</i> = 3이면 det <i>A</i><i>B</i> = 6이다. (&emsp;&ensp;)</p>
+                <p>(2) <i>A</i>의 역행렬이 존재하지 않으면, <i>A</i><i>B</i>도 역행렬이 존재하지 않는다. (&emsp;&ensp;)</p>
+                <p>(3) det <i>A</i><i>B</i> = 0이면 행렬 <i>A</i>, <i>B</i> 중 역행렬이 존재하지 않는 행렬이 있다. (&emsp;&ensp;)</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
       {
         title: '역행렬과 역행렬의 계산 2',
         slides: [
+          // ---- 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHXxNxEBPE/XYx6exxSxvjex9fpOqOk6Q/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">24차시</p>
+                <p class="dk-cover-title">역행렬과<br>역행렬의 계산 2</p>
+                <p class="dk-cover-sub">3단원 - 행렬과 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>행렬과 경제 현상 1</li>
+                <li><span>02</span>행렬과 경제 현상 2</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">원하는 재고를 확보하려면 얼마나 준비해야 할까?</p>
+              <p class="dk-mq dk-mq--n">어느 온라인 쇼핑몰은 동부와 서부에 두 개의 물류센터를 운영하고 있다. 두 물류센터에서는 운동화와 가방을 보관하고 있으며, 배송 효율을 높이기 위해 매주 일정한 비율로 상품을 다른 물류센터에 이동시킨다.</p>
+              <div class="dk-tables">
+                <div><p class="dk-tcap">[표1] 물류센터별 상품 이동 비율</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>'동부'에서</th><th>'서부'에서</th></tr></thead><tbody><tr><th>'동부'로</th><td>75%</td><td>50%</td></tr><tr><th>'서부'로</th><td>25%</td><td>50%</td></tr></tbody></table></div>
+                <div><p class="dk-tcap">[표2] 상품 이동 후 확보해야 하는 목표 재고</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>운동화</th><th>가방</th></tr></thead><tbody><tr><th>동부</th><td>80개</td><td>60개</td></tr><tr><th>서부</th><td>40개</td><td>40개</td></tr></tbody></table></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">원하는 재고를 확보하려면 얼마나 준비해야 할까?</p>
+              <p class="dk-mq">[표1]과 [표2]를 각각 행렬 A와 B로 나타내어 보자.</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb dk-mbm"><i>A</i> = <span class="dk-mat" style="--c:2"><span><span class="dk-mf"><span>3</span><span>4</span></span></span><span><span class="dk-mf"><span>1</span><span>2</span></span></span><span><span class="dk-mf"><span>1</span><span>4</span></span></span><span><span class="dk-mf"><span>1</span><span>2</span></span></span></span></span>&emsp;&emsp;<span class="blank-answer dk-mb dk-mbm"><i>B</i> = <span class="dk-mat" style="--c:2"><span>80</span><span>60</span><span>40</span><span>40</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">원하는 재고를 확보하려면 얼마나 준비해야 할까?</p>
+              <div class="dk-mqa">
+              <p class="dk-mq">상품을 이동하기 전 상품 수량을 행렬 X라고 나타낼 때,<br>행렬 A, B, X 사이의 관계식을 나타내시오.</p>
+              <p class="dk-mqa-a"><span class="blank-answer dk-mb"><i>A</i><i>X</i> = <i>B</i></span></p></div>
+              <div class="dk-tables dk-tables--sm">
+                <div><p class="dk-tcap">[표1] 물류센터별 상품 이동 비율</p><table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>'동부'에서</th><th>'서부'에서</th></tr></thead><tbody><tr><th>'동부'로</th><td><span class="dk-tlab"><i>A</i></span>75%</td><td>50%</td></tr><tr><th>'서부'로</th><td>25%</td><td>50%</td></tr></tbody></table></div>
+                <div><p class="dk-tcap">[표2] 상품 이동 후 확보해야 하는 목표 재고</p><table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>운동화</th><th>가방</th></tr></thead><tbody><tr><th>동부</th><td><span class="dk-tlab"><i>B</i></span>80개</td><td>60개</td></tr><tr><th>서부</th><td>40개</td><td>40개</td></tr></tbody></table></div>
+              </div>
+              <div class="dk-tables dk-tables--x">
+                <div><table class="dk-grid dk-grid--mt dk-grid--x"><thead><tr><th class="diag"></th><th>운동화</th><th>가방</th></tr></thead><tbody><tr><th>동부</th><td><span class="dk-tlab"><i>X</i></span></td><td></td></tr><tr><th>서부</th><td></td><td></td></tr></tbody></table></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">원하는 재고를 확보하려면 얼마나 준비해야 할까?</p>
+              <p class="dk-mq">X를 구하려면, 어떤 행렬의 연산을 활용해야 하는지 말하고, X를 구하시오.</p>
+              <p class="dk-meq dk-meq--l"><span class="blank-answer dk-mb dk-mbm"><i>A</i><sup>−1</sup> = 4<span class="dk-mat" style="--c:2"><span><span class="dk-mf"><span>1</span><span>2</span></span></span><span>−<span class="dk-mf"><span>1</span><span>2</span></span></span><span>−<span class="dk-mf"><span>1</span><span>4</span></span></span><span><span class="dk-mf"><span>3</span><span>4</span></span></span></span></span></p>
+              <p class="dk-meq dk-meq--l"><span class="blank-answer dk-mb dk-mbm"><i>X</i> = <i>A</i><sup>−1</sup><i>B</i> = 4<span class="dk-mat" style="--c:2"><span><span class="dk-mf"><span>1</span><span>2</span></span></span><span>−<span class="dk-mf"><span>1</span><span>2</span></span></span><span>−<span class="dk-mf"><span>1</span><span>4</span></span></span><span><span class="dk-mf"><span>3</span><span>4</span></span></span></span> <span class="dk-mat" style="--c:2"><span>80</span><span>60</span><span>40</span><span>40</span></span></span> <span class="blank-answer dk-mb dk-mbm">= <span class="dk-mat" style="--c:2"><span>80</span><span>40</span><span>40</span><span>60</span></span></span></p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">주어진 목표를 달성하기 위해 인력을 얼마나 투입해야 할까?</p>
+              <p class="dk-mq dk-mq--n">삼성전자와 LG전자의 가전 공장에서는 숙련 직원과 신입 직원이 TV와 냉장고를 만든다. 다음 표는 직원 1명이 하루에 만드는 제품의 수와 각 회사의 하루 목표 생산량을 나타낸 것이다. 목표 생산량을 맞추려면 각 회사에서 숙련 직원과 신입 직원을 몇 명씩 투입해야 할까?</p>
+              <div class="dk-tables">
+                <div><p class="dk-tcap">[표1] 직원 1명당 하루 생산량 (단위: 대)</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>숙련 직원</th><th>신입 직원</th></tr></thead><tbody><tr><th>TV</th><td>3</td><td>1</td></tr><tr><th>냉장고</th><td>2</td><td>1</td></tr></tbody></table></div>
+                <div><p class="dk-tcap">[표2] 회사별 하루 목표 생산량 (단위: 대)</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>삼성전자</th><th>LG전자</th></tr></thead><tbody><tr><th>TV</th><td>60</td><td>65</td></tr><tr><th>냉장고</th><td>50</td><td>45</td></tr></tbody></table></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">주어진 목표를 달성하기 위해 인력을 얼마나 투입해야 할까?</p>
+              <p class="dk-mq">[표1]과 [표2]를 각각 행렬 A와 B로 나타내어 보자.</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb dk-mbm"><i>A</i> = <span class="dk-mat" style="--c:2"><span>3</span><span>1</span><span>2</span><span>1</span></span></span>&emsp;&emsp;<span class="blank-answer dk-mb dk-mbm"><i>B</i> = <span class="dk-mat" style="--c:2"><span>60</span><span>65</span><span>50</span><span>45</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">주어진 목표를 달성하기 위해 인력을 얼마나 투입해야 할까?</p>
+              <p class="dk-mq">투입 인원(명)을 행렬 X를 표로 나타내면 다음과 같을 때,<br>A, B, X 사이의 관계식을 나타내시오.</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb"><i>A</i><i>X</i> = <i>B</i></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">주어진 목표를 달성하기 위해 인력을 얼마나 투입해야 할까?</p>
+              <p class="dk-mq">A의 역행렬이 존재하는지 확인하고, 존재하면 구하시오.</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb dk-mbm"><i>A</i><sup>−1</sup> = <span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>−2</span><span>3</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">주어진 목표를 달성하기 위해 인력을 얼마나 투입해야 할까?</p>
+              <p class="dk-mq">X를 구하고, 각 회사가 투입해야 할 숙련 직원과 신입 직원의 수를 말하시오.</p>
+              <p class="dk-meq dk-meq--l"><i>A</i><sup>−1</sup> = <span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>−2</span><span>3</span></span></p>
+              <p class="dk-meq dk-meq--l"><span class="blank-answer dk-mb dk-mbm"><i>X</i> = <i>A</i><sup>−1</sup><i>B</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>−2</span><span>3</span></span> <span class="dk-mat" style="--c:2"><span>60</span><span>65</span><span>50</span><span>45</span></span> = <span class="dk-mat" style="--c:2"><span>10</span><span>20</span><span>30</span><span>5</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">주어진 목표를 달성하기 위해 인력을 얼마나 투입해야 할까?</p>
+              <p class="dk-mq">삼성전자 하루 목표 생산량이 바뀌었을 때, 역행렬을 또 구해야 할까?</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb dk-mbm"><i>A</i><sup>−1</sup> = <span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>−2</span><span>3</span></span> <span class="dk-mko">그대로 쓰면 된다.</span></span></p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
       {
         title: '역행렬과 연립일차방정식 1',
         slides: [
+          // ---- 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHXxK_NpEw/EgXvkMddrvrkTPLKsCbtZA/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">25차시</p>
+                <p class="dk-cover-title">역행렬과<br>연립일차방정식 1</p>
+                <p class="dk-cover-sub">3단원 - 행렬과 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>역행렬과 연립일차방정식</li>
+                <li><span>02</span>연립일차방정식의 해의 존재성</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬과 연립일차방정식</h2>
+              <p class="dk-sub">연립일차방정식의 행렬 표현</p>
+              <p class="dk-mq">연립일차방정식 <span class="dk-mt"><span class="dk-sys"><span><i>a</i><i>x</i> + <i>b</i><i>y</i> = <i>p</i></span><span><i>c</i><i>x</i> + <i>d</i><i>y</i> = <i>q</i></span></span></span>를 행렬로 표현하면 <span class="blank-answer dk-mb" data-order="1"><i>A</i><i>X</i> = <i>B</i></span>이다.</p>
+              <p class="dk-meq dk-mabx"><span><i>A</i> = <span class="blank-answer dk-mb dk-mbm" data-order="2"><span class="dk-mat" style="--c:2"><span><i>a</i></span><span><i>b</i></span><span><i>c</i></span><span><i>d</i></span></span></span></span><span><i>X</i> = <span class="blank-answer dk-mb dk-mbm" data-order="3"><span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span></span></span><span><i>B</i> = <span class="blank-answer dk-mb dk-mbm" data-order="4"><span class="dk-mat" style="--c:1"><span><i>p</i></span><span><i>q</i></span></span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬과 연립일차방정식</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 다음 연립일차방정식을 행렬을 활용하여 <span class="dk-mt"><i>A</i><i>X</i> = <i>B</i></span>꼴로 나타내시오.</p>
+              </div>
+              <div class="dk-mprobs"><p><span>(1)</span> <span class="dk-sys"><span>5<i>x</i> + 7<i>y</i> = 32</span><span>4<i>x</i> − 3<i>y</i> = 1</span></span></p><p><span>(2)</span> <span class="dk-sys"><span>6<i>x</i> − 11<i>y</i> = −8</span><span>9<i>x</i> + 2<i>y</i> = 41</span></span></p><p><span>(3)</span> <span class="dk-sys"><span>8<i>x</i> + 3<i>y</i> = 50</span><span>−5<i>x</i> + 12<i>y</i> = 7</span></span></p></div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬과 연립일차방정식</h2>
+              <p class="dk-sub">역행렬을 활용한 연립일차방정식의 풀이</p>
+              <p class="dk-mq">연립일차방정식 <span class="dk-mt"><span class="dk-mat" style="--c:2"><span><i>a</i></span><span><i>b</i></span><span><i>c</i></span><span><i>d</i></span></span> <span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span> = <span class="dk-mat" style="--c:1"><span><i>p</i></span><span><i>q</i></span></span></span>에 대해 <span class="dk-mt"><i>A</i> = <span class="dk-mat" style="--c:2"><span><i>a</i></span><span><i>b</i></span><span><i>c</i></span><span><i>d</i></span></span></span>, <span class="dk-mt">det <i>A</i> ≠ 0</span>이면</p>
+              <p class="dk-meq"><span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mf"><span>1</span><span>det <i>A</i></span></span> <span class="dk-mat" style="--c:2"><span><i>d</i></span><span>−<i>b</i></span><span>−<i>c</i></span><span><i>a</i></span></span> <span class="dk-mat" style="--c:1"><span><i>p</i></span><span><i>q</i></span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">역행렬과 연립일차방정식</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제]</b> 다음 연립일차방정식을 행렬로 나타낸 뒤, 역행렬을 활용하여 해를 구하시오.</p>
+              </div>
+              <div class="dk-mprobs"><p><span>(1)</span> <span class="dk-sys"><span>2<i>x</i> − 3<i>y</i> = −2</span><span><i>x</i> − <i>y</i> = 1</span></span></p><p><span>(2)</span> <span class="dk-sys"><span><i>x</i> − 2<i>y</i> = 5</span><span>−<i>x</i> + 3<i>y</i> = −6</span></span></p><p><span>(3)</span> <span class="dk-sys"><span>2<i>x</i> + 3<i>y</i> = −5</span><span>−<i>x</i> + 2<i>y</i> = −8</span></span></p></div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식의 해의 존재성</h2>
+              <p class="dk-sub">행렬식에 따른 해의 개수</p>
+              <p class="dk-mq">연립일차방정식 <span class="dk-mt"><span class="dk-mat" style="--c:2"><span><i>a</i></span><span><i>b</i></span><span><i>c</i></span><span><i>d</i></span></span> <span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span> = <span class="dk-mat" style="--c:1"><span><i>p</i></span><span><i>q</i></span></span></span>에 대해 다음이 성립한다. (단, <span class="dk-mt"><i>A</i> = <span class="dk-mat" style="--c:2"><span><i>a</i></span><span><i>b</i></span><span><i>c</i></span><span><i>d</i></span></span></span>)</p>
+              <ol class="dk-mrows dk-msol">
+                <li><span class="dk-mn">①</span><span class="dk-mx"><span class="dk-mt">det <i>A</i> ≠ 0</span> 이면, <span class="blank-answer dk-w6">해가 유일하게 존재한다</span></span></li>
+                <li><span class="dk-mn">②</span><span class="dk-mx"><span class="dk-mt">det <i>A</i> = 0</span> 이면, <span class="blank-answer dk-w4">해가 무수히 많다</span> 또는 <span class="blank-answer dk-w4">해가 없다</span></span></li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식의 해의 존재성</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 1]</b> 연립일차방정식 <span class="dk-mt"><span class="dk-sys"><span>3<i>x</i> + <i>k</i><i>y</i> = 7</span><span>6<i>x</i> + 4<i>y</i> = 11</span></span></span>에 대해 다음 물음에 답하시오.</p>
+                <p>(1) 연립일차방정식의 해가 오직 하나만 존재하도록 하는 실수 <i>k</i>의 값의 조건을 구하시오.</p>
+                <p>(2) 연립일차방정식의 해가 존재하지 않도록 하는 실수 <i>k</i>의 값을 구하시오.</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식의 해의 존재성</h2>
+              <p class="dk-sub">개념 확인 문제</p>
+              <div class="dk-probset">
+                <p><b class="dk-qtag">[문제 2]</b> 연립일차방정식 <span class="dk-mt"><span class="dk-sys"><span>2<i>x</i> − <i>y</i> = <i>k</i></span><span>−6<i>x</i> + 3<i>y</i> = 9</span></span></span>에 대하여 다음 물음에 답하시오.</p>
+                <p>(1) 연립일차방정식의 해를 갖지 않도록 하는 <i>k</i>의 값의 조건을 구하시오.</p>
+                <p>(2) 연립일차방정식의 해가 무수히 많도록 하는 <i>k</i>의 값을 구하시오.</p>
+              </div>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
       {
         title: '역행렬과 연립일차방정식 2',
         slides: [
+          // ---- 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHXxLH3Qoc/nGsM89qOh6OYPUV5LT3MoQ/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">26차시</p>
+                <p class="dk-cover-title">역행렬과<br>연립일차방정식 2</p>
+                <p class="dk-cover-sub">3단원 - 행렬과 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>연립일차방정식과 경제 현상 문제 해결법</li>
+                <li><span>02</span>여러 가지 경제 상황 예시</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">역행렬로 연립일차방정식 문제 푸는 방법 설명</p>
+              <div class="dk-mctx">
+                <p>어느 카페에서는 아메리카노와 라떼를 판매하고 있다. 이 카페를 이용한 한 고객이 서로 다른 날 음료를 구매한 영수증 내역은 다음과 같다. 아메리카노 한 잔의 가격과 라떼 한 잔의 가격을 각각 구하시오.</p>
+                <table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>아메리카노</th><th>라떼</th><th>결제 금액</th></tr></thead><tbody><tr><th>첫째 날</th><td>3잔</td><td>2잔</td><td>17,000원</td></tr><tr><th>둘째 날</th><td>2잔</td><td>4잔</td><td>22,000원</td></tr></tbody></table>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">역행렬로 연립일차방정식 문제 푸는 방법 설명</p>
+              <div class="dk-mctx">
+                <p>어느 카페에서는 아메리카노와 라떼를 판매하고 있다. 이 카페를 이용한 한 고객이 서로 다른 날 음료를 구매한 영수증 내역은 다음과 같다. 아메리카노 한 잔의 가격과 라떼 한 잔의 가격을 각각 구하시오.</p>
+                <table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>아메리카노</th><th>라떼</th><th>결제 금액</th></tr></thead><tbody><tr><th>첫째 날</th><td>3잔</td><td>2잔</td><td>17,000원</td></tr><tr><th>둘째 날</th><td>2잔</td><td>4잔</td><td>22,000원</td></tr></tbody></table>
+              </div>
+              <p class="dk-mstep">(1) 문제에 제시된 두 수량을 <i>x</i>, <i>y</i>로 나타낸다.</p>
+              <ul class="dk-list dk-list--mc dk-list--ms">
+                <li>소재 1 : 아메리카노 <span class="blank-answer dk-mb"><i>x</i></span></li>
+                <li>소재 2 : 라떼 <span class="blank-answer dk-mb"><i>y</i></span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">역행렬로 연립일차방정식 문제 푸는 방법 설명</p>
+              <div class="dk-mctx">
+                <p>어느 카페에서는 아메리카노와 라떼를 판매하고 있다. 이 카페를 이용한 한 고객이 서로 다른 날 음료를 구매한 영수증 내역은 다음과 같다. 아메리카노 한 잔의 가격과 라떼 한 잔의 가격을 각각 구하시오.</p>
+                <table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>아메리카노</th><th>라떼</th><th>결제 금액</th></tr></thead><tbody><tr><th>첫째 날</th><td>3잔</td><td>2잔</td><td>17,000원</td></tr><tr><th>둘째 날</th><td>2잔</td><td>4잔</td><td>22,000원</td></tr></tbody></table>
+              </div>
+              <p class="dk-mstep">(2) 주어진 정보 두 가지로 연립일차방정식으로 나타내기</p>
+              <ul class="dk-list dk-list--mc dk-list--ms">
+                <li>정보 1 : 첫째 날 결제 금액 <span class="blank-answer dk-mb">3<i>x</i> + 2<i>y</i> = 17,000</span></li>
+                <li>정보 2 : 둘째 날 결제 금액 <span class="blank-answer dk-mb">2<i>x</i> + 4<i>y</i> = 22,000</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">역행렬로 연립일차방정식 문제 푸는 방법 설명</p>
+              <div class="dk-mctx">
+                <p>어느 카페에서는 아메리카노와 라떼를 판매하고 있다. 이 카페를 이용한 한 고객이 서로 다른 날 음료를 구매한 영수증 내역은 다음과 같다. 아메리카노 한 잔의 가격과 라떼 한 잔의 가격을 각각 구하시오.</p>
+                <table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>아메리카노</th><th>라떼</th><th>결제 금액</th></tr></thead><tbody><tr><th>첫째 날</th><td>3잔</td><td>2잔</td><td>17,000원</td></tr><tr><th>둘째 날</th><td>2잔</td><td>4잔</td><td>22,000원</td></tr></tbody></table>
+              </div>
+              <p class="dk-mstep">(3) 행렬을 이용하여 <span class="dk-mt"><i>A</i><i>X</i> = <i>B</i></span>꼴로 나타낸다.</p>
+              <p class="dk-meq dk-mabx dk-mabx--s"><span class="dk-mko">행렬 :</span><span><i>A</i> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:2"><span>3</span><span>2</span><span>2</span><span>4</span></span></span></span><span><i>X</i> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span></span></span><span><i>B</i> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:1"><span>17,000</span><span>22,000</span></span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">역행렬로 연립일차방정식 문제 푸는 방법 설명</p>
+              <div class="dk-mctx">
+                <p>어느 카페에서는 아메리카노와 라떼를 판매하고 있다. 이 카페를 이용한 한 고객이 서로 다른 날 음료를 구매한 영수증 내역은 다음과 같다. 아메리카노 한 잔의 가격과 라떼 한 잔의 가격을 각각 구하시오.</p>
+                <table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>아메리카노</th><th>라떼</th><th>결제 금액</th></tr></thead><tbody><tr><th>첫째 날</th><td>3잔</td><td>2잔</td><td>17,000원</td></tr><tr><th>둘째 날</th><td>2잔</td><td>4잔</td><td>22,000원</td></tr></tbody></table>
+              </div>
+              <p class="dk-mstep">(4) 역행렬을 계산한다.</p>
+              <p class="dk-meq dk-meq--c"><span class="dk-mko">역행렬 :</span> <i>A</i><sup>−1</sup> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mf"><span>1</span><span>8</span></span><span class="dk-mat" style="--c:2"><span>4</span><span>−2</span><span>−2</span><span>3</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">역행렬로 연립일차방정식 문제 푸는 방법 설명</p>
+              <div class="dk-mctx">
+                <p>어느 카페에서는 아메리카노와 라떼를 판매하고 있다. 이 카페를 이용한 한 고객이 서로 다른 날 음료를 구매한 영수증 내역은 다음과 같다. 아메리카노 한 잔의 가격과 라떼 한 잔의 가격을 각각 구하시오.</p>
+                <table class="dk-grid dk-grid--mt dk-grid--sm"><thead><tr><th class="diag"></th><th>아메리카노</th><th>라떼</th><th>결제 금액</th></tr></thead><tbody><tr><th>첫째 날</th><td>3잔</td><td>2잔</td><td>17,000원</td></tr><tr><th>둘째 날</th><td>2잔</td><td>4잔</td><td>22,000원</td></tr></tbody></table>
+              </div>
+              <p class="dk-mstep">(5) 해를 계산한다.</p>
+              <p class="dk-meq dk-meq--c"><span class="dk-mko">해 :</span> <i>X</i> = <i>A</i><sup>−1</sup><i>B</i> = <span class="blank-answer dk-mb dk-mbm"><span class="dk-mf"><span>1</span><span>8</span></span><span class="dk-mat" style="--c:2"><span>4</span><span>−2</span><span>−2</span><span>3</span></span> <span class="dk-mat" style="--c:1"><span>17,000</span><span>22,000</span></span></span> <span class="blank-answer dk-mb dk-mbm">= <span class="dk-mat" style="--c:1"><span>3,000</span><span>4,000</span></span></span></p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 1 - 시장의 균형가격과 균형거래량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 시장에서 보조배터리의 수요함수와 공급함수가 각각 다음과 같다고 한다.</p>
+                <p class="dk-mctx-c"><i>d</i>(<i>P</i>) = −2<i>P</i> + 100,&emsp;<i>s</i>(<i>P</i>) = <i>P</i> + 10</p>
+                <p>이때 이 시장에서 보조배터리의 균형가격과 균형거래량을 역행렬을 이용하여 구하시오.</p>
+                <p>(단, <i>P</i>는 가격(천 원), <i>d</i>(<i>P</i>)는 수요량(개), <i>s</i>(<i>P</i>)는 공급량(개)을 나타낸다.)</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">🔋</div>
+              </div>
+              <p class="dk-mstep">(1) 소재</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb"><span class="dk-mko">균형가격</span> <i>x</i>&emsp;&emsp;<span class="dk-mko">균형거래량</span> <i>y</i></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 1 - 시장의 균형가격과 균형거래량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 시장에서 보조배터리의 수요함수와 공급함수가 각각 다음과 같다고 한다.</p>
+                <p class="dk-mctx-c"><i>d</i>(<i>P</i>) = −2<i>P</i> + 100,&emsp;<i>s</i>(<i>P</i>) = <i>P</i> + 10</p>
+                <p>이때 이 시장에서 보조배터리의 균형가격과 균형거래량을 역행렬을 이용하여 구하시오.</p>
+                <p>(단, <i>P</i>는 가격(천 원), <i>d</i>(<i>P</i>)는 수요량(개), <i>s</i>(<i>P</i>)는 공급량(개)을 나타낸다.)</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">🔋</div>
+              </div>
+              <p class="dk-mstep">(2) 연립일차방정식</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><span class="dk-sys"><span>2<i>x</i> + <i>y</i> = 100</span><span>−<i>x</i> + <i>y</i> = 10</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 1 - 시장의 균형가격과 균형거래량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 시장에서 보조배터리의 수요함수와 공급함수가 각각 다음과 같다고 한다.</p>
+                <p class="dk-mctx-c"><i>d</i>(<i>P</i>) = −2<i>P</i> + 100,&emsp;<i>s</i>(<i>P</i>) = <i>P</i> + 10</p>
+                <p>이때 이 시장에서 보조배터리의 균형가격과 균형거래량을 역행렬을 이용하여 구하시오.</p>
+                <p>(단, <i>P</i>는 가격(천 원), <i>d</i>(<i>P</i>)는 수요량(개), <i>s</i>(<i>P</i>)는 공급량(개)을 나타낸다.)</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">🔋</div>
+              </div>
+              <p class="dk-mstep">(3) 행렬화</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:2"><span>2</span><span>1</span><span>−1</span><span>1</span></span> <span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span> = <span class="dk-mat" style="--c:1"><span>100</span><span>10</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 1 - 시장의 균형가격과 균형거래량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 시장에서 보조배터리의 수요함수와 공급함수가 각각 다음과 같다고 한다.</p>
+                <p class="dk-mctx-c"><i>d</i>(<i>P</i>) = −2<i>P</i> + 100,&emsp;<i>s</i>(<i>P</i>) = <i>P</i> + 10</p>
+                <p>이때 이 시장에서 보조배터리의 균형가격과 균형거래량을 역행렬을 이용하여 구하시오.</p>
+                <p>(단, <i>P</i>는 가격(천 원), <i>d</i>(<i>P</i>)는 수요량(개), <i>s</i>(<i>P</i>)는 공급량(개)을 나타낸다.)</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">🔋</div>
+              </div>
+              <p class="dk-mstep">(4) 역행렬 계산</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><i>A</i><sup>−1</sup> = <span class="dk-mf"><span>1</span><span>3</span></span><span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>1</span><span>2</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 1 - 시장의 균형가격과 균형거래량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 시장에서 보조배터리의 수요함수와 공급함수가 각각 다음과 같다고 한다.</p>
+                <p class="dk-mctx-c"><i>d</i>(<i>P</i>) = −2<i>P</i> + 100,&emsp;<i>s</i>(<i>P</i>) = <i>P</i> + 10</p>
+                <p>이때 이 시장에서 보조배터리의 균형가격과 균형거래량을 역행렬을 이용하여 구하시오.</p>
+                <p>(단, <i>P</i>는 가격(천 원), <i>d</i>(<i>P</i>)는 수요량(개), <i>s</i>(<i>P</i>)는 공급량(개)을 나타낸다.)</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">🔋</div>
+              </div>
+              <p class="dk-mstep">(5) 해 구하기</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span> = <span class="dk-mf"><span>1</span><span>3</span></span><span class="dk-mat" style="--c:2"><span>1</span><span>−1</span><span>1</span><span>2</span></span> <span class="dk-mat" style="--c:1"><span>100</span><span>10</span></span> =</span> <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:1"><span>30</span><span>40</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 2 - 제품의 판매량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 전자제품 판매점에서는 노트북과 데스크톱을 판매하고 있다. 지난해 두 제품의 총판매량은 400대였다. 올해는 지난해보다 노트북 판매량이 20% 증가하고, 데스크톱 판매량은 10% 감소하였다. 그 결과 올해 두 제품의 총판매량은 지난해보다 35대 증가하였다. 지난해 판매한 노트북과 데스크톱은 각각 몇 대 였는지 역행렬을 이용하여 구하시오.</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">💻🖥️</div>
+              </div>
+              <p class="dk-mstep">(1) 소재</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb"><span class="dk-mko">노트북 판매량</span> <i>x</i>&emsp;&emsp;<span class="dk-mko">데스크톱 판매량</span> <i>y</i></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 2 - 제품의 판매량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 전자제품 판매점에서는 노트북과 데스크톱을 판매하고 있다. 지난해 두 제품의 총판매량은 400대였다. 올해는 지난해보다 노트북 판매량이 20% 증가하고, 데스크톱 판매량은 10% 감소하였다. 그 결과 올해 두 제품의 총판매량은 지난해보다 35대 증가하였다. 지난해 판매한 노트북과 데스크톱은 각각 몇 대 였는지 역행렬을 이용하여 구하시오.</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">💻🖥️</div>
+              </div>
+              <p class="dk-mstep">(2) 연립일차방정식</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><span class="dk-sys"><span><i>x</i> + <i>y</i> = 400</span><span>0.2<i>x</i> − 0.1<i>y</i> = 35</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 2 - 제품의 판매량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 전자제품 판매점에서는 노트북과 데스크톱을 판매하고 있다. 지난해 두 제품의 총판매량은 400대였다. 올해는 지난해보다 노트북 판매량이 20% 증가하고, 데스크톱 판매량은 10% 감소하였다. 그 결과 올해 두 제품의 총판매량은 지난해보다 35대 증가하였다. 지난해 판매한 노트북과 데스크톱은 각각 몇 대 였는지 역행렬을 이용하여 구하시오.</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">💻🖥️</div>
+              </div>
+              <p class="dk-mstep">(3) 행렬화</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:2"><span>1</span><span>1</span><span>0.2</span><span>−0.1</span></span> <span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span> = <span class="dk-mat" style="--c:1"><span>400</span><span>35</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 2 - 제품의 판매량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 전자제품 판매점에서는 노트북과 데스크톱을 판매하고 있다. 지난해 두 제품의 총판매량은 400대였다. 올해는 지난해보다 노트북 판매량이 20% 증가하고, 데스크톱 판매량은 10% 감소하였다. 그 결과 올해 두 제품의 총판매량은 지난해보다 35대 증가하였다. 지난해 판매한 노트북과 데스크톱은 각각 몇 대 였는지 역행렬을 이용하여 구하시오.</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">💻🖥️</div>
+              </div>
+              <p class="dk-mstep">(4) 역행렬 계산</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><i>A</i><sup>−1</sup> = −<span class="dk-mf"><span>10</span><span>3</span></span><span class="dk-mat" style="--c:2"><span>−0.1</span><span>−1</span><span>−0.2</span><span>1</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">연립일차방정식 문제 해결 방법</h2>
+              <p class="dk-sub">경제 현상 2 - 제품의 판매량 알아내기</p>
+              <div class="dk-mctx">
+                <div><p>어느 전자제품 판매점에서는 노트북과 데스크톱을 판매하고 있다. 지난해 두 제품의 총판매량은 400대였다. 올해는 지난해보다 노트북 판매량이 20% 증가하고, 데스크톱 판매량은 10% 감소하였다. 그 결과 올해 두 제품의 총판매량은 지난해보다 35대 증가하였다. 지난해 판매한 노트북과 데스크톱은 각각 몇 대 였는지 역행렬을 이용하여 구하시오.</p></div>
+                <div class="dk-mctx-emo" aria-hidden="true">💻🖥️</div>
+              </div>
+              <p class="dk-mstep">(5) 해 구하기</p>
+              <p class="dk-meq dk-meq--c"><span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:1"><span><i>x</i></span><span><i>y</i></span></span> = −<span class="dk-mf"><span>10</span><span>3</span></span><span class="dk-mat" style="--c:2"><span>−0.1</span><span>−1</span><span>−0.2</span><span>1</span></span> <span class="dk-mat" style="--c:1"><span>400</span><span>35</span></span> =</span> <span class="blank-answer dk-mb dk-mbm">−<span class="dk-mf"><span>10</span><span>3</span></span><span class="dk-mat" style="--c:1"><span>−75</span><span>−45</span></span> =</span> <span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:1"><span>250</span><span>150</span></span></span></p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
       {
         title: '3단원 마무리 문제',
         slides: [
+          // ---- 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHXxMKibJw/rmUOazuewAXop3rCIV5Lxw/view?embed'
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">27차시</p>
+                <p class="dk-cover-title">3단원 마무리 문제</p>
+                <p class="dk-cover-sub">3단원 - 행렬과 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--big">
+                <p class="dk-qno">01</p>
+                <p class="dk-stem">행렬 <span class="dk-mt"><i>A</i> = <span class="dk-mat" style="--c:3"><span>3</span><span>−1</span><span>2</span><span>4</span><span>0</span><span>5</span></span> = (<i>a</i><sub><i>i</i><i>j</i></sub>)</span>에 대하여 <span class="dk-mt"><i>a</i><sub>23</sub></span>의 값은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>−1</li><li><span>②</span>0</li><li><span>③</span>2</li><li><span>④</span>3</li><li><span>⑤</span>5</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--big">
+                <p class="dk-qno">02</p>
+                <p class="dk-stem">두 행렬</p>
+                <p class="dk-uformula"><i>A</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>−1</span><span>3</span><span>4</span></span>,&emsp;<i>B</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>3</span><span>−2</span><span>5</span></span></p>
+                <p class="dk-stem">에 대하여 행렬 <span class="dk-mt"><i>A</i> + <i>B</i></span>의 (2, 1) 성분의 값은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>−1</li><li><span>②</span>0</li><li><span>③</span>1</li><li><span>④</span>2</li><li><span>⑤</span>3</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--big">
+                <p class="dk-qno">03</p>
+                <p class="dk-stem">두 행렬</p>
+                <p class="dk-uformula"><i>A</i> = <span class="dk-mat" style="--c:2"><span>1</span><span>2</span><span>2</span><span>1</span></span>,&emsp;<i>B</i> = <span class="dk-mat" style="--c:2"><span>3</span><span>0</span><span>1</span><span>4</span></span></p>
+                <p class="dk-stem">에 대하여 행렬 <span class="dk-mt"><i>A</i><i>B</i></span>의 (1, 2) 성분의 값은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>4</li><li><span>②</span>6</li><li><span>③</span>7</li><li><span>④</span>8</li><li><span>⑤</span>10</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--big">
+                <p class="dk-qno">04</p>
+                <p class="dk-stem">실수 <i>k</i>에 대하여 행렬</p>
+                <p class="dk-uformula"><i>A</i> = <span class="dk-mat" style="--c:2"><span><i>k</i></span><span>2</span><span>3</span><span>1</span></span></p>
+                <p class="dk-stem">의 역행렬이 존재하지 않도록 하는 <i>k</i>의 값은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>6</li><li><span>②</span>7</li><li><span>③</span>8</li><li><span>④</span>9</li><li><span>⑤</span>10</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--big">
+                <p class="dk-qno">05</p>
+                <p class="dk-stem">2 × 2 행렬 <i>A</i>, <i>B</i>가 역행렬을 갖고</p>
+                <p class="dk-uformula">det <i>A</i> = 2,&emsp;det <i>B</i> = −4</p>
+                <p class="dk-stem">일 때, <span class="dk-mt">det((<i>A</i><i>B</i>)<sup>−1</sup><i>B</i><sup>2</sup>)</span>의 값은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>−8</li><li><span>②</span>−2</li><li><span>③</span>2</li><li><span>④</span>8</li><li><span>⑤</span>16</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--u3">
+                <p class="dk-qno">06</p>
+                <p class="dk-stem">어느 제과점의 두 매장에서 지난주와 이번 주에 판매한 빵과 음료의 수량을 나타내는 행렬이 각각</p>
+                <p class="dk-uformula"><i>A</i> = <span class="dk-mat" style="--c:2"><span>40</span><span>25</span><span>30</span><span>35</span></span>,&emsp;<i>B</i> = <span class="dk-mat" style="--c:2"><span>50</span><span>30</span><span>25</span><span>45</span></span></p>
+                <p class="dk-stem">이다. 단, 행은 1호점과 2호점을, 각 열은 빵과 음료를 순서대로 나타낸다. 이때 2호점에서 지난주와 이번 주에 판매한 음료의 총 수량은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>70개</li><li><span>②</span>80개</li><li><span>③</span>90개</li><li><span>④</span>100개</li><li><span>⑤</span>110개</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--u3">
+                <p class="dk-qno">07</p>
+                <p class="dk-stem">지우와 하준이는 생일을 비밀로 전하는 놀이를 한다. 생일의 월을 <i>m</i>, 일을 <i>d</i>라 할 때, 행렬 <span class="dk-mt"><span class="dk-mat" style="--c:1"><span><i>m</i></span><span><i>d</i></span></span></span>에 미리 약속한 행렬 <span class="dk-mt"><i>A</i> = <span class="dk-mat" style="--c:2"><span>3</span><span>2</span><span>1</span><span>1</span></span></span>을 곱한 결과를 암호로 보낸다. 지우가 하준이에게서 받은 암호가 <span class="dk-mt"><span class="dk-mat" style="--c:1"><span>68</span><span>31</span></span></span>일 때, 하준이의 생일은?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>3월 14일</li><li><span>②</span>5월 20일</li><li><span>③</span>6월 15일</li><li><span>④</span>6월 25일</li><li><span>⑤</span>9월 16일</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--big">
+                <p class="dk-qno">08</p>
+                <p class="dk-stem">어느 도서관의 작년 소설책과 만화책 대출 권수의 합은 500권이었다. 올해는 작년에 비해 소설책 대출 권수는 20% 증가하고, 만화책 대출 권수는 10% 감소하여 두 종류의 올해 대출 권수의 합이 540권이 되었다. 올해 만화책 대출 권수는?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>180권</li><li><span>②</span>200권</li><li><span>③</span>300권</li><li><span>④</span>360권</li><li><span>⑤</span>540권</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--sm">
+                <p class="dk-qno">09</p>
+                <div class="dk-ex2"><div>
+                <p class="dk-stem">두 학생 민준, 서연이 일주일 동안 점심으로 먹은 김밥과 라면의 횟수, 그리고 1회 섭취당 열량과 나트륨의 양이다.</p>
+                <p class="dk-pcap dk-pcap--l">[표1] 섭취 횟수 (회)</p><table class="dk-ptable"><thead><tr><th class="dk-pdiag"></th><th>김밥</th><th>라면</th></tr></thead><tbody><tr><th>민준</th><td>3</td><td>2</td></tr><tr><th>서연</th><td>1</td><td>4</td></tr></tbody></table>
+                <p class="dk-pcap dk-pcap--l">[표2] 1회 섭취량</p><table class="dk-ptable"><thead><tr><th class="dk-pdiag"></th><th>열량(kcal)</th><th>나트륨(mg)</th></tr></thead><tbody><tr><th>김밥</th><td>400</td><td>1,000</td></tr><tr><th>라면</th><td>500</td><td>1,800</td></tr></tbody></table>
+                <p class="dk-stem">[표1], [표2]를 각각 행렬 <i>A</i>, <i>B</i>로 나타낼 때, <span class="nw">&lt;보기&gt;</span>에서 옳은 것만을 있는 대로 고른 것은?</p></div><div>
+                <div class="dk-pbox dk-bogi"><p><span>ㄱ.</span><span class="dk-bv">행렬 <i>A</i><i>B</i>의 (1, 2) 성분은 민준이 일주일 동안 섭취한 나트륨의 총량이며 6,600 mg이다.</span></p><p><span>ㄴ.</span><span class="dk-bv">행렬 <i>A</i><i>B</i>의 (2, 1) 성분은 서연이 일주일 동안 먹은 라면의 총열량이다.</span></p><p><span>ㄷ.</span><span class="dk-bv">서연이 일주일 동안 섭취한 열량은 민준보다 200 kcal 더 많다.</span></p></div>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>ㄱ</li><li><span>②</span>ㄴ</li><li><span>③</span>ㄱ, ㄷ</li><li><span>④</span>ㄴ, ㄷ</li><li><span>⑤</span>ㄱ, ㄴ, ㄷ</li></ol></div></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--sm">
+                <p class="dk-qno">10</p>
+                <div class="dk-ex2"><div>
+                <p class="dk-stem">어느 쇼핑몰은 바른 택배와 빠른 택배에 상자를 맡겨 배송한다. 두 택배사는 상자 크기에 따라 상자 1개당 배송비가 다르다. 다음은 상자 1개당 배송비와 두 택배사가 4월과 5월에 청구한 금액이다. 월별 배송 기록은 사라졌고, 각 달에 보낸 소형·대형 상자의 수는 택배사와 관계없이 같다.</p></div><div>
+                <p class="dk-pcap dk-pcap--l">[표1] 상자 1개당 배송비(천 원)</p><table class="dk-ptable"><thead><tr><th class="dk-pdiag"></th><th>소형</th><th>대형</th></tr></thead><tbody><tr><th>바른택배</th><td>3</td><td>5</td></tr><tr><th>빠른택배</th><td>2</td><td>4</td></tr></tbody></table>
+                <p class="dk-pcap dk-pcap--l">[표2] 월별 청구액(천 원)</p><table class="dk-ptable"><thead><tr><th class="dk-pdiag"></th><th>4월</th><th>5월</th></tr></thead><tbody><tr><th>바른택배</th><td>76</td><td>84</td></tr><tr><th>빠른택배</th><td>56</td><td>60</td></tr></tbody></table>
+                <p class="dk-stem">4월과 5월에 쇼핑몰이 보낸 소형 상자와 대형 상자의 개수를 모두 합하면?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>36개</li><li><span>②</span>38개</li><li><span>③</span>40개</li><li><span>④</span>42개</li><li><span>⑤</span>44개</li></ol></div></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--u3">
+                <p class="dk-qno">11</p>
+                <p class="dk-stem">두 통신사 한빛 통신과 푸른 통신만 존재하는 시장에서 소비자는 매달 둘 중 하나를 이용한다. 한빛 통신 이용자의 90%는 다음 달에도 한빛 통신을 이용하고 10%는 푸른 통신으로 바꾸며, 푸른 통신 이용자의 60%는 다음 달에도 푸른 통신을 이용하고 40%는 한빛 통신으로 바꾼다. 이번 달 시장 점유율이 한빛 통신 75%, 푸른 통신 25%일 때, 두 달 전 한빛 통신의 점유율은? (단, 전체 소비자의 수는 변하지 않는다.)</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>50%</li><li><span>②</span>55%</li><li><span>③</span>60%</li><li><span>④</span>65%</li><li><span>⑤</span>70%</li></ol>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true, theme: 'navy',
+            body: `
+              <div class="dk-exam dk-exam--mid dk-exam--sm">
+                <p class="dk-qno">12</p>
+                <div class="dk-ex2"><div>
+                <p class="dk-stem">어느 장난감 공방에서 오토바이 모형 X와 외발 로봇 Y를 만든다. 다음은 제품 1개를 만드는 데 필요한 부품의 개수와 부품 1개를 만드는 데 필요한 재료의 양이다.</p>
+                <p class="dk-pcap dk-pcap--l">[표1] 제품 1개당 필요한 부품(개)</p><table class="dk-ptable"><thead><tr><th class="dk-pdiag"></th><th>X</th><th>Y</th></tr></thead><tbody><tr><th>바퀴</th><td>2</td><td>1</td></tr><tr><th>모터</th><td>1</td><td>1</td></tr></tbody></table></div><div>
+                <p class="dk-pcap dk-pcap--l">[표2] 부품 1개당 필요한 재료(g)</p><table class="dk-ptable"><thead><tr><th class="dk-pdiag"></th><th>바퀴</th><th>모터</th></tr></thead><tbody><tr><th>플라스틱</th><td>3</td><td>1</td></tr><tr><th>금속</th><td>1</td><td>1</td></tr></tbody></table>
+                <p class="dk-stem">이 공방에서 플라스틱 150 g과 금속 70 g을 남김없이 모두 사용하여 두 제품 X, Y를 만들었다. 이때 만든 오토바이 모형 X의 개수는?</p>
+                <ol class="dk-choices dk-choices--3"><li><span>①</span>5개</li><li><span>②</span>10개</li><li><span>③</span>20개</li><li><span>④</span>30개</li><li><span>⑤</span>45개</li></ol></div></div>
+              </div>`
           }
         ]
       }

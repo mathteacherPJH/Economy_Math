@@ -2867,7 +2867,6 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
 .slide-card--deck .dk-talk-who span{ font-size:2em; line-height:1.1; }
 .slide-card--deck .dk-talk p > span:last-child{ background:#F1F4FB; border:1px solid #C9D3EA; border-radius:calc(var(--u) * 1.2); padding:calc(var(--u) * 1) calc(var(--u) * 1.6); }
 .slide-card--deck .dk-ptitle{ display:block; font-weight:800; margin-bottom:calc(var(--u) * .4); }
-.slide-card--deck .dk-dotu{ text-decoration:underline dotted; text-underline-offset:.2em; }
 .slide-card--deck .dk-bogi--cond p{ grid-template-columns:4.2em 1fr; }
 .slide-card--deck .dk-exam--gr .dk-ugraph{ width:calc(var(--u) * 26); }
 @media (max-width:1024px){
@@ -2883,3 +2882,166 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
   .slide-card--deck .dk-exam--tbl table.dk-ptable{ margin:calc(var(--u) * .6) auto; min-width:50%; }
   .slide-card--deck .dk-exam--xl .dk-pbox{ padding-top:calc(var(--u) * .8); padding-bottom:calc(var(--u) * .8); }
 }
+
+/* ===== 21차시: 행렬의 연산 1 ===== */
+.slide-card--deck .dk-mat{ display:inline-grid; grid-template-columns:repeat(var(--c), auto); column-gap:1em; row-gap:.15em; padding:.12em .55em; margin:0 .12em; position:relative; vertical-align:middle; font-family:'Times New Roman', serif; line-height:1.15; text-align:center; }
+.slide-card--deck .dk-mat::before, .slide-card--deck .dk-mat::after{ content:''; position:absolute; top:0; bottom:0; width:.38em; border:.07em solid currentColor; }
+.slide-card--deck .dk-mat::before{ left:0; border-right:none; border-radius:.55em 0 0 .55em / 50% 0 0 50%; }
+.slide-card--deck .dk-mat::after{ right:0; border-left:none; border-radius:0 .55em .55em 0 / 0 50% 50% 0; }
+.slide-card--deck .dk-mat sub{ font-style:normal; font-size:.62em; }
+.slide-card--deck .blank-answer:not(.is-revealed) .dk-mat::before, .slide-card--deck .blank-answer:not(.is-revealed) .dk-mat::after{ border-color:transparent; }
+.slide-card--deck .dk-mb{ font-family:'Times New Roman', serif; min-width:5em; }
+.slide-card--deck .dk-mb.dk-mbm{ display:inline-block; vertical-align:middle; padding:.15em .3em; }
+.slide-card--deck .dk-mdef{ display:grid; grid-template-columns:minmax(0, 1fr) calc(var(--u) * 28); gap:calc(var(--u) * 2); align-items:center; }
+.slide-card--deck .dk-list--mdef > li{ font-size:calc(var(--u) * 2.3); margin-bottom:calc(var(--u) * 1.8); }
+.slide-card--deck .dk-mk{ display:inline-flex; flex-direction:column; align-items:center; gap:.15em; vertical-align:top; }
+.slide-card--deck .blank-answer.dk-mk-note{ min-width:0; font-size:.85em; padding:0 .4em; }
+.slide-card--deck .dk-mdiag .g-ml text{ font-size:4.3px; fill:#333; text-anchor:middle; }
+.slide-card--deck .dk-mdiag .g-ml text:nth-child(n+4){ text-anchor:start; }
+.slide-card--deck .dk-mdiag .g-mv text{ font:5.4px 'Times New Roman', serif; fill:#222; text-anchor:middle; }
+.slide-card--deck .dk-mpara{ font-size:calc(var(--u) * 2.5); font-weight:700; line-height:1.9; margin-top:calc(var(--u) * 3) !important; }
+.slide-card--deck .dk-meq{ text-align:center; font-family:'Times New Roman', serif; font-size:calc(var(--u) * 4.2); margin-top:calc(var(--u) * 4) !important; }
+.slide-card--deck .dk-meq--l{ text-align:left; font-size:calc(var(--u) * 2.9); margin-top:calc(var(--u) * 2.6) !important; }
+.slide-card--deck .dk-mrows{ list-style:none; margin:calc(var(--u) * 2.6) 0 0; padding:0; font-family:'Times New Roman', serif; font-size:calc(var(--u) * 2.9); }
+.slide-card--deck .dk-mrows li{ display:flex; align-items:center; gap:calc(var(--u) * 1.4); margin-bottom:calc(var(--u) * 2.2); }
+.slide-card--deck .dk-mrows--big li{ margin-bottom:calc(var(--u) * 3.6); }
+.slide-card--deck .dk-mn{ font-family:var(--font, inherit); font-size:.8em; }
+.slide-card--deck .dk-mx{ flex-wrap:wrap; }
+.slide-card--deck .dk-mx u{ font-family:'Pretendard', sans-serif; font-weight:700; font-size:.85em; }
+.slide-card--deck .dk-mprobs{ display:grid; grid-template-columns:repeat(3, auto); justify-content:space-between; gap:calc(var(--u) * 2); margin-top:calc(var(--u) * 1.5); font-family:'Times New Roman', serif; font-size:calc(var(--u) * 2.6); }
+.slide-card--deck .dk-mprobs--4{ grid-template-columns:repeat(4, auto); }
+.slide-card--deck .dk-mprobs p span{ font-family:inherit; margin-right:.3em; }
+.slide-card--deck .dk-probset .dk-mat{ font-size:1.05em; }
+@media (max-width:1024px){
+  .slide-card--deck .dk-mdef{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-mdiag{ width:calc(var(--u) * 40); max-width:100%; margin:0 auto; }
+  .slide-card--deck .dk-mprobs, .slide-card--deck .dk-mprobs--4{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-mprobs--4{ grid-template-columns:1fr 1fr; }
+  .slide-card--deck .dk-mrows, .slide-card--deck .dk-meq--l{ font-size:calc(var(--u) * 2.4); }
+  .slide-card--deck .dk-mrows li{ display:block; line-height:2.2; }
+  .slide-card--deck .dk-mn{ margin-right:.4em; }
+  .slide-card--deck .dk-meq{ font-size:calc(var(--u) * 3.4); }
+}
+.slide-card--deck .dk-nimp{ position:relative; display:inline-block; font-style:normal; }
+.slide-card--deck .dk-nimp::after{ content:''; position:absolute; left:50%; top:12%; height:76%; border-left:.07em solid currentColor; transform:rotate(25deg); }
+@media (min-width:1025px){
+  .slide-card--deck .dk-mprobs{ font-size:calc(var(--u) * 2.1); }
+  .slide-card--deck .dk-mprobs p{ white-space:nowrap; }
+}
+
+/* ===== 22차시: 행렬과 경제 현상 ===== */
+.slide-card--deck .dk-mq{ font-size:calc(var(--u) * 2.4); font-weight:700; line-height:1.75; word-break:keep-all; margin-top:calc(var(--u) * 2.6) !important; }
+.slide-card--deck .dk-mq--n{ font-weight:600; }
+.slide-card--deck .dk-mq--c{ display:flex; align-items:center; flex-wrap:wrap; gap:.3em 1em; }
+.slide-card--deck .dk-mqm{ font-family:'Times New Roman', serif; font-size:1.2em; font-weight:400; white-space:nowrap; }
+.slide-card--deck .dk-tcap{ font-size:calc(var(--u) * 2.1); font-weight:700; margin:0 0 calc(var(--u) * 1) !important; }
+.slide-card--deck .dk-grid--mt{ margin-top:0; }
+.slide-card--deck .dk-grid--mt th, .slide-card--deck .dk-grid--mt td{ padding:calc(var(--u) * 1) calc(var(--u) * 1); }
+.slide-card--deck .dk-meq--ab .blank-answer + .blank-answer{ margin-left:0; }
+.slide-card--deck .dk-mcase{ display:grid; grid-template-columns:auto 1fr; align-items:center; gap:calc(var(--u) * 6); margin-top:calc(var(--u) * 2.6); }
+.slide-card--deck .dk-mcase-l{ font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3); }
+.slide-card--deck .dk-mcase-l p{ margin:0 0 calc(var(--u) * 1.6) !important; white-space:nowrap; }
+.slide-card--deck .dk-mcase-r{ font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3.2); text-align:center; }
+.slide-card--deck .dk-mcase-r b{ font-family:inherit; }
+.slide-card--deck .dk-list--mc{ margin-top:calc(var(--u) * 3.4); }
+.slide-card--deck .dk-list--mc > li{ font-size:calc(var(--u) * 2.5); margin-bottom:calc(var(--u) * 2.6); }
+.slide-card--deck .dk-mnote{ display:grid; grid-template-columns:1fr 1fr; margin-top:calc(var(--u) * 3); }
+.slide-card--deck .dk-mnote > div{ text-align:center; padding-bottom:calc(var(--u) * 2); }
+.slide-card--deck .dk-mnote > div + div{ border-left:calc(var(--u) * .2) solid #222; }
+.slide-card--deck .dk-mnote p{ font-size:calc(var(--u) * 2.5); font-weight:700; line-height:1.5; margin:0 0 calc(var(--u) * 1.6) !important; }
+.slide-card--deck .dk-mnote .dk-mnote-h{ border-bottom:calc(var(--u) * .2) solid #222; padding-bottom:calc(var(--u) * 1.4); margin-bottom:calc(var(--u) * 3) !important; }
+@media (max-width:1024px){
+  .slide-card--deck .dk-mcase{ grid-template-columns:1fr; gap:calc(var(--u) * 2); }
+  .slide-card--deck .dk-mcase-r{ text-align:left; }
+  .slide-card--deck .dk-mnote{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-mnote > div + div{ border-left:none; }
+  .slide-card--deck .dk-mq br{ display:none; }
+}
+
+/* ===== 23차시: 역행렬 ===== */
+.slide-card--deck .dk-mt{ font-family:'Times New Roman', serif; white-space:nowrap; font-weight:400; font-size:1.1em; }
+.slide-card--deck .dk-mf{ display:inline-flex; flex-direction:column; vertical-align:middle; text-align:center; font-family:'Times New Roman', serif; margin:0 .15em; }
+.slide-card--deck .dk-mf > span{ display:block; padding:0 .2em; line-height:1.25; white-space:nowrap; }
+.slide-card--deck .dk-mf > span:first-child{ border-bottom:.06em solid currentColor; }
+.slide-card--deck .blank-answer:not(.is-revealed) .dk-mf > span:first-child{ border-color:transparent; }
+.slide-card--deck .dk-minvbig{ text-align:center; font-family:'Times New Roman', serif; font-size:calc(var(--u) * 9); margin-top:calc(var(--u) * 3) !important; line-height:1.2; }
+.slide-card--deck .dk-minvw{ display:inline-flex; flex-direction:column; align-items:center; vertical-align:top; }
+.slide-card--deck .dk-minvw .blank-answer{ font-family:'Times New Roman', serif; min-width:2.2em; }
+.slide-card--deck .dk-minv-note{ font-size:.38em; margin-top:.1em; min-width:4em !important; }
+.slide-card--deck .dk-minv-note em{ font-style:italic; }
+.slide-card--deck .dk-minv > li{ font-family:'Times New Roman', serif; }
+.slide-card--deck .dk-minv .dk-mnt{ font-family:inherit; font-size:.85em; white-space:nowrap; }
+.slide-card--deck .dk-mprobs--2{ grid-template-columns:repeat(2, auto); }
+@media (max-width:1024px){
+  .slide-card--deck .dk-minvbig{ font-size:calc(var(--u) * 7); }
+  .slide-card--deck .dk-mprobs--2{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-minv .dk-mnt{ white-space:normal; display:block; }
+}
+.slide-card--deck .dk-mat, .slide-card--deck .dk-mat > span, .slide-card--deck .dk-mf, .slide-card--deck .dk-mf > span{ text-indent:0; }
+.slide-card--deck .dk-minv-note em{ font-style:italic !important; font-family:'Times New Roman', serif; }
+
+/* ===== 24차시: 역행렬과 경제 현상 ===== */
+.slide-card--deck .dk-mqa{ display:flex; align-items:center; gap:calc(var(--u) * 4); flex-wrap:wrap; }
+.slide-card--deck .dk-mqa-a{ font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3.6); margin-top:calc(var(--u) * 2.6) !important; }
+.slide-card--deck .dk-tables--sm{ margin-top:calc(var(--u) * 2); }
+.slide-card--deck .dk-grid--sm th, .slide-card--deck .dk-grid--sm td{ font-size:calc(var(--u) * 2.1); padding:calc(var(--u) * .6) calc(var(--u) * .8); }
+.slide-card--deck .dk-tables--x{ grid-template-columns:1fr; justify-items:center; margin-top:calc(var(--u) * 2); }
+.slide-card--deck .dk-tables--x > div{ width:60%; }
+.slide-card--deck .dk-grid--x th, .slide-card--deck .dk-grid--x td{ font-size:calc(var(--u) * 2.1); padding:calc(var(--u) * .6) calc(var(--u) * .8); height:calc(var(--u) * 4); }
+.slide-card--deck .dk-grid td{ position:relative; }
+.slide-card--deck .dk-tlab{ position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3.6); color:#E03131; font-weight:400; pointer-events:none; }
+.slide-card--deck .dk-mko{ font-family:'Pretendard', sans-serif; font-size:.7em; font-weight:800; margin-left:.4em; }
+@media (max-width:1024px){
+  .slide-card--deck .dk-tables--x > div{ width:100%; }
+}
+.slide-card--deck .dk-mat .dk-mf{ font-size:.72em; }
+.slide-card--deck .dk-mat .dk-mf > span{ line-height:1.1; }
+
+/* ===== 25차시: 연립일차방정식 ===== */
+.slide-card--deck .dk-sys{ display:inline-flex; flex-direction:column; vertical-align:middle; position:relative; padding-left:.65em; font-family:'Times New Roman', serif; text-indent:0; line-height:1.25; text-align:left; }
+.slide-card--deck .dk-sys::before{ content:'{'; position:absolute; left:0; top:50%; font-size:2.2em; line-height:1; transform:translateY(-54%) scaleX(.7); transform-origin:left center; font-weight:300; }
+.slide-card--deck .dk-sys > span{ white-space:nowrap; }
+.slide-card--deck .dk-mabx{ display:flex; justify-content:space-around; flex-wrap:wrap; gap:calc(var(--u) * 3); font-size:calc(var(--u) * 3.6); margin-top:calc(var(--u) * 6) !important; }
+.slide-card--deck .dk-mabx > span{ white-space:nowrap; }
+.slide-card--deck .dk-msol{ margin-top:calc(var(--u) * 4); }
+.slide-card--deck .dk-msol > li{ font-size:calc(var(--u) * 2.6); margin-bottom:calc(var(--u) * 3.4); }
+@media (max-width:1024px){
+  .slide-card--deck .dk-mabx{ justify-content:flex-start; font-size:calc(var(--u) * 3); }
+}
+.slide-card--deck .dk-sys{ align-items:flex-start; } .slide-card--deck .dk-sys > span{ text-align:left !important; display:block; }
+
+/* ===== 26차시: 연립일차방정식과 경제 현상 ===== */
+.slide-card--deck .dk-mctx{ display:grid; grid-template-columns:1fr auto; gap:calc(var(--u) * 3); align-items:center; margin-top:calc(var(--u) * 2) !important; }
+.slide-card--deck .dk-mctx p{ font-size:calc(var(--u) * 1.95); font-weight:500; line-height:1.65; word-break:keep-all; margin:0 0 calc(var(--u) * .4) !important; }
+.slide-card--deck .dk-mctx .dk-mctx-c{ text-align:center; font-family:'Times New Roman', serif; font-size:calc(var(--u) * 2.2); }
+.slide-card--deck .dk-mctx .dk-grid{ width:auto; }
+.slide-card--deck .dk-mctx-emo{ font-size:calc(var(--u) * 9); line-height:1; }
+.slide-card--deck .dk-mstep{ font-size:calc(var(--u) * 2.4); font-weight:800; margin-top:calc(var(--u) * 2.4) !important; }
+.slide-card--deck .dk-list--ms{ margin-top:calc(var(--u) * 1.6); }
+.slide-card--deck .dk-list--ms > li{ margin-bottom:calc(var(--u) * 1.6); }
+.slide-card--deck .dk-meq--c{ font-size:calc(var(--u) * 3); margin-top:calc(var(--u) * 2.4) !important; }
+.slide-card--deck .dk-mabx--s{ font-size:calc(var(--u) * 3); margin-top:calc(var(--u) * 2.4) !important; justify-content:flex-start; gap:calc(var(--u) * 4); align-items:center; }
+@media (max-width:1024px){
+  .slide-card--deck .dk-mctx{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-mctx-emo{ font-size:calc(var(--u) * 6); text-align:center; }
+  .slide-card--deck .dk-meq--c{ font-size:calc(var(--u) * 2.6); text-align:left; }
+}
+
+/* ===== 3단원 마무리 문제(27차시) ===== */
+.slide-card--deck .dk-exam--big{ font-size:calc(var(--u) * 2.6); }
+.slide-card--deck .dk-exam--big .dk-uformula{ margin:calc(var(--u) * 1.4) 0 !important; }
+.slide-card--deck .dk-exam--sm{ font-size:calc(var(--u) * 1.9); padding-top:calc(var(--u) * 1.6); }
+.slide-card--deck .dk-ex2{ display:grid; grid-template-columns:1fr 1fr; gap:calc(var(--u) * 3.5); align-items:start; }
+.slide-card--deck .dk-ex2 .dk-choices--3{ column-gap:calc(var(--u) * 3); }
+.slide-card--deck .dk-pcap--l{ text-align:left !important; font-weight:700; margin-top:calc(var(--u) * .8) !important; }
+.slide-card--deck .dk-ptable th.dk-pdiag{ background:var(--green) linear-gradient(to top right, transparent calc(50% - 1px), rgba(255,255,255,.55), transparent calc(50% + 1px)); }
+.slide-card--deck .dk-exam .dk-ptable{ margin:calc(var(--u) * .5) 0 calc(var(--u) * 1) !important; }
+.slide-card--deck .dk-exam .dk-ptable th, .slide-card--deck .dk-exam .dk-ptable td{ padding:calc(var(--u) * .45) calc(var(--u) * 1); }
+@media (max-width:1024px){
+  .slide-card--deck .dk-ex2{ grid-template-columns:1fr; gap:0; }
+}
+@media (min-width:1025px){
+  .slide-card--deck .dk-exam--big{ font-size:calc(var(--u) * 3); }
+  .slide-card--deck .dk-exam--u3{ font-size:calc(var(--u) * 2.55); }
+}
+.slide-card--deck .dk-exam .nw{ white-space:nowrap; }
