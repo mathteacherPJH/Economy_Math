@@ -2928,3 +2928,32 @@ body.is-landing .stage{ padding:0; align-items:flex-start; overflow-y:auto; }
   .slide-card--deck .dk-mprobs{ font-size:calc(var(--u) * 2.1); }
   .slide-card--deck .dk-mprobs p{ white-space:nowrap; }
 }
+
+/* ===== 22차시: 행렬과 경제 현상 ===== */
+.slide-card--deck .dk-mq{ font-size:calc(var(--u) * 2.4); font-weight:700; line-height:1.75; word-break:keep-all; margin-top:calc(var(--u) * 2.6) !important; }
+.slide-card--deck .dk-mq--n{ font-weight:600; }
+.slide-card--deck .dk-mq--c{ display:flex; align-items:center; flex-wrap:wrap; gap:.3em 1em; }
+.slide-card--deck .dk-mqm{ font-family:'Times New Roman', serif; font-size:1.2em; font-weight:400; white-space:nowrap; }
+.slide-card--deck .dk-tcap{ font-size:calc(var(--u) * 2.1); font-weight:700; margin:0 0 calc(var(--u) * 1) !important; }
+.slide-card--deck .dk-grid--mt{ margin-top:0; }
+.slide-card--deck .dk-grid--mt th, .slide-card--deck .dk-grid--mt td{ padding:calc(var(--u) * 1) calc(var(--u) * 1); }
+.slide-card--deck .dk-meq--ab .blank-answer + .blank-answer{ margin-left:0; }
+.slide-card--deck .dk-mcase{ display:grid; grid-template-columns:auto 1fr; align-items:center; gap:calc(var(--u) * 6); margin-top:calc(var(--u) * 2.6); }
+.slide-card--deck .dk-mcase-l{ font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3); }
+.slide-card--deck .dk-mcase-l p{ margin:0 0 calc(var(--u) * 1.6) !important; white-space:nowrap; }
+.slide-card--deck .dk-mcase-r{ font-family:'Times New Roman', serif; font-size:calc(var(--u) * 3.2); text-align:center; }
+.slide-card--deck .dk-mcase-r b{ font-family:inherit; }
+.slide-card--deck .dk-list--mc{ margin-top:calc(var(--u) * 3.4); }
+.slide-card--deck .dk-list--mc > li{ font-size:calc(var(--u) * 2.5); margin-bottom:calc(var(--u) * 2.6); }
+.slide-card--deck .dk-mnote{ display:grid; grid-template-columns:1fr 1fr; margin-top:calc(var(--u) * 3); }
+.slide-card--deck .dk-mnote > div{ text-align:center; padding-bottom:calc(var(--u) * 2); }
+.slide-card--deck .dk-mnote > div + div{ border-left:calc(var(--u) * .2) solid #222; }
+.slide-card--deck .dk-mnote p{ font-size:calc(var(--u) * 2.5); font-weight:700; line-height:1.5; margin:0 0 calc(var(--u) * 1.6) !important; }
+.slide-card--deck .dk-mnote .dk-mnote-h{ border-bottom:calc(var(--u) * .2) solid #222; padding-bottom:calc(var(--u) * 1.4); margin-bottom:calc(var(--u) * 3) !important; }
+@media (max-width:1024px){
+  .slide-card--deck .dk-mcase{ grid-template-columns:1fr; gap:calc(var(--u) * 2); }
+  .slide-card--deck .dk-mcase-r{ text-align:left; }
+  .slide-card--deck .dk-mnote{ grid-template-columns:1fr; }
+  .slide-card--deck .dk-mnote > div + div{ border-left:none; }
+  .slide-card--deck .dk-mq br{ display:none; }
+}

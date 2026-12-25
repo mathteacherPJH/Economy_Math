@@ -3829,9 +3829,207 @@ const CURRICULUM = [
       {
         title: '행렬의 연산 2',
         slides: [
+          // ---- 캔바 대신 사이트 자체 슬라이드 (원본 캔바 구성 그대로) ----
           {
-            type: 'canva',
-            url: 'https://www.canva.com/design/DAHXxIseRUc/lHb81LdzJ-mlLDuwQIXHqw/view?embed'
+            type: 'text', deck: true,
+            body: `
+              <div class="dk-cover">
+                <p class="dk-cover-num">22차시</p>
+                <p class="dk-cover-title">행렬의 연산 2</p>
+                <p class="dk-cover-sub">3단원 - 행렬과 경제수학</p>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">목 차</h2>
+              <ol class="dk-toc">
+                <li><span>01</span>행렬과 경제 현상 (덧셈, 실수배)</li>
+                <li><span>02</span>행렬과 경제 현상 (곱셈)</li>
+                <li><span>03</span>실전 문제</li>
+              </ol>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">덧셈, 뺄셈과 실수배의 활용</p>
+              <p class="dk-mq dk-mq--n">어느 카페는 동구 매장과 서구 매장에서 커피와 밀크티를 판매하고 있다. 다음 표는 두 매장의 지난달과 이번 달 판매량을 나타낸 것이다.</p>
+              <div class="dk-tables">
+                <div><p class="dk-tcap">[표1] 지난달 판매량 (잔)</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>커피</th><th>밀크티</th></tr></thead><tbody><tr><th>동구</th><td>100</td><td>80</td></tr><tr><th>서구</th><td>60</td><td>120</td></tr></tbody></table></div>
+                <div><p class="dk-tcap">[표2] 이번 달 판매량 (잔)</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>커피</th><th>밀크티</th></tr></thead><tbody><tr><th>동구</th><td>110</td><td>90</td></tr><tr><th>서구</th><td>75</td><td>100</td></tr></tbody></table></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">덧셈, 뺄셈과 실수배의 활용</p>
+              <p class="dk-mq">[표1]과 [표2]를 각각 행렬 A와 B로 나타내어 보자.</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb dk-mbm"><i>A</i> = <span class="dk-mat" style="--c:2"><span>100</span><span>80</span><span>60</span><span>120</span></span></span>&emsp;&emsp;<span class="blank-answer dk-mb dk-mbm"><i>B</i> = <span class="dk-mat" style="--c:2"><span>110</span><span>90</span><span>75</span><span>100</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">덧셈, 뺄셈과 실수배의 활용</p>
+              <p class="dk-mq">두 달 동안 각 매장에서 판매한 커피와 밀크티의 총판매량을 알아보려고 한다.<br>어떤 행렬의 연산을 이용해야 할까?</p>
+              <div class="dk-mcase">
+                <div class="dk-mcase-l"><p><i>A</i> = <span class="dk-mat" style="--c:2"><span>100</span><span>80</span><span>60</span><span>120</span></span></p><p><i>B</i> = <span class="dk-mat" style="--c:2"><span>110</span><span>90</span><span>75</span><span>100</span></span></p></div>
+                <div class="dk-mcase-r"><span class="blank-answer dk-mb dk-mbm"><i>A</i> + <i>B</i> = <span class="dk-mat" style="--c:2"><span>210</span><span>170</span><span>135</span><span>220</span></span></span></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">덧셈, 뺄셈과 실수배의 활용</p>
+              <p class="dk-mq">지난달과 비교하여 이번 달의 판매량이 얼마나 증감했는지 알아보려고 한다.<br>어떤 행렬의 연산을 이용해야 할까?</p>
+              <div class="dk-mcase">
+                <div class="dk-mcase-l"><p><i>A</i> = <span class="dk-mat" style="--c:2"><span>100</span><span>80</span><span>60</span><span>120</span></span></p><p><i>B</i> = <span class="dk-mat" style="--c:2"><span>110</span><span>90</span><span>75</span><span>100</span></span></p></div>
+                <div class="dk-mcase-r"><span class="blank-answer dk-mb dk-mbm"><i>B</i> − <i>A</i> = <span class="dk-mat" style="--c:2"><span>10</span><span>10</span><span>15</span><span>−20</span></span></span></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">덧셈, 뺄셈과 실수배의 활용</p>
+              <p class="dk-mq">이번 달 판매량보다 20% 증가한 판매량을 다음 달의 목표로 설정하였다.<br>다음 달 목표 판매량을 나타낼 때는 어떤 행렬의 연산을 이용해야 할까?</p>
+              <div class="dk-mcase">
+                <div class="dk-mcase-l"><p><i>A</i> = <span class="dk-mat" style="--c:2"><span>100</span><span>80</span><span>60</span><span>120</span></span></p><p><i>B</i> = <span class="dk-mat" style="--c:2"><span>110</span><span>90</span><span>75</span><span>100</span></span></p></div>
+                <div class="dk-mcase-r"><span class="blank-answer dk-mb dk-mbm">1.2<i>B</i> = <span class="dk-mat" style="--c:2"><span>132</span><span>108</span><span>90</span><span>120</span></span></span></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">덧셈, 뺄셈과 실수배의 활용</p>
+              <p class="dk-mq">그렇다면, 커피 한 잔의 가격은 3,000원, 밀크티 한 잔의 가격이 4,000원일 때,<br>두 매장의 이번 달 총매출액을 각각 구하기 위해서는 어떤 행렬의 연산을 이용하면 좋을까?</p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">곱셈의 활용</p>
+              <div class="dk-tables">
+                <div><p class="dk-tcap">[표1] 팀별 구매 수량</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>스피커</th><th>마이크</th></tr></thead><tbody><tr><th>1팀</th><td>2대</td><td>5개</td></tr><tr><th>2팀</th><td>6대</td><td>2개</td></tr></tbody></table></div>
+                <div><p class="dk-tcap">[표2] 회사별 제품 가격 (단위: 만 원)</p><table class="dk-grid dk-grid--mt"><thead><tr><th class="diag"></th><th>P 회사</th><th>Q 회사</th></tr></thead><tbody><tr><th>스피커</th><td>200</td><td>320</td></tr><tr><th>마이크</th><td>60</td><td>5</td></tr></tbody></table></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">곱셈의 활용</p>
+              <p class="dk-mq">[표1]과 [표2]를 각각 행렬 A와 B로 나타내어 보자.</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb dk-mbm"><i>A</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>5</span><span>6</span><span>2</span></span></span>&emsp;&emsp;<span class="blank-answer dk-mb dk-mbm"><i>B</i> = <span class="dk-mat" style="--c:2"><span>200</span><span>320</span><span>60</span><span>5</span></span></span></p>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">곱셈의 활용</p>
+              <p class="dk-mq">1팀이 P 회사에서 스피커 2대와 마이크 5개를 구매할 때 지불해야 하는 총비용을 구하시오.</p>
+              <div class="dk-mcase">
+                <div class="dk-mcase-l"><p><i>A</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>5</span><span>6</span><span>2</span></span></p><p><i>B</i> = <span class="dk-mat" style="--c:2"><span>200</span><span>320</span><span>60</span><span>5</span></span></p></div>
+                <div class="dk-mcase-r"><span class="blank-answer dk-mb dk-mbm">2 × 200 + 5 × 60 = 700<b>만 원</b></span></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">곱셈의 활용</p>
+              <p class="dk-mq">1팀과 2팀이 P 회사와 Q 회사에서 각각 제품을 구매할 때의 총비용을<br>하나의 행렬 C로 나타내려고 한다. 어떤 행렬의 연산을 이용해야 할까?</p>
+              <div class="dk-mcase">
+                <div class="dk-mcase-l"><p><i>A</i> = <span class="dk-mat" style="--c:2"><span>2</span><span>5</span><span>6</span><span>2</span></span></p><p><i>B</i> = <span class="dk-mat" style="--c:2"><span>200</span><span>320</span><span>60</span><span>5</span></span></p></div>
+                <div class="dk-mcase-r"><span class="blank-answer dk-mb dk-mbm"><i>C</i> = <i>A</i><i>B</i> = <span class="dk-mat" style="--c:2"><span>700</span><span>665</span><span>1,320</span><span>1,930</span></span></span></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">곱셈의 활용</p>
+              <p class="dk-mq dk-mq--c">행렬 C의 각 성분은 어떤 비용을 의미하는가?&ensp;<span class="dk-mqm"><i>C</i> = <span class="dk-mat" style="--c:2"><span>700</span><span>665</span><span>1,320</span><span>1,930</span></span></span></p>
+              <ul class="dk-list dk-list--mc">
+                <li>행렬 C의 (1, 1) 성분 : <span class="blank-answer dk-w6">1팀, P회사 구입 비용</span></li>
+                <li>행렬 C의 (1, 2) 성분 : <span class="blank-answer dk-w6">1팀, Q회사 구입 비용</span></li>
+                <li>행렬 C의 (2, 1) 성분 : <span class="blank-answer dk-w6">2팀, P회사 구입 비용</span></li>
+                <li>행렬 C의 (2, 2) 성분 : <span class="blank-answer dk-w6">2팀, Q회사 구입 비용</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">곱셈의 활용</p>
+              <p class="dk-mq dk-mq--c">각 팀은 어느 회사에서 구매하는 것이 유리할까?&ensp;<span class="dk-mqm"><i>C</i> = <span class="dk-mat" style="--c:2"><span>700</span><span>665</span><span>1,320</span><span>1,930</span></span></span></p>
+              <ul class="dk-list dk-list--mc">
+                <li>1팀 : <span class="blank-answer dk-w3">Q회사</span></li>
+                <li>2팀 : <span class="blank-answer dk-w3">P회사</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">정리 1</p>
+              <p class="dk-mq">주어진 상황에서 어떤 행렬의 연산을 활용하는 게 좋을까?</p>
+              <ul class="dk-list dk-list--mc">
+                <li>총합의 계산 : <span class="blank-answer dk-w3">덧셈</span></li>
+                <li>증감, 변화량 계산 : <span class="blank-answer dk-w3">뺄셈</span></li>
+                <li>일정 비율 증가, 감소 계산 : <span class="blank-answer dk-w3">실수배</span></li>
+                <li>총비용, 총매출 계산 : <span class="blank-answer dk-w3">곱셈</span></li>
+              </ul>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">정리 2</p>
+              <p class="dk-mq">경제 현상을 행렬로 나타내어 연산할 때 주의 사항</p>
+              <div class="dk-mnote">
+                <div><p class="dk-mnote-h">덧셈과 뺄셈</p><p>행렬의 <span class="blank-answer dk-w3">크기</span>가 같고,</p><p>행과 열의 <span class="blank-answer dk-w3">머리글</span>이 일치</p></div>
+                <div><p class="dk-mnote-h">곱셈</p><p>앞 행렬의 <span class="blank-answer dk-w4">열 머리글</span>과</p><p>뒤 행렬의 <span class="blank-answer dk-w4">행 머리글</span>이</p><p>순서까지 일치해야 함</p></div>
+              </div>`
+          },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">행렬과 경제 현상</h2>
+              <p class="dk-sub">빠진 내용 추가</p>
+              <p class="dk-mq">그렇다면, 커피 한 잔의 가격은 3,000원, 밀크티 한 잔의 가격이 4,000원일 때,<br>두 매장의 이번 달 총매출액을 각각 구하기 위해서는 어떤 행렬의 연산을 이용하면 좋을까?</p>
+              <p class="dk-meq dk-meq--ab"><span class="blank-answer dk-mb dk-mbm"><span class="dk-mat" style="--c:2"><span>110</span><span>90</span><span>75</span><span>100</span></span> <span class="dk-mat" style="--c:1"><span>3,000</span><span>4,000</span></span> = <span class="dk-mat" style="--c:1"><span>690,000</span><span>625,000</span></span></span></p>`
+          },
+
+          { type: 'text', deck: 'next', body: `<p class="dk-next">NEXT</p>` },
+
+          {
+            type: 'text', deck: true,
+            body: `
+              <h2 class="dk-h">실전 문제</h2>
+              <p class="dk-center">학습지 참조</p>`
           }
         ]
       },
